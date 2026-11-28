@@ -21,4 +21,4 @@ Jed MacKay (guion), Ryan Stegman (dibujo). Vertical para TikTok, máximo 3 min.
 | 30 | En la azotea, Cíclope y Bestia brindan. El pueblo los acepta… más o menos. |
 | 31 | Pero esa misma noche, sobre las casas de Merle, una enorme criatura se levanta de la nieve. |
 | 33 | Y en las sombras, los cuatro líderes de 3K esperan. Su jefe, el Presidente, solo dice: «Paciencia. Una gran obra nunca es rápida». |
-| — | Lo que nadie sabía es que ese Presidente… era el mismo Bestia, venido del futuro. ¿Tú lo viste venir? |
+| — | ¿Quién crees que es el Presidente de 3K? |
