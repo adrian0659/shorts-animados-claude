@@ -4,7 +4,7 @@ Jed MacKay (guion), Ryan Stegman (dibujo). Vertical para TikTok, máximo 3 min.
 
 | Págs. | Narración |
 |---|---|
-| 1, 3 | ¿Sabías que, después de perderlo todo, los X-Men se mudaron… a una fábrica de Centinelas? |
+| 1, 3 | Después de perderlo todo, los X-Men se mudaron… a una fábrica de Centinelas. |
 | 3-4 | Krakoa, la isla de los mutantes, ya no existe. Y ahora los X-Men viven en Alaska, en la vieja fábrica donde Orchis construía robots para cazarlos. |
 | 4, 9 | La jefa de policía del pueblo de Merle llega a conocerlos. La recibe Bestia, que le muestra los huertos… y a un mutante que es solo un esqueleto dentro de una burbuja rosa. |
 | 10 | Pero ella no viene de visita. El pueblo vivía de esa fábrica, y desde que cerró, todos se quedaron sin trabajo. |
