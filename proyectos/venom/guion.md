@@ -5,7 +5,6 @@ Vertical para TikTok, máximo 3 min.
 
 | Págs. | Narración |
 |---|---|
-| 0, 7 | ¿Y si el simbionte de Venom… hubiera elegido a la Mole? |
 | 2 | Después de las Guerras Secretas, Spider-Man regresó con un traje negro nuevo. Reed Richards descubrió que estaba vivo… y lo encerró en un tubo de cristal. |
 | 3-4 | Meses después, Ben Grimm volvió del espacio y encontró al simbionte en el laboratorio. |
 | 4 | Le reclamó a Reed: «Tú me convertiste en un monstruo». Reed le prometió que algún día encontraría la cura. |
