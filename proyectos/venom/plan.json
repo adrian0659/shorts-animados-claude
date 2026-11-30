@@ -1,0 +1,696 @@
+{
+ "salida": "salida/venom_mole.mp4",
+ "voz": "voz.mp3",
+ "tomas": [
+  {
+   "texto": "Después de las Guerras Secretas, Spider-Man regresó con un traje negro nuevo.",
+   "vinetas": [
+    {
+     "img": "paginas/p0002.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.5
+     ],
+     "mov": "pan_abajo"
+    },
+    {
+     "img": "paginas/p0002.jpg",
+     "caja_rel": [
+      0.02,
+      0.52,
+      0.32,
+      0.98
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Reed Richards descubrió que estaba vivo…",
+   "img": "paginas/p0002.jpg",
+   "caja_rel": [
+    0.33,
+    0.52,
+    0.65,
+    0.98
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "y lo encerró en un tubo de cristal.",
+   "img": "paginas/p0002.jpg",
+   "caja_rel": [
+    0.66,
+    0.52,
+    0.97,
+    0.98
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "Meses después, Ben Grimm volvió del espacio",
+   "vinetas": [
+    {
+     "img": "paginas/p0003.jpg",
+     "caja_rel": [
+      0.05,
+      0.3,
+      0.55,
+      0.45
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p0003.jpg",
+     "caja_rel": [
+      0.05,
+      0.72,
+      0.6,
+      0.96
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "y encontró al simbionte en el laboratorio.",
+   "img": "paginas/p0003.jpg",
+   "caja_rel": [
+    0.55,
+    0.72,
+    0.97,
+    0.96
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Le reclamó a Reed: «Tú me convertiste en un monstruo».",
+   "img": "paginas/p0004.jpg",
+   "caja_rel": [
+    0.76,
+    0.33,
+    0.98,
+    0.76
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Reed le prometió que algún día encontraría la cura.",
+   "img": "paginas/p0004.jpg",
+   "caja_rel": [
+    0.62,
+    0.77,
+    0.98,
+    0.98
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Pero Ben se quedó solo frente al tubo,",
+   "img": "paginas/p0005.jpg",
+   "caja_rel": [
+    0,
+    0.37,
+    1,
+    0.56
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "y empezó a hablarle: de las miradas, de la gente que esconde a sus hijos cuando lo ve.",
+   "vinetas": [
+    {
+     "img": "paginas/p0005.jpg",
+     "caja_rel": [
+      0,
+      0.57,
+      0.6,
+      0.77
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p0005.jpg",
+     "caja_rel": [
+      0.55,
+      0.57,
+      1,
+      0.77
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Y el simbionte le respondió: «Yo te ayudo».",
+   "img": "paginas/p0006.jpg",
+   "caja_rel": [
+    0.35,
+    0,
+    0.68,
+    0.33
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Ben presionó el botón…",
+   "img": "paginas/p0006.jpg",
+   "caja_rel": [
+    0.15,
+    0.3,
+    0.4,
+    0.43
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "y el traje lo cubrió por completo.",
+   "img": "paginas/p0006.jpg",
+   "caja_rel": [
+    0,
+    0.35,
+    1,
+    0.82
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Había encontrado al anfitrión perfecto.",
+   "img": "paginas/p0007.jpg",
+   "caja_rel": [
+    0.05,
+    0.1,
+    0.98,
+    0.95
+   ],
+   "mov": "zoom_out"
+  },
+  {
+   "texto": "Y entonces pasó lo imposible: Ben volvió a ser HUMANO.",
+   "img": "paginas/p0008.jpg",
+   "caja_rel": [
+    0.3,
+    0.62,
+    0.98,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Su piel de piedra desapareció.",
+   "img": "paginas/p0008.jpg",
+   "caja_rel": [
+    0,
+    0.44,
+    1,
+    0.62
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Pero Reed sabía lo peligroso que era el traje y le disparó.",
+   "img": "paginas/p0009.jpg",
+   "caja_rel": [
+    0.3,
+    0.18,
+    0.98,
+    0.48
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Ben, furioso, lo apartó de un golpe y se fue.",
+   "vinetas": [
+    {
+     "img": "paginas/p0010.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.4
+     ],
+     "mov": "pan_der",
+     "impacto": true
+    },
+    {
+     "img": "paginas/p0010.jpg",
+     "caja_rel": [
+      0.3,
+      0.42,
+      0.98,
+      0.95
+     ],
+     "mov": "pan_abajo"
+    }
+   ]
+  },
+  {
+   "texto": "Mientras tanto, en las alcantarillas, una rata olfateó los restos del simbionte…",
+   "img": "paginas/p0011.jpg",
+   "caja_rel": [
+    0.35,
+    0.03,
+    0.64,
+    0.4
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "y el Lagarto también.",
+   "img": "paginas/p0011.jpg",
+   "caja_rel": [
+    0.05,
+    0.42,
+    0.98,
+    0.56
+   ],
+   "mov": "pan_der",
+   "impacto": true
+  },
+  {
+   "texto": "Por primera vez en años, Ben caminaba por la ciudad como un hombre normal.",
+   "vinetas": [
+    {
+     "img": "paginas/p0013.jpg",
+     "caja_rel": [
+      0,
+      0.18,
+      0.5,
+      0.4
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p0013.jpg",
+     "caja_rel": [
+      0.4,
+      0,
+      1,
+      0.18
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Hasta que el traje empezó a sentirse extraño.",
+   "img": "paginas/p0013.jpg",
+   "caja_rel": [
+    0.25,
+    0.65,
+    0.85,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "El Lagarto lo encontró.",
+   "img": "paginas/p0014.jpg",
+   "caja_rel": [
+    0,
+    0.55,
+    0.6,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "«No vine a pelear», le dijo.",
+   "img": "paginas/p0015.jpg",
+   "caja_rel": [
+    0,
+    0,
+    0.55,
+    0.2
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Ben no le creyó: «Es hora de las tortas».",
+   "vinetas": [
+    {
+     "img": "paginas/p0014.jpg",
+     "caja_rel": [
+      0.77,
+      0,
+      0.98,
+      0.43
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p0015.jpg",
+     "caja_rel": [
+      0,
+      0.18,
+      1,
+      0.6
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Pero el Lagarto le habló de algo que Ben conocía muy bien:",
+   "img": "paginas/p0016.jpg",
+   "caja_rel": [
+    0.38,
+    0,
+    0.68,
+    0.5
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "«La gente nos odia porque nos teme».",
+   "img": "paginas/p0016.jpg",
+   "caja_rel": [
+    0.68,
+    0,
+    0.98,
+    0.5
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Y le ofreció ayuda.",
+   "img": "paginas/p0017.jpg",
+   "caja_rel": [
+    0,
+    0,
+    0.42,
+    0.52
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "En su laboratorio, el Lagarto metió a Ben en una cámara para separarlo del traje.",
+   "img": "paginas/p0018.jpg",
+   "caja_rel": [
+    0.3,
+    0,
+    1,
+    0.5
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Pero era una TRAMPA.",
+   "img": "paginas/p0019.jpg",
+   "caja_rel": [
+    0,
+    0.65,
+    0.4,
+    0.82
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "El Lagarto le robó el simbionte…",
+   "vinetas": [
+    {
+     "img": "paginas/p0019.jpg",
+     "caja_rel": [
+      0.7,
+      0,
+      0.97,
+      0.43
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p0019.jpg",
+     "caja_rel": [
+      0.4,
+      0.38,
+      0.8,
+      0.7
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "y Ben volvió a ser de piedra.",
+   "img": "paginas/p0020.jpg",
+   "caja_rel": [
+    0,
+    0.25,
+    1,
+    0.48
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "«Les daré una razón para odiarme».",
+   "img": "paginas/p0020.jpg",
+   "caja_rel": [
+    0,
+    0.73,
+    1,
+    0.98
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Esa noche, algo rompió la pared del Edificio Baxter.",
+   "img": "paginas/p0022.jpg",
+   "caja_rel": [
+    0.5,
+    0.43,
+    0.97,
+    0.98
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "«Hola, Reed Richards».",
+   "img": "paginas/p0023.jpg",
+   "caja_rel": [
+    0.05,
+    0.1,
+    0.98,
+    0.98
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Venom Lagarto lanzó a Sue contra los escombros.",
+   "vinetas": [
+    {
+     "img": "paginas/p0024.jpg",
+     "caja_rel": [
+      0,
+      0.62,
+      1,
+      1
+     ],
+     "mov": "pan_der",
+     "impacto": true
+    },
+    {
+     "img": "paginas/p0024.jpg",
+     "caja_rel": [
+      0.65,
+      0.3,
+      0.98,
+      0.6
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Ben llegó corriendo… pero tarde.",
+   "img": "paginas/p0025.jpg",
+   "caja_rel": [
+    0,
+    0.45,
+    0.48,
+    0.7
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "El monstruo atrapó a Reed,",
+   "img": "paginas/p0026.jpg",
+   "caja_rel": [
+    0.4,
+    0,
+    1,
+    0.45
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "y frente a los ojos de Ben… lo mató.",
+   "img": "paginas/p0027.jpg",
+   "caja_rel": [
+    0,
+    0.42,
+    1,
+    0.6
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Ben lloró sobre el cuerpo de su mejor amigo.",
+   "img": "paginas/p0028.jpg",
+   "caja_rel": [
+    0,
+    0,
+    0.25,
+    0.47
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Pero el simbionte le habló al oído: «Reed era egoísta. Estamos mejor sin él».",
+   "img": "paginas/p0028.jpg",
+   "caja_rel": [
+    0.5,
+    0,
+    0.74,
+    0.47
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Y la Mole respondió: «No hay un nosotros. Ya no hay Cuatro Fantásticos».",
+   "vinetas": [
+    {
+     "img": "paginas/p0028.jpg",
+     "caja_rel": [
+      0.74,
+      0,
+      0.98,
+      0.47
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p0028.jpg",
+     "caja_rel": [
+      0.05,
+      0.48,
+      0.98,
+      1
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "El simbionte saltó de vuelta a Ben,",
+   "img": "paginas/p0029.jpg",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    0.38
+   ],
+   "mov": "pan_der",
+   "impacto": true
+  },
+  {
+   "texto": "y se alimentó de toda su ira, su odio y su dolor.",
+   "vinetas": [
+    {
+     "img": "paginas/p0029.jpg",
+     "caja_rel": [
+      0.31,
+      0.4,
+      0.62,
+      1
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p0029.jpg",
+     "caja_rel": [
+      0.62,
+      0.4,
+      0.97,
+      1
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Ben aplastó al Lagarto.",
+   "img": "paginas/p0030.jpg",
+   "caja_rel": [
+    0.3,
+    0.38,
+    0.9,
+    0.7
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Ya no quedaba nada del héroe.",
+   "img": "paginas/p0030.jpg",
+   "caja_rel": [
+    0.15,
+    0.7,
+    0.98,
+    1
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Sobre el Edificio Baxter nació un nuevo VENOM: el más fuerte que ha existido.",
+   "vinetas": [
+    {
+     "img": "paginas/p0031.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.55
+     ],
+     "mov": "pan_abajo"
+    },
+    {
+     "img": "paginas/p0031.jpg",
+     "caja_rel": [
+      0.1,
+      0.3,
+      0.9,
+      0.75
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "¿Quién crees que podría detenerlo?",
+   "img": "paginas/p0031.jpg",
+   "caja_rel": [
+    0,
+    0.05,
+    1,
+    0.85
+   ],
+   "mov": "zoom_out"
+  }
+ ]
+}
