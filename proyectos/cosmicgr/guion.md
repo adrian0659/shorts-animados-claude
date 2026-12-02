@@ -15,8 +15,8 @@ Paul Scheer y Nick Giovannetti (guion), Gerardo Sandoval (dibujo). Vertical para
 | 13-14 | Por eso juzgaron a Reed Richards en el espacio… y su abogado fue el mismísimo Ghost Rider. |
 | 15-17 | También formó unos nuevos Cuatro Fantásticos con Hulk, Spider-Man y Wolverine, para atrapar a una Skrull que se hacía pasar por Sue Storm. |
 | 19 | Y le contó la historia más loca: cuando la Mole murió, Frank ayudó a Reed a construir una máquina con Doctor Doom… para ir al cielo a rescatarlo. |
-| 19-20 | Llegaron al cielo, pero Ben no quería regresar. Hasta que vio a sus amigos llorando por él… y volvió con ellos. Hasta conocieron al creador, que les dio un final feliz. |
+| 19-20 | Llegaron al cielo, pero Ben no quería regresar. Pero el dolor de sus amigos empezó a destruir el cielo… y Ben decidió volver con ellos. Hasta conocieron al creador, que les dio un final feliz. |
 | 18 | Al final, Frankie le dijo algo que lo destrozó: «Mi papá también es un héroe. Casi nunca está, pero un día se va a sentar aquí a jugar conmigo». |
 | 18 | Y el Ghost Rider más temible del universo… lloró. |
-| 21 | Al despedirse, Frank solo pidió una cosa: no salvar a su familia, solo pasar un último día con ella. |
+| 21 | Cuando Maria volvió con su hija, Frank se despidió con una sonrisa… sabiendo lo que pasaría al día siguiente. |
 | 22 | Pero en la puerta lo esperaba Uatu: «¿Quieres saber mi opinión, Francis Castle?». ¿Qué crees que va a pasar con la historia de Marvel? |
