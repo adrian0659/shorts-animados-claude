@@ -1,0 +1,632 @@
+{
+ "salida": "salida/cosmic_ghost_rider.mp4",
+ "voz": "voz.mp3",
+ "tomas": [
+  {
+   "texto": "Después de morir, Frank Castle, el Punisher,",
+   "img": "paginas/p002.jpg",
+   "caja_rel": [
+    0.45,
+    0,
+    0.85,
+    0.3
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "hizo un trato con el diablo y se volvió Ghost Rider.",
+   "vinetas": [
+    {
+     "img": "paginas/p002.jpg",
+     "caja_rel": [
+      0.72,
+      0,
+      1,
+      0.3
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p002.jpg",
+     "caja_rel": [
+      0.15,
+      0.15,
+      0.8,
+      0.62
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Luego se convirtió en heraldo de Galactus, en la mano derecha de Thanos…",
+   "vinetas": [
+    {
+     "img": "paginas/p002.jpg",
+     "caja_rel": [
+      0.6,
+      0.55,
+      1,
+      0.95
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p002.jpg",
+     "caja_rel": [
+      0,
+      0.75,
+      0.45,
+      1
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "y terminó atrapado en el pasado.",
+   "img": "paginas/p002.jpg",
+   "caja_rel": [
+    0.12,
+    0.5,
+    0.6,
+    0.8
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "Así nació el Cosmic Ghost Rider.",
+   "img": "paginas/p001.jpg",
+   "caja_rel": [
+    0.1,
+    0.3,
+    0.9,
+    0.72
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Y un día, tocó la puerta de una casa en Queens.",
+   "vinetas": [
+    {
+     "img": "paginas/p003.jpg",
+     "caja_rel": [
+      0,
+      0.05,
+      0.82,
+      0.65
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p003.jpg",
+     "caja_rel": [
+      0.72,
+      0.68,
+      1,
+      1
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Era su propia casa… el día antes de que mataran a su familia.",
+   "img": "paginas/p003.jpg",
+   "caja_rel": [
+    0,
+    0.68,
+    0.36,
+    1
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Le abrió un niño con capa: Frankie, su hijo.",
+   "img": "paginas/p005.jpg",
+   "caja_rel": [
+    0.3,
+    0,
+    0.6,
+    0.3
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Y detrás apareció Maria, su esposa.",
+   "img": "paginas/p005.jpg",
+   "caja_rel": [
+    0.6,
+    0.53,
+    1,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Frank no podía decirles la verdad, así que mintió:",
+   "img": "paginas/p006.jpg",
+   "caja_rel": [
+    0,
+    0,
+    0.45,
+    0.33
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "«Soy el tío Fredo, el hermano de Frank».",
+   "img": "paginas/p005.jpg",
+   "caja_rel": [
+    0,
+    0.32,
+    1,
+    0.53
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Frankie quería escuchar historias de superhéroes.",
+   "img": "paginas/p007.jpg",
+   "caja_rel": [
+    0,
+    0,
+    0.33,
+    0.33
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Y Frank le confesó un secreto: «Yo soy el Cosmic Ghost Rider».",
+   "img": "paginas/p007.jpg",
+   "caja_rel": [
+    0,
+    0.33,
+    0.75,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Le contó que, viajando por el espacio, chocó con Uatu el Vigilante…",
+   "vinetas": [
+    {
+     "img": "paginas/p008.jpg",
+     "caja_rel": [
+      0,
+      0,
+      0.48,
+      0.25
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p008.jpg",
+     "caja_rel": [
+      0.72,
+      0.25,
+      1,
+      0.5
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "y luego con el cohete de Reed Richards.",
+   "img": "paginas/p008.jpg",
+   "caja_rel": [
+    0,
+    0.48,
+    0.3,
+    0.75
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Por su culpa, los rayos cósmicos los alcanzaron.",
+   "img": "paginas/p008.jpg",
+   "caja_rel": [
+    0.48,
+    0.48,
+    0.75,
+    0.75
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Él había creado a los Cuatro Fantásticos.",
+   "img": "paginas/p008.jpg",
+   "caja_rel": [
+    0,
+    0.75,
+    1,
+    1
+   ],
+   "mov": "pan_der",
+   "impacto": true
+  },
+  {
+   "texto": "Durante un tiempo fueron los Cinco Fantásticos.",
+   "img": "paginas/p009.jpg",
+   "caja_rel": [
+    0,
+    0.62,
+    0.48,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Hasta que en una pelea casi mata a unos moloides…",
+   "img": "paginas/p009.jpg",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    0.6
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "y Reed lo sacó del equipo.",
+   "img": "paginas/p009.jpg",
+   "caja_rel": [
+    0.48,
+    0.62,
+    0.75,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Luego volvió a ser heraldo de Galactus,",
+   "img": "paginas/p010.jpg",
+   "caja_rel": [
+    0.2,
+    0,
+    0.65,
+    0.4
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "y se peleó con Silver Surfer por el puesto.",
+   "img": "paginas/p011.jpg",
+   "caja_rel": [
+    0.65,
+    0,
+    1,
+    0.33
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Cuando Galactus quiso comerse la Tierra,",
+   "img": "paginas/p011.jpg",
+   "caja_rel": [
+    0.15,
+    0.33,
+    0.95,
+    0.66
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Frank lo convenció de ir a comer a otro planeta: el Mundo Trono de los Skrulls.",
+   "vinetas": [
+    {
+     "img": "paginas/p012.jpg",
+     "caja_rel": [
+      0.33,
+      0,
+      1,
+      0.3
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p012.jpg",
+     "caja_rel": [
+      0,
+      0.66,
+      1,
+      1
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Por eso juzgaron a Reed Richards en el espacio…",
+   "img": "paginas/p013.jpg",
+   "caja_rel": [
+    0.2,
+    0.3,
+    0.72,
+    0.9
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "y su abogado fue el mismísimo Ghost Rider.",
+   "vinetas": [
+    {
+     "img": "paginas/p013.jpg",
+     "caja_rel": [
+      0.55,
+      0.2,
+      1,
+      0.65
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p014.jpg",
+     "caja_rel": [
+      0.5,
+      0.4,
+      1,
+      0.75
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "También formó unos nuevos Cuatro Fantásticos con Hulk, Spider-Man y Wolverine,",
+   "img": "paginas/p016.jpg",
+   "caja_rel": [
+    0,
+    0.3,
+    1,
+    0.72
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "para atrapar a una Skrull que se hacía pasar por Sue Storm.",
+   "vinetas": [
+    {
+     "img": "paginas/p016.jpg",
+     "caja_rel": [
+      0.35,
+      0.02,
+      0.65,
+      0.3
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p017.jpg",
+     "caja_rel": [
+      0.08,
+      0.55,
+      0.38,
+      1
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Y le contó la historia más loca: cuando la Mole murió,",
+   "img": "paginas/p019.jpg",
+   "caja_rel": [
+    0,
+    0,
+    0.65,
+    0.3
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Frank ayudó a Reed a construir una máquina con Doctor Doom… para ir al cielo a rescatarlo.",
+   "vinetas": [
+    {
+     "img": "paginas/p019.jpg",
+     "caja_rel": [
+      0.42,
+      0.3,
+      1,
+      0.65
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p019.jpg",
+     "caja_rel": [
+      0,
+      0.65,
+      0.65,
+      1
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Llegaron al cielo, pero Ben no quería regresar.",
+   "img": "paginas/p019.jpg",
+   "caja_rel": [
+    0.62,
+    0.65,
+    1,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Pero el dolor de sus amigos empezó a destruir el cielo…",
+   "img": "paginas/p020.jpg",
+   "caja_rel": [
+    0,
+    0,
+    0.33,
+    0.4
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "y Ben decidió volver con ellos.",
+   "img": "paginas/p020.jpg",
+   "caja_rel": [
+    0.33,
+    0,
+    0.66,
+    0.4
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Hasta conocieron al creador, que les dio un final feliz.",
+   "vinetas": [
+    {
+     "img": "paginas/p020.jpg",
+     "caja_rel": [
+      0,
+      0.42,
+      1,
+      0.62
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/p020.jpg",
+     "caja_rel": [
+      0.35,
+      0.62,
+      0.66,
+      1
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Al final, Frankie le dijo algo que lo destrozó:",
+   "img": "paginas/p018.jpg",
+   "caja_rel": [
+    0,
+    0.37,
+    1,
+    0.6
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "«Mi papá también es un héroe. Casi nunca está, pero un día se va a sentar aquí a jugar conmigo».",
+   "vinetas": [
+    {
+     "img": "paginas/p018.jpg",
+     "caja_rel": [
+      0,
+      0.62,
+      0.4,
+      1
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p018.jpg",
+     "caja_rel": [
+      0.4,
+      0.6,
+      1,
+      1
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Y el Ghost Rider más temible del universo… lloró.",
+   "img": "paginas/p018.jpg",
+   "caja_rel": [
+    0.45,
+    0.62,
+    1,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Cuando Maria volvió con su hija, Frank se despidió con una sonrisa…",
+   "vinetas": [
+    {
+     "img": "paginas/p021.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.3
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/p021.jpg",
+     "caja_rel": [
+      0.25,
+      0.58,
+      0.65,
+      1
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "sabiendo lo que pasaría al día siguiente.",
+   "img": "paginas/p003.jpg",
+   "caja_rel": [
+    0.15,
+    0.05,
+    0.82,
+    0.5
+   ],
+   "mov": "zoom_out"
+  },
+  {
+   "texto": "Pero en la puerta lo esperaba Uatu:",
+   "img": "paginas/p022.jpg",
+   "caja_rel": [
+    0.05,
+    0,
+    1,
+    0.6
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "«¿Quieres saber mi opinión, Francis Castle?».",
+   "img": "paginas/p022.jpg",
+   "caja_rel": [
+    0.3,
+    0.02,
+    0.95,
+    0.45
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "¿Qué crees que va a pasar con la historia de Marvel?",
+   "img": "paginas/p001.jpg",
+   "caja_rel": [
+    0.1,
+    0.3,
+    0.9,
+    0.72
+   ],
+   "mov": "zoom_out"
+  }
+ ]
+}
