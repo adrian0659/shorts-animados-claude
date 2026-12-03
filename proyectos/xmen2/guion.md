@@ -4,7 +4,7 @@ Jed MacKay (guion), Ryan Stegman (dibujo). Vertical, sin límite de tiempo. Voz 
 
 | Págs. | Narración |
 |---|---|
-| p11, p19 | Después de que Juggernaut fuera disparado como una bala contra una nave alienígena, los X-Men descubrieron algo peor: la invasión no era real. Y el mutante que la creó… terminó en la Fábrica, en una cama, junto a Magneto y Bestia. Pero para el resto del mundo, estaba muerto. |
+| p11, p12 | Los X-Men dispararon a Juggernaut como una bala humana contra una nave alienígena… y eso ni siquiera fue lo más loco de este cómic. Porque la invasión entera… era mentira. |
 | p02 | Todo empezó en un callejón de San Francisco. Ben Liu, un hombre sin hogar, sostenía un letrero: «Sobreviviente de abducción alienígena. Ayuda, por favor». |
 | p02 | Keith, su trabajador social, trató de calmarlo. Pero Ben solo repetía: «Ya vienen… vienen por mí otra vez». Y sus ojos se encendieron. |
 | p02 | En ese momento, el cielo de San Francisco se llenó de platillos voladores. |
