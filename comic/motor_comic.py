@@ -37,7 +37,7 @@ import sys
 import unicodedata
 
 import numpy as np
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import paneles  # noqa: E402
@@ -209,9 +209,50 @@ def vista(img, caja, mov, u):
     return ax, ay, ax + vw2, ay + vh2
 
 
+COMPLETO = False  # plan "encuadre": "completo" -> las viñetas anchas se ven enteras sobre fondo desenfocado
+
+
+def cuadro_completo(img, caja, mov, u, t_local, impacto):
+    """Viñeta ancha: se ve de alto completo (cabezas y pies) ocupando al menos 55% de la pantalla,
+    y la cámara recorre la viñeta de lado a lado para mostrar a todos. Fondo: la misma viñeta desenfocada."""
+    x0, y0, x1, y1 = caja
+    bw, bh = x1 - x0, y1 - y0
+    e = suave(u)
+    H = min(ALTO, max(ANCHO * bh / bw, 0.55 * ALTO))
+    z = {"zoom_in": 1 - 0.05 * e, "zoom_out": 0.95 + 0.05 * e}.get(mov, 1.0)
+    vh = bh * z
+    vw = min(bw, vh * ANCHO / H)
+    vh = vw * H / ANCHO
+    dir_ = -1 if mov == "pan_izq" else 1
+    px = (-1 + 2 * e) * dir_
+    cx = (x0 + x1) / 2 + px * (bw - vw) / 2
+    cy = (y0 + y1) / 2
+    dx = dy = 0.0
+    if impacto and t_local < 0.35:
+        k = 1 - t_local / 0.35
+        vw, vh = vw * (1 - 0.06 * k), vh * (1 - 0.06 * k)
+        rng = np.random.default_rng(int(t_local * 1000))
+        dx, dy = rng.uniform(-1, 1, 2) * 0.02 * k * np.array([vw, vh])
+    fx0 = min(max(0, cx - vw / 2 + dx), img.width - vw)
+    fy0 = min(max(0, cy - vh / 2 + dy), img.height - vh)
+    fg = img.resize((ANCHO, int(round(H))), Image.BICUBIC, box=(fx0, fy0, fx0 + vw, fy0 + vh))
+    asp = ANCHO / ALTO
+    bgw = min(bw, bh * asp)
+    bgx = (x0 + x1) / 2 - bgw / 2
+    bg = img.resize((ANCHO // 8, ALTO // 8), Image.BILINEAR, box=(bgx, y0, bgx + bgw, y0 + bgw / asp))
+    bg = bg.filter(ImageFilter.GaussianBlur(6)).resize((ANCHO, ALTO), Image.BILINEAR)
+    bg = ImageEnhance.Brightness(bg).enhance(0.45)
+    bg.paste(fg, (0, (ALTO - fg.height) // 2))
+    return bg
+
+
 def cuadro(v, base, u, t_local):
     ruta, caja = caja_de(v, base)
     img = pagina(ruta)
+    if COMPLETO:
+        bw, bh = caja[2] - caja[0], caja[3] - caja[1]
+        if bw / bh > (ANCHO / ALTO) * 1.15:
+            return cuadro_completo(img, caja, v.get("mov", "auto"), u, t_local, v.get("impacto"))
     x0, y0, x1, y1 = vista(img, caja, v.get("mov", "auto"), u)
     if v.get("impacto") and t_local < 0.35:  # golpe: entra más cerca y tiembla
         k = 1 - t_local / 0.35
@@ -305,7 +346,8 @@ def main():
     base = os.path.dirname(os.path.abspath(ruta_plan))
     with open(ruta_plan) as fh:
         plan = json.load(fh)
-    global ANCHO, ALTO
+    global ANCHO, ALTO, COMPLETO
+    COMPLETO = plan.get("encuadre") == "completo"
     if plan.get("formato") == "horizontal":  # 16:9 para YouTube
         ANCHO, ALTO = 1920, 1080
     tiempos, total = tiempos_tomas(plan, base)

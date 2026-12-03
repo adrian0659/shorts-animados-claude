@@ -1,0 +1,782 @@
+{
+ "salida": "salida/xmen2.mp4",
+ "voz": "voz.mp3",
+ "tomas": [
+  {
+   "texto": "Los X-Men dispararon a Juggernaut como una bala humana contra una nave alienígena…",
+   "img": "paginas/p11.png",
+   "caja_rel": [
+    0.05,
+    0.24,
+    0.98,
+    0.58
+   ],
+   "mov": "pan_der",
+   "impacto": true
+  },
+  {
+   "texto": "y eso ni siquiera fue lo más loco de este cómic.",
+   "img": "paginas/p11.png",
+   "caja_rel": [
+    0.4,
+    0.58,
+    1,
+    0.76
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Porque la invasión entera… era MENTIRA.",
+   "img": "paginas/p12.png",
+   "caja_rel": [
+    0.05,
+    0.5,
+    0.95,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Todo empezó en un callejón de San Francisco.",
+   "img": "paginas/p02.png",
+   "caja_rel": [
+    0.1,
+    0.0,
+    0.9,
+    0.56
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Ben Liu, un hombre sin hogar, sostenía un letrero: «Sobreviviente de abducción alienígena. Ayuda, por favor».",
+   "img": "paginas/p02.png",
+   "caja_rel": [
+    0,
+    0.2,
+    0.7,
+    0.58
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "Keith, su trabajador social, trató de calmarlo.",
+   "img": "paginas/p02.png",
+   "caja_rel": [
+    0.02,
+    0.6,
+    0.35,
+    0.97
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Pero Ben solo repetía: «Ya vienen… vienen por mí otra vez».",
+   "img": "paginas/p02.png",
+   "caja_rel": [
+    0.36,
+    0.6,
+    0.64,
+    0.97
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Y sus ojos se encendieron.",
+   "img": "paginas/p02.png",
+   "caja_rel": [
+    0.64,
+    0.6,
+    0.98,
+    0.97
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "En ese momento, el cielo de San Francisco se llenó de platillos voladores.",
+   "vinetas": [
+    {
+     "img": "paginas/p04.png",
+     "caja_rel": [
+      0.02,
+      0.03,
+      0.55,
+      0.4
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/p06.png",
+     "caja_rel": [
+      0.2,
+      0.8,
+      1,
+      1
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "A bordo del Marauder, Cíclope explicó la misión:",
+   "img": "paginas/p03.png",
+   "caja_rel": [
+    0.53,
+    0.27,
+    0.85,
+    0.58
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Cerebro había detectado a un mutante activándose justo en medio de una invasión alienígena.",
+   "img": "paginas/p03.png",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    0.27
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Así que dividió al equipo.",
+   "img": "paginas/p03.png",
+   "caja_rel": [
+    0,
+    0.57,
+    1,
+    0.95
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Magik, Psylocke y él bajarían a buscar al mutante.",
+   "img": "paginas/p04.png",
+   "caja_rel": [
+    0.02,
+    0.42,
+    0.98,
+    1
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Temper, Juggernaut y Kid Omega se encargarían de los aliens.",
+   "vinetas": [
+    {
+     "img": "paginas/p06.png",
+     "caja_rel": [
+      0.02,
+      0.58,
+      0.75,
+      0.8
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/p06.png",
+     "caja_rel": [
+      0.02,
+      0.25,
+      0.35,
+      0.56
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Kid Omega enlazó su mente con todo el equipo.",
+   "img": "paginas/p04.png",
+   "caja_rel": [
+    0.02,
+    0.03,
+    0.55,
+    0.4
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Y Cíclope corrió entre platillos voladores, con dos guerreras de espadas a su lado:",
+   "img": "paginas/p04.png",
+   "caja_rel": [
+    0.02,
+    0.42,
+    0.98,
+    1
+   ],
+   "mov": "zoom_out"
+  },
+  {
+   "texto": "«A los trece años, así me imaginaba el cielo».",
+   "img": "paginas/p04.png",
+   "caja_rel": [
+    0.22,
+    0.42,
+    0.7,
+    0.98
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Mientras tanto, Kid Omega conectó su cerebro a la nave y disparó balas mentales contra los platillos.",
+   "vinetas": [
+    {
+     "img": "paginas/p05.png",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.42
+     ],
+     "mov": "pan_abajo",
+     "impacto": true
+    },
+    {
+     "img": "paginas/p05.png",
+     "caja_rel": [
+      0.05,
+      0.4,
+      0.8,
+      0.72
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Pero Juggernaut quería algo más grande: la nave nodriza.",
+   "vinetas": [
+    {
+     "img": "paginas/p05.png",
+     "caja_rel": [
+      0.1,
+      0.72,
+      1,
+      1
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p06.png",
+     "caja_rel": [
+      0.25,
+      0.8,
+      1,
+      1
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Kid Omega le ordenó entrar en el cañón de la nave, y Juggernaut aceptó encantado.",
+   "img": "paginas/p06.png",
+   "caja_rel": [
+    0.0,
+    0.15,
+    1,
+    0.55
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Temper le chocó el puño: «¿Estás seguro?».",
+   "img": "paginas/p09.png",
+   "caja_rel": [
+    0.0,
+    0.33,
+    0.55,
+    0.97
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "«Nada puede detener a Juggernaut».",
+   "img": "paginas/p09.png",
+   "caja_rel": [
+    0.3,
+    0.33,
+    0.98,
+    0.66
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Kid Omega gritó: «¡FUEGO!».",
+   "img": "paginas/p10.png",
+   "caja_rel": [
+    0.33,
+    0.02,
+    0.56,
+    0.58
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Y Juggernaut salió disparado como una bala humana… y atravesó la nave nodriza.",
+   "vinetas": [
+    {
+     "img": "paginas/p10.png",
+     "caja_rel": [
+      0.55,
+      0.02,
+      0.98,
+      0.58
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p11.png",
+     "caja_rel": [
+      0.05,
+      0.24,
+      0.98,
+      0.58
+     ],
+     "mov": "pan_der",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "¡BOOM!",
+   "img": "paginas/p11.png",
+   "caja_rel": [
+    0.4,
+    0.58,
+    1,
+    0.76
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "En tierra, Cíclope, Psylocke y Magik peleaban contra soldados en armadura.",
+   "img": "paginas/p07.png",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    0.52
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Pero Cíclope notó algo raro: estos aliens no se parecían a ninguna especie conocida.",
+   "img": "paginas/p08.png",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    0.22
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Magik atrapó a uno,",
+   "img": "paginas/p08.png",
+   "caja_rel": [
+    0.3,
+    0.4,
+    0.8,
+    0.64
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "y Psylocke entró en su mente.",
+   "img": "paginas/p08.png",
+   "caja_rel": [
+    0.4,
+    0.62,
+    1,
+    0.8
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Pero no había nada. El alien no tenía pensamientos.",
+   "img": "paginas/p12.png",
+   "caja_rel": [
+    0.68,
+    0.02,
+    0.98,
+    0.42
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "«Cíclope… nada de esto es real».",
+   "img": "paginas/p12.png",
+   "caja_rel": [
+    0.35,
+    0.02,
+    0.68,
+    0.42
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Magik lo confirmó: las naves destruidas no explotaban, simplemente se desvanecían en humo.",
+   "img": "paginas/p12.png",
+   "caja_rel": [
+    0,
+    0.5,
+    1,
+    1
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "Entonces Cíclope lo entendió.",
+   "img": "paginas/p13.png",
+   "caja_rel": [
+    0.0,
+    0.0,
+    0.85,
+    0.42
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "No era una invasión. Era su mutante.",
+   "img": "paginas/p13.png",
+   "caja_rel": [
+    0.0,
+    0.0,
+    1,
+    0.42
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Sin saberlo, Ben estaba creando todo con su mente.",
+   "img": "paginas/p15.png",
+   "caja_rel": [
+    0.0,
+    0.7,
+    0.62,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Tenían que encontrarlo antes de que alguien más se diera cuenta.",
+   "vinetas": [
+    {
+     "img": "paginas/p13.png",
+     "caja_rel": [
+      0.05,
+      0.4,
+      0.95,
+      0.6
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/p13.png",
+     "caja_rel": [
+      0,
+      0.6,
+      1,
+      1
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Lo hallaron rodeado de soldados alienígenas.",
+   "img": "paginas/p14.png",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    0.28
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Cíclope los destruyó con un rayo:",
+   "img": "paginas/p14.png",
+   "caja_rel": [
+    0.0,
+    0.27,
+    0.5,
+    0.48
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "«Sé que tienes miedo. Somos los X-Men. Venimos a ayudar».",
+   "img": "paginas/p14.png",
+   "caja_rel": [
+    0.12,
+    0.48,
+    0.88,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "«Me llamo Scott. Soy mutante… y tú también».",
+   "img": "paginas/p15.png",
+   "caja_rel": [
+    0.0,
+    0.48,
+    1,
+    0.7
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Pero Ben no podía creerlo: «Soy demasiado viejo. Lo habría sabido».",
+   "vinetas": [
+    {
+     "img": "paginas/p15.png",
+     "caja_rel": [
+      0.7,
+      0.05,
+      1,
+      0.45
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p15.png",
+     "caja_rel": [
+      0.0,
+      0.7,
+      0.62,
+      1
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Sus poderes habían despertado ese mismo día. Ya de adulto.",
+   "img": "paginas/p15.png",
+   "caja_rel": [
+    0.6,
+    0.7,
+    1,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Ben estalló de miedo y lanzó a los X-Men por los aires: «¡Me quieren llevar en su nave!».",
+   "img": "paginas/p16.png",
+   "caja_rel": [
+    0,
+    0.03,
+    1,
+    0.55
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Entonces Cíclope dio una orden extraña:",
+   "img": "paginas/p16.png",
+   "caja_rel": [
+    0.02,
+    0.68,
+    0.35,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "«Solo comunicación mental. Nadie hable en voz alta».",
+   "img": "paginas/p16.png",
+   "caja_rel": [
+    0.33,
+    0.68,
+    1,
+    1
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "«Fui abducido. Hubo una luz… me hicieron cosas».",
+   "img": "paginas/p17.png",
+   "caja_rel": [
+    0.15,
+    0.12,
+    0.85,
+    0.48
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Cíclope le suplicó que se calmara.",
+   "img": "paginas/p17.png",
+   "caja_rel": [
+    0.1,
+    0.02,
+    0.98,
+    0.13
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Pero Ben solo dijo: «Nunca voy a volver».",
+   "img": "paginas/p17.png",
+   "caja_rel": [
+    0.02,
+    0.72,
+    0.42,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Y desapareció en una explosión.",
+   "img": "paginas/p17.png",
+   "caja_rel": [
+    0.42,
+    0.72,
+    1,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "«Se fue».",
+   "img": "paginas/p18.png",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    0.33
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Keith no podía creerlo: «¿Ben era mutante?».",
+   "img": "paginas/p18.png",
+   "caja_rel": [
+    0.0,
+    0.65,
+    0.4,
+    0.97
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Y Cíclope respondió: «Lo era. Como tantos que he conocido».",
+   "img": "paginas/p18.png",
+   "caja_rel": [
+    0.0,
+    0.33,
+    1,
+    0.64
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "De regreso en la Fábrica, en Alaska, Cíclope lo explicó todo:",
+   "vinetas": [
+    {
+     "img": "paginas/p19.png",
+     "caja_rel": [
+      0.0,
+      0.0,
+      1,
+      0.2
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/p19.png",
+     "caja_rel": [
+      0.0,
+      0.15,
+      0.6,
+      0.95
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "para el mundo, Ben Liu se quemó a sí mismo hasta desaparecer.",
+   "img": "paginas/p17.png",
+   "caja_rel": [
+    0.42,
+    0.72,
+    1,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Pero eso era justo lo que necesitaban que creyeran.",
+   "img": "paginas/p19.png",
+   "caja_rel": [
+    0.0,
+    0.15,
+    0.5,
+    0.95
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Magik y Kid Omega fingieron su muerte…",
+   "img": "paginas/p18.png",
+   "caja_rel": [
+    0.4,
+    0.65,
+    1,
+    0.97
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "y Ben estaba vivo, en una cama, junto a Bestia y Magneto.",
+   "img": "paginas/p19.png",
+   "caja_rel": [
+    0.05,
+    0.2,
+    0.98,
+    0.95
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "«Ahora nos toca averiguar qué le pasó».",
+   "img": "paginas/p19.png",
+   "caja_rel": [
+    0.3,
+    0.25,
+    0.98,
+    0.78
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "¿Quién crees que le hizo esto a Ben?",
+   "img": "paginas/p01.png",
+   "caja_rel": [
+    0,
+    0.25,
+    1,
+    1
+   ],
+   "mov": "zoom_out"
+  }
+ ],
+ "encuadre": "completo"
+}
