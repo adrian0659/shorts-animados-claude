@@ -6,10 +6,10 @@
    "texto": "Después de que Beta Ray Bill levantara el martillo de Thor,",
    "img": "paginas/p21.png",
    "caja_rel": [
-    0.02,
-    0.75,
-    0.97,
-    1
+    0.18,
+    0.62,
+    0.78,
+    0.97
    ],
    "mov": "zoom_in",
    "impacto": true
@@ -18,10 +18,10 @@
    "texto": "el mismísimo Odín bajó del cielo…",
    "img": "paginas/p23.png",
    "caja_rel": [
-    0.05,
-    0.55,
-    0.95,
-    1
+    0.12,
+    0.53,
+    0.8,
+    0.8
    ],
    "mov": "pan_abajo",
    "impacto": true
@@ -31,9 +31,9 @@
    "img": "paginas/p23.png",
    "caja_rel": [
     0.05,
-    0.6,
+    0.53,
     0.95,
-    0.98
+    0.93
    ],
    "mov": "zoom_out"
   },
@@ -546,10 +546,10 @@
    "texto": "Beta Ray Bill era digno de levantar a Mjolnir. Tenía el poder de Thor.",
    "img": "paginas/p21.png",
    "caja_rel": [
-    0.02,
-    0.72,
-    0.97,
-    1
+    0.18,
+    0.62,
+    0.78,
+    0.97
    ],
    "mov": "zoom_in"
   },
@@ -595,10 +595,10 @@
    "texto": "Entonces se escuchó una voz desde el cielo: era Odín.",
    "img": "paginas/p23.png",
    "caja_rel": [
-    0.05,
-    0.55,
-    0.75,
-    1
+    0.12,
+    0.53,
+    0.8,
+    0.8
    ],
    "mov": "pan_abajo"
   },
@@ -607,9 +607,9 @@
    "img": "paginas/p23.png",
    "caja_rel": [
     0.25,
-    0.55,
-    0.75,
-    0.8
+    0.53,
+    0.68,
+    0.72
    ],
    "mov": "zoom_in"
   },
