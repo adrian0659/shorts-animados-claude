@@ -5,7 +5,8 @@ Páginas: p01 = portada, p02 = página 1 del cómic, etc.
 
 | Págs. | Narración |
 |---|---|
-| p02-p04 | Después de que una galaxia entera explotara, alguien tomó el corazón de una estrella… y forjó con él un martillo. Su trueno se escuchó en mil millones de mundos. |
+| p21-p23 | Después de que Beta Ray Bill levantara el martillo de Thor, el mismísimo Odín bajó del cielo… y se lo llevó a Asgard pensando que era su hijo. Mientras el verdadero Thor se quedaba en la Tierra, sin poderes. |
+| p02-p04 | Pero todo empezó con un martillo forjado del corazón de una estrella. Su trueno se escuchó en mil millones de mundos. |
 | p05 | Mientras tanto, en Chicago, el doctor Donald Blake paseaba por el parque. Nadie sabía que dentro de ese hombre con bastón vivía el poderoso Thor. |
 | p06 | De pronto, unos agentes lo metieron a la fuerza en un auto. Al volante estaba Nick Fury, el director de SHIELD. |
 | p07 | Fury sabía su secreto. Y necesitaba su otra mitad. |
