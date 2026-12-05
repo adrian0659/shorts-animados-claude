@@ -1,0 +1,596 @@
+{
+ "salida": "salida/xmen1.mp4",
+ "voz": "voz.mp3",
+ "tomas": [
+  {
+   "texto": "Después de perderlo todo, los X-Men se mudaron…",
+   "img": "paginas/P00001.jpg",
+   "caja_rel": [
+    0,
+    0.1,
+    1,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "a una fábrica de CENTINELAS.",
+   "img": "paginas/P00003.jpg",
+   "caja_rel": [
+    0,
+    0.2,
+    1,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Krakoa, la isla de los mutantes, ya no existe.",
+   "img": "paginas/P00016.jpg",
+   "caja_rel": [
+    0.07,
+    0.27,
+    0.62,
+    0.6
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Y ahora los X-Men viven en Alaska, en la vieja fábrica donde Orchis construía robots para cazarlos.",
+   "vinetas": [
+    {
+     "img": "paginas/P00003.jpg",
+     "caja_rel": [
+      0.1,
+      0,
+      0.95,
+      0.2
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/P00010.jpg",
+     "caja_rel": [
+      0,
+      0.4,
+      1,
+      1
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "La jefa de policía del pueblo de Merle llega a conocerlos.",
+   "img": "paginas/P00004.jpg",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    0.3
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "La recibe Bestia, que le muestra los huertos…",
+   "vinetas": [
+    {
+     "img": "paginas/P00004.jpg",
+     "caja_rel": [
+      0,
+      0.6,
+      1,
+      1
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/P00009.jpg",
+     "caja_rel": [
+      0,
+      0,
+      0.62,
+      0.37
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "y a un mutante que es solo un esqueleto dentro de una burbuja rosa.",
+   "img": "paginas/P00009.jpg",
+   "caja_rel": [
+    0.05,
+    0.37,
+    0.95,
+    0.66
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Pero ella no viene de visita.",
+   "img": "paginas/P00010.jpg",
+   "caja_rel": [
+    0,
+    0,
+    0.35,
+    0.4
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "El pueblo vivía de esa fábrica, y desde que cerró, todos se quedaron sin trabajo.",
+   "vinetas": [
+    {
+     "img": "paginas/P00015.jpg",
+     "caja_rel": [
+      0.05,
+      0,
+      0.95,
+      0.24
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/P00010.jpg",
+     "caja_rel": [
+      0.68,
+      0,
+      1,
+      0.4
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Mientras tanto, lejos de ahí, Cíclope dirige un ataque:",
+   "vinetas": [
+    {
+     "img": "paginas/P00005.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.27
+     ],
+     "mov": "pan_izq"
+    },
+    {
+     "img": "paginas/P00005.jpg",
+     "caja_rel": [
+      0,
+      0.27,
+      1,
+      0.73
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Psylocke, Magik, Juggernaut, Kid Omega y Temper caen sobre una base de la Cuarta Escuela.",
+   "vinetas": [
+    {
+     "img": "paginas/P00006.jpg",
+     "caja_rel": [
+      0,
+      0.33,
+      1,
+      0.85
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/P00008.jpg",
+     "caja_rel": [
+      0,
+      0.1,
+      1,
+      1
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Son lo que queda de Orchis.",
+   "img": "paginas/P00007.jpg",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    0.28
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Creen que la próxima especie será una mezcla de humano, máquina y mutante…",
+   "img": "paginas/P00013.jpg",
+   "caja_rel": [
+    0,
+    0.62,
+    0.45,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "y para crearla, secuestran mutantes.",
+   "img": "paginas/P00011.jpg",
+   "caja_rel": [
+    0,
+    0.38,
+    1,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Cerebro detectó a seis nuevos mutantes ahí dentro.",
+   "img": "paginas/P00014.jpg",
+   "caja_rel": [
+    0,
+    0,
+    0.58,
+    0.65
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Y Wolverine, que fue a investigar, desapareció.",
+   "img": "paginas/P00014.jpg",
+   "caja_rel": [
+    0.58,
+    0.08,
+    1,
+    0.95
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "Los X-Men arrasan la base",
+   "vinetas": [
+    {
+     "img": "paginas/P00013.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.3
+     ],
+     "mov": "pan_der",
+     "impacto": true
+    },
+    {
+     "img": "paginas/P00012.jpg",
+     "caja_rel": [
+      0,
+      0.62,
+      1,
+      0.9
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "y encuentran a Logan, herido, pero vivo.",
+   "img": "paginas/P00019.jpg",
+   "caja_rel": [
+    0,
+    0.58,
+    0.66,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "En Alaska, la jefa conoce a Magneto, que ya casi no tiene poderes.",
+   "img": "paginas/P00022.jpg",
+   "caja_rel": [
+    0.05,
+    0,
+    0.95,
+    0.6
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Aun así, le deja algo claro:",
+   "img": "paginas/P00023.jpg",
+   "caja_rel": [
+    0,
+    0.2,
+    1,
+    0.4
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "«Nunca he sido amigable. Yo existo para ser temido».",
+   "img": "paginas/P00023.jpg",
+   "caja_rel": [
+    0,
+    0.63,
+    1,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Pero en la base pasa algo IMPOSIBLE:",
+   "img": "paginas/P00024.jpg",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    0.35
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "los seis mutantes… son adultos.",
+   "img": "paginas/P00024.jpg",
+   "caja_rel": [
+    0.5,
+    0.35,
+    1,
+    0.66
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Y el gen X siempre se activa en la pubertad.",
+   "img": "paginas/P00029.jpg",
+   "caja_rel": [
+    0.3,
+    0.05,
+    1,
+    0.4
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Los seis atacan a los X-Men.",
+   "vinetas": [
+    {
+     "img": "paginas/P00025.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.3
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/P00026.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.3
+     ],
+     "mov": "pan_der",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "«¿Quién se activa siendo adulto?», pregunta Cíclope.",
+   "img": "paginas/P00025.jpg",
+   "caja_rel": [
+    0,
+    0.3,
+    1,
+    0.6
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "«Nosotros. El juego cambió».",
+   "img": "paginas/P00024.jpg",
+   "caja_rel": [
+    0,
+    0.66,
+    1,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Porque la Cuarta Escuela solo era una fachada.",
+   "img": "paginas/P00026.jpg",
+   "caja_rel": [
+    0,
+    0.4,
+    0.33,
+    1
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "Detrás estaba 3K, que había creado a esos mutantes… y ahora venía a recuperarlos.",
+   "vinetas": [
+    {
+     "img": "paginas/P00026.jpg",
+     "caja_rel": [
+      0.35,
+      0.55,
+      1,
+      0.78
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/P00025.jpg",
+     "caja_rel": [
+      0,
+      0.6,
+      0.68,
+      1
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Magik saca a todos a tiempo, justo antes de que caigan las bombas.",
+   "vinetas": [
+    {
+     "img": "paginas/P00027.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.72
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    },
+    {
+     "img": "paginas/P00027.jpg",
+     "caja_rel": [
+      0.1,
+      0.72,
+      0.9,
+      0.98
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Ya en casa, Wolverine le dice a Cíclope que está cansado de perder.",
+   "vinetas": [
+    {
+     "img": "paginas/P00028.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.3
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/P00028.jpg",
+     "caja_rel": [
+      0.49,
+      0.3,
+      1,
+      0.62
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "«No puedo volver a empezar de cero. No me busques, Slim».",
+   "img": "paginas/P00028.jpg",
+   "caja_rel": [
+    0,
+    0.62,
+    0.55,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Y se va.",
+   "img": "paginas/P00028.jpg",
+   "caja_rel": [
+    0.55,
+    0.62,
+    1,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "En la azotea, Cíclope y Bestia brindan.",
+   "img": "paginas/P00030.jpg",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    0.65
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "El pueblo los acepta… más o menos.",
+   "img": "paginas/P00030.jpg",
+   "caja_rel": [
+    0.33,
+    0.65,
+    1,
+    1
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Pero esa misma noche, sobre las casas de Merle, una enorme criatura se levanta de la nieve.",
+   "img": "paginas/P00031.jpg",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "mov": "pan_abajo",
+   "impacto": true
+  },
+  {
+   "texto": "Y en las sombras, los cuatro líderes de 3K esperan.",
+   "img": "paginas/P00033.jpg",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    0.4
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Su jefe, el Presidente, solo dice:",
+   "img": "paginas/P00033.jpg",
+   "caja_rel": [
+    0.75,
+    0,
+    1,
+    0.4
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "«Paciencia. Una gran obra nunca es rápida».",
+   "img": "paginas/P00033.jpg",
+   "caja_rel": [
+    0,
+    0.4,
+    1,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "¿Quién crees que es el Presidente de 3K?",
+   "img": "paginas/P00033.jpg",
+   "caja_rel": [
+    0.75,
+    0,
+    1,
+    0.4
+   ],
+   "mov": "zoom_out"
+  }
+ ]
+}
