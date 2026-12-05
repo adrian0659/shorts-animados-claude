@@ -1,0 +1,419 @@
+{
+ "salida": "salida/deadpool_parte3.mp4",
+ "voz": "voz3.mp3",
+ "encuadre": "completo",
+ "tomas": [
+  {
+   "texto": "Deadpool obligó al profesor Xavier a ver morir a todos sus alumnos…",
+   "img": "paginas03/p05.jpg",
+   "caja_rel": [
+    0.02,
+    0.62,
+    0.98,
+    1
+   ],
+   "mov": "pan_der",
+   "impacto": true
+  },
+  {
+   "texto": "y después fue por Wolverine. Parte tres.",
+   "img": "paginas03/p18.jpg",
+   "caja_rel": [
+    0.02,
+    0.75,
+    0.98,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Taskmaster siguió su rastro durante días.",
+   "img": "paginas03/p04.jpg",
+   "caja_rel": [
+    0.02,
+    0.02,
+    0.98,
+    0.5
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Un rastro de cadáveres.",
+   "img": "paginas03/p03.jpg",
+   "caja_rel": [
+    0.0,
+    0.25,
+    1,
+    0.48
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Deadpool tenía al profesor Xavier amarrado frente a cientos de pantallas.",
+   "vinetas": [
+    {
+     "img": "paginas03/p05.jpg",
+     "caja_rel": [
+      0.02,
+      0.27,
+      0.98,
+      0.45
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas03/p05.jpg",
+     "caja_rel": [
+      0.02,
+      0.62,
+      0.98,
+      1
+     ],
+     "mov": "zoom_out"
+    }
+   ]
+  },
+  {
+   "texto": "«Si te duermes, te perderás lo mejor del show».",
+   "img": "paginas03/p05.jpg",
+   "caja_rel": [
+    0.02,
+    0.45,
+    0.98,
+    0.62
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Y lo obligó a ver cómo masacraba a sus alumnos.",
+   "img": "paginas03/p06.jpg",
+   "caja_rel": [
+    0.02,
+    0.0,
+    0.98,
+    0.2
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Cíclope y su equipo cayeron en una trampa.",
+   "img": "paginas03/p07.jpg",
+   "caja_rel": [
+    0.0,
+    0.0,
+    1,
+    0.4
+   ],
+   "mov": "pan_abajo",
+   "impacto": true
+  },
+  {
+   "texto": "Una sustancia los cubrió y se endureció… hasta que no pudieron respirar.",
+   "img": "paginas03/p07.jpg",
+   "caja_rel": [
+    0.0,
+    0.65,
+    1,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Cannonball intentó abrirse paso… y explotó.",
+   "vinetas": [
+    {
+     "img": "paginas03/p08.jpg",
+     "caja_rel": [
+      0.4,
+      0.0,
+      1,
+      0.33
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas03/p08.jpg",
+     "caja_rel": [
+      0.0,
+      0.35,
+      1,
+      0.53
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Colossus y Rogue quedaron atrapados entre paredes que se cerraban.",
+   "img": "paginas03/p09.jpg",
+   "caja_rel": [
+    0.02,
+    0.52,
+    0.98,
+    1
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "Magneto, el amo del magnetismo, se disolvió en un tanque de ácido.",
+   "img": "paginas03/p13.jpg",
+   "caja_rel": [
+    0.02,
+    0.33,
+    0.62,
+    0.66
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Y Kitty Pryde quedó encerrada para siempre en un cubo infinito, cayendo de un lado a otro sin salida.",
+   "vinetas": [
+    {
+     "img": "paginas03/p13.jpg",
+     "caja_rel": [
+      0.0,
+      0.67,
+      1,
+      1
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas03/p14.jpg",
+     "caja_rel": [
+      0.0,
+      0.02,
+      1,
+      0.4
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Xavier entró en su mente buscando una explicación.",
+   "img": "paginas03/p10.jpg",
+   "caja_rel": [
+    0.02,
+    0.68,
+    0.98,
+    1
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Y Deadpool le mostró la verdad: que todos ellos eran personajes de cómic. Títeres.",
+   "vinetas": [
+    {
+     "img": "paginas03/p11.jpg",
+     "caja_rel": [
+      0.0,
+      0.0,
+      1,
+      0.28
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas03/p12.jpg",
+     "caja_rel": [
+      0.02,
+      0.0,
+      0.98,
+      0.35
+     ],
+     "mov": "pan_abajo"
+    }
+   ]
+  },
+  {
+   "texto": "La mente del telépata más poderoso del mundo no lo soportó. Y se apagó.",
+   "img": "paginas03/p12.jpg",
+   "caja_rel": [
+    0.02,
+    0.37,
+    0.98,
+    0.65
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Wolverine encontró a Arcade,",
+   "img": "paginas03/p15.jpg",
+   "caja_rel": [
+    0.0,
+    0.33,
+    1,
+    0.7
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "el villano que construía las trampas mortales para Deadpool.",
+   "img": "paginas03/p15.jpg",
+   "caja_rel": [
+    0.0,
+    0.7,
+    1,
+    1
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Y lo mató sin pensarlo dos veces.",
+   "img": "paginas03/p16.jpg",
+   "caja_rel": [
+    0.02,
+    0.2,
+    0.98,
+    0.53
+   ],
+   "mov": "pan_der",
+   "impacto": true
+  },
+  {
+   "texto": "Pero llegó tarde: X-23 y Daken, sus hijos, colgaban sobre lanzallamas que los quemaban cada vez que se curaban.",
+   "vinetas": [
+    {
+     "img": "paginas03/p17.jpg",
+     "caja_rel": [
+      0.02,
+      0.0,
+      0.98,
+      0.52
+     ],
+     "mov": "pan_abajo"
+    },
+    {
+     "img": "paginas03/p17.jpg",
+     "caja_rel": [
+      0.02,
+      0.73,
+      0.98,
+      1
+     ],
+     "mov": "pan_der",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Deadpool lo esperaba con una piel de lobo sobre los hombros…",
+   "img": "paginas03/p18.jpg",
+   "caja_rel": [
+    0.02,
+    0.5,
+    0.98,
+    0.74
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "y una espada de carbonadio, el metal que anula el factor de curación.",
+   "img": "paginas03/p18.jpg",
+   "caja_rel": [
+    0.02,
+    0.25,
+    0.98,
+    0.5
+   ],
+   "mov": "pan_der",
+   "impacto": true
+  },
+  {
+   "texto": "«Ya te maté una vez. Y apuesto a que volverás una y otra vez».",
+   "img": "paginas03/p18.jpg",
+   "caja_rel": [
+    0.02,
+    0.0,
+    0.98,
+    0.23
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Pero esta vez… Wolverine no volvió.",
+   "img": "paginas03/p18.jpg",
+   "caja_rel": [
+    0.02,
+    0.75,
+    0.98,
+    1
+   ],
+   "mov": "zoom_out"
+  },
+  {
+   "texto": "Taskmaster siguió el rastro hasta la casa del Doctor Strange.",
+   "img": "paginas03/p20.jpg",
+   "caja_rel": [
+    0.02,
+    0.0,
+    0.98,
+    0.6
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "El Hechicero Supremo yacía entre libros destruidos.",
+   "img": "paginas03/p21.jpg",
+   "caja_rel": [
+    0.02,
+    0.55,
+    0.98,
+    0.75
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Deadpool buscaba algo en esos libros: el Nexo de Todas las Realidades.",
+   "vinetas": [
+    {
+     "img": "paginas03/p21.jpg",
+     "caja_rel": [
+      0.02,
+      0.77,
+      0.98,
+      1
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas03/p22.jpg",
+     "caja_rel": [
+      0.02,
+      0.75,
+      0.98,
+      1
+     ],
+     "mov": "pan_der",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "«Esto no puede ser bueno».",
+   "img": "paginas03/p22.jpg",
+   "caja_rel": [
+    0.02,
+    0.25,
+    0.98,
+    0.48
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "En la parte final: el Punisher, Taskmaster… y el mundo real. Síguenos para no perdértela.",
+   "img": "paginas04/p01.jpg",
+   "caja_rel": [
+    0.02,
+    0.05,
+    0.98,
+    0.95
+   ],
+   "mov": "zoom_out"
+  }
+ ]
+}
