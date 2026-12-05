@@ -1,0 +1,531 @@
+{
+ "salida": "salida/deadpool_parte2.mp4",
+ "voz": "voz2.mp3",
+ "encuadre": "completo",
+ "tomas": [
+  {
+   "texto": "Deadpool aplastó a Thor con su propio martillo…",
+   "img": "paginas02/p16.jpg",
+   "caja_rel": [
+    0.02,
+    0.15,
+    0.98,
+    0.52
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "y eso fue solo una de las muertes de esta noche. Parte dos.",
+   "img": "paginas02/p17.jpg",
+   "caja_rel": [
+    0.02,
+    0.0,
+    0.98,
+    0.5
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "Las noticias no hablaban de otra cosa.",
+   "img": "paginas02/p03.jpg",
+   "caja_rel": [
+    0.0,
+    0.05,
+    0.4,
+    0.33
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Héroes y villanos caían uno tras otro.",
+   "img": "paginas02/p03.jpg",
+   "caja_rel": [
+    0.4,
+    0.05,
+    0.8,
+    0.33
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Pantera Negra, Tigra, Puño de Hierro…",
+   "img": "paginas02/p03.jpg",
+   "caja_rel": [
+    0.0,
+    0.35,
+    0.4,
+    0.62
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "y hasta Howard el Pato.",
+   "img": "paginas02/p03.jpg",
+   "caja_rel": [
+    0.4,
+    0.35,
+    0.8,
+    0.62
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Spider-Man lo enfrentó en lo alto de Nueva York.",
+   "img": "paginas02/p04.jpg",
+   "caja_rel": [
+    0.02,
+    0.02,
+    0.98,
+    0.75
+   ],
+   "mov": "pan_abajo",
+   "impacto": true
+  },
+  {
+   "texto": "«Antes me parecías gracioso. Ahora solo eres molesto».",
+   "img": "paginas02/p04.jpg",
+   "caja_rel": [
+    0.02,
+    0.75,
+    0.98,
+    1
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "La pelea fue rápida.",
+   "vinetas": [
+    {
+     "img": "paginas02/p05.jpg",
+     "caja_rel": [
+      0.0,
+      0.0,
+      0.6,
+      0.6
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    },
+    {
+     "img": "paginas02/p05.jpg",
+     "caja_rel": [
+      0.62,
+      0.0,
+      0.98,
+      0.45
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Spider-Man lo tenía contra el piso.",
+   "img": "paginas02/p06.jpg",
+   "caja_rel": [
+    0.02,
+    0.62,
+    0.98,
+    0.82
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "«Tienes suerte de que yo no sea como tú».",
+   "img": "paginas02/p06.jpg",
+   "caja_rel": [
+    0.02,
+    0.42,
+    0.98,
+    0.6
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Pero Deadpool sacó un arma.",
+   "img": "paginas02/p06.jpg",
+   "caja_rel": [
+    0.52,
+    0.82,
+    0.98,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Y Spider-Man… dejó de existir.",
+   "img": "paginas02/p04.jpg",
+   "caja_rel": [
+    0.35,
+    0.05,
+    0.98,
+    0.65
+   ],
+   "mov": "zoom_out"
+  },
+  {
+   "texto": "La gente gritaba.",
+   "img": "paginas02/p08.jpg",
+   "caja_rel": [
+    0.0,
+    0.0,
+    1,
+    0.25
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Él solo preguntó: «¿Quién sigue?».",
+   "img": "paginas02/p08.jpg",
+   "caja_rel": [
+    0.02,
+    0.27,
+    0.98,
+    0.47
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Los Vengadores se reunieron en su mansión.",
+   "img": "paginas02/p10.jpg",
+   "caja_rel": [
+    0.02,
+    0.0,
+    0.98,
+    0.25
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Iron Man, el Capitán América, Thor, Ms. Marvel, Wolverine, Luke Cage…",
+   "img": "paginas02/p10.jpg",
+   "caja_rel": [
+    0.02,
+    0.25,
+    0.98,
+    1
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "Querían venganza.",
+   "img": "paginas02/p11.jpg",
+   "caja_rel": [
+    0.02,
+    0.33,
+    0.98,
+    0.55
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Pero algo raro pasaba: el doctor Pym había desaparecido…",
+   "img": "paginas02/p11.jpg",
+   "caja_rel": [
+    0.02,
+    0.57,
+    0.98,
+    0.75
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "y alguien había robado sus partículas para encoger.",
+   "img": "paginas02/p11.jpg",
+   "caja_rel": [
+    0.02,
+    0.77,
+    0.65,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Deadpool había encogido bombas… y las había escondido en su café.",
+   "vinetas": [
+    {
+     "img": "paginas02/p14.jpg",
+     "caja_rel": [
+      0.4,
+      0.7,
+      0.98,
+      0.85
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas02/p12.jpg",
+     "caja_rel": [
+      0.02,
+      0.02,
+      0.98,
+      0.32
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "La mansión de los Vengadores voló en pedazos.",
+   "vinetas": [
+    {
+     "img": "paginas02/p12.jpg",
+     "caja_rel": [
+      0.02,
+      0.33,
+      0.98,
+      0.65
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    },
+    {
+     "img": "paginas02/p13.jpg",
+     "caja_rel": [
+      0.0,
+      0.0,
+      1,
+      0.33
+     ],
+     "mov": "pan_der",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Luke Cage sobrevivió gracias a su piel irrompible.",
+   "img": "paginas02/p14.jpg",
+   "caja_rel": [
+    0.45,
+    0.45,
+    0.98,
+    0.68
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Así que Deadpool le hizo tragar una bomba más.",
+   "img": "paginas02/p14.jpg",
+   "caja_rel": [
+    0.02,
+    0.68,
+    0.98,
+    0.85
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Solo quedaba Thor.",
+   "img": "paginas02/p15.jpg",
+   "caja_rel": [
+    0.02,
+    0.15,
+    0.98,
+    0.48
+   ],
+   "mov": "pan_der",
+   "impacto": true
+  },
+  {
+   "texto": "Deadpool usó las últimas partículas de Pym en su martillo.",
+   "img": "paginas02/p15.jpg",
+   "caja_rel": [
+    0.02,
+    0.75,
+    0.98,
+    1
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Mjolnir creció hasta ser una montaña… y cayó sobre su dueño.",
+   "vinetas": [
+    {
+     "img": "paginas02/p15.jpg",
+     "caja_rel": [
+      0.02,
+      0.5,
+      0.98,
+      0.75
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas02/p16.jpg",
+     "caja_rel": [
+      0.02,
+      0.15,
+      0.98,
+      0.52
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "«¿Qué es más fuerte, dios del trueno: tu martillo o tu carne?».",
+   "img": "paginas02/p16.jpg",
+   "caja_rel": [
+    0.02,
+    0.0,
+    0.98,
+    0.15
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Uno por uno, los héroes más poderosos de la Tierra cayeron en una sola noche.",
+   "img": "paginas02/p17.jpg",
+   "caja_rel": [
+    0.02,
+    0.0,
+    0.98,
+    0.52
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "Luego fue por Hulk.",
+   "img": "paginas02/p19.jpg",
+   "caja_rel": [
+    0.0,
+    0.67,
+    1,
+    0.97
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Y Hulk lo hizo pedazos. Literalmente.",
+   "img": "paginas02/p19.jpg",
+   "caja_rel": [
+    0.02,
+    0.0,
+    0.98,
+    0.3
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Pero Deadpool se regeneró.",
+   "img": "paginas02/p14.jpg",
+   "caja_rel": [
+    0.02,
+    0.0,
+    0.7,
+    0.68
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "Y cuando Hulk volvió a ser Bruce Banner, solo y cansado en una cueva…",
+   "vinetas": [
+    {
+     "img": "paginas02/p19.jpg",
+     "caja_rel": [
+      0.02,
+      0.33,
+      0.98,
+      0.65
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas02/p20.jpg",
+     "caja_rel": [
+      0.02,
+      0.0,
+      0.98,
+      0.23
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Deadpool lo estaba esperando.",
+   "img": "paginas02/p20.jpg",
+   "caja_rel": [
+    0.02,
+    0.25,
+    0.98,
+    0.45
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Spider-Man, los Vengadores y Hulk. «No está mal para unos días de trabajo».",
+   "img": "paginas02/p20.jpg",
+   "caja_rel": [
+    0.02,
+    0.8,
+    0.98,
+    1
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Mientras tanto, la tía May, Mary Jane y los familiares de las víctimas juntaron todo lo que tenían.",
+   "vinetas": [
+    {
+     "img": "paginas02/p21.jpg",
+     "caja_rel": [
+      0.0,
+      0.0,
+      1,
+      0.25
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas02/p21.jpg",
+     "caja_rel": [
+      0.02,
+      0.25,
+      0.98,
+      0.66
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Y contrataron a un solo hombre: Taskmaster.",
+   "img": "paginas02/p22.jpg",
+   "caja_rel": [
+    0.02,
+    0.0,
+    0.98,
+    0.75
+   ],
+   "mov": "pan_abajo",
+   "impacto": true
+  },
+  {
+   "texto": "«Queremos que mates a Deadpool».",
+   "img": "paginas02/p21.jpg",
+   "caja_rel": [
+    0.02,
+    0.68,
+    0.98,
+    0.85
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "En la parte tres: los X-Men… y Wolverine. Síguenos para no perdértela.",
+   "img": "paginas03/p01.jpg",
+   "caja_rel": [
+    0.02,
+    0.05,
+    0.98,
+    0.95
+   ],
+   "mov": "zoom_out"
+  }
+ ]
+}
