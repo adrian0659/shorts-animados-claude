@@ -17,6 +17,6 @@ Victor Gischler (guion), Phillip Bond (dibujo). Tono triste. Vertical, ~1:30, vo
 | p15 | Hasta que su creador volvió. No para pedirle perdón, sino para venderlo como arma. |
 | p18 | Y cuando Wilson se defendió, crearon otro perro con garras de metal. Uno hecho solo para matarlo: Wolverine. |
 | p21 | Lo mordió, lo desgarró… frente a cientos de personas que aplaudían. |
-| p22 | Wilson apenas logró escapar por el cañón. |
+| p22 | Y Wilson, una vez más, sobrevivió. |
 | p23 | Y entonces, por primera vez, alguien vino por él. Deadpool. |
 | p24 | Pero no venía a darle un hogar. Venía a llevárselo a otra guerra. Y Wilson, como siempre… lo siguió. Porque un perro solo quiere que alguien lo necesite. |
