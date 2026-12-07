@@ -4,9 +4,7 @@ Victor Gischler (guion), Phillip Bond (dibujo). El origen de Dogpool. Vertical, 
 
 | Págs. | Narración |
 |---|---|
-| p11, p21 | Lo dispararon de un cañón. Lo quemaron vivo. Lo atropellaron. Y hasta pelearon contra un Wolverine… perro. Pero nada pudo matar a este Deadpool. Porque este Deadpool… es un perro. |
-| p03 | El Vigilante, Uatu, nos cuenta la historia de otra realidad: un mundo muy parecido al nuestro… pero distinto. |
-| p04 | En un laboratorio, el doctor Von Braun y su ayudante Eigor experimentaban con un perro callejero llamado Wilson. Un perro malo, que ladraba toda la noche y mordía zapatos. |
+| p04 | Dogpool era conocido como Wilson: un perro callejero, malo, que ladraba toda la noche y mordía zapatos. Hasta que el doctor Von Braun y su ayudante Eigor lo usaron en un experimento. |
 | p05 | Lo sumergieron en un químico, el proyecto Mascara-X, y le dieron una descarga. |
 | p06 | Pero el experimento fracasó. Al menos eso creyeron. Y lo tiraron a la basura. «Adiós, Wilson». |
 | p07 | Wilson no murió. Rasgó la bolsa y salió del contenedor convertido en algo nuevo. Contemplen: ¡Deadpool, el mercenario con ladrido! |
