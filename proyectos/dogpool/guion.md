@@ -1,25 +1,22 @@
-# Guion — Prelude to Deadpool Corps #3 (2010): «How Much for That Doggy in the Dumpster?»
+# Guion — Prelude to Deadpool Corps #3 (2010): la tragedia de Dogpool
 
-Victor Gischler (guion), Phillip Bond (dibujo). El origen de Dogpool. Vertical, ~1:30, voz «Marvel».
+Victor Gischler (guion), Phillip Bond (dibujo). Tono triste. Vertical, ~1:30, voz «Marvel».
 
 | Págs. | Narración |
 |---|---|
-| p04 | Dogpool era conocido como Wilson: un perro callejero que ladraba toda la noche y mordía zapatos. Hasta que el doctor Von Braun lo usó en un experimento. |
-| p05 | Lo sumergieron en un químico y le dieron una descarga. |
-| p06 | Creyeron que había fallado… y lo tiraron a la basura. |
-| p07 | Pero Wilson salió del contenedor convertido en algo nuevo: ¡Deadpool, el mercenario con ladrido! |
-| p08 | Vagó solo por las calles. La gente lo corría y le lanzaba piedras. |
-| p09 | Desesperado, se lanzó contra los autos… pero no podía morir. |
-| p10 | Un camión de circo lo atropelló, y el perro se levantó como si nada. |
-| p11 | Así se convirtió en la estrella del circo: el perro que salía disparado de un cañón. |
-| p12 | Cuchillos, aros de fuego, caídas desde lo más alto… y siempre se levantaba. |
-| p14 | Hasta lo quemaron con lanzallamas. Y el público gritaba: «¡Dogpool es mi héroe!». |
-| p15 | Pero Von Braun lo reconoció. Un perro indestructible valía una fortuna. |
-| p16 | Intentó llevárselo… y Wilson lo atacó. |
-| p18 | Entonces Von Braun creó otro perro, más grande, con garras de adamantium: Wolverine. |
-| p19 | En el gran show, Dogpool iba a ser disparado sobre un tanque de ácido. Y apareció el monstruo. |
-| p21 | Wolverine lo atrapó con los dientes y sacó las garras. |
-| p22 | Pero Dogpool saltó al cañón… y el payaso jaló la palanca. |
-| p23 | Wolverine salió disparado… directo al ácido. |
-| p23 | Y en medio del humo apareció Deadpool, el original, desde otra dimensión. Venía por el perro: lo necesitaba para salvar el multiverso. |
-| p24 | Así, Dogpool se unió al equipo más extraño de todos: el Deadpool Corps. ¿Tú adoptarías a Dogpool? |
+| p04 | Dogpool era conocido como Wilson. Un perro callejero que nadie quiso. Hasta que unos científicos lo encontraron… y lo encadenaron en su laboratorio. |
+| p05 | Lo hundieron en un químico y le dieron descargas, una y otra vez, mientras él aullaba de dolor. |
+| p06 | Cuando creyeron que el experimento había fallado, ni siquiera lo enterraron. Lo metieron en una bolsa… y lo tiraron a la basura. |
+| p07 | Pero Wilson despertó. Rompió la bolsa y salió del contenedor. Seguía vivo. Aunque ya no era el mismo. |
+| p08 | Buscó un hogar. Pero la gente le cerraba la puerta, lo perseguía con antorchas. Nadie quería a un perro como él. |
+| p09 | Y una noche, cansado de estar solo… se lanzó frente a los autos. |
+| p10 | Pero no podía morir. Ni siquiera eso le estaba permitido. |
+| p11 | Un circo lo recogió. No por cariño… sino porque un perro que no muere vende boletos. Lo disparaban de un cañón cada noche. |
+| p12 | Le lanzaban cuchillos, lo hacían saltar entre fuego. Y mientras el público aplaudía, Wilson se preguntaba si su vida era una bendición… o una condena de la que nunca podría escapar. |
+| p14 | Lo quemaban vivo… y los niños gritaban que era su héroe. |
+| p15 | Hasta que su creador volvió. No para pedirle perdón, sino para venderlo como arma. |
+| p18 | Y cuando Wilson se defendió, crearon otro perro con garras de metal. Uno hecho solo para matarlo: Wolverine. |
+| p21 | Lo mordió, lo desgarró… frente a cientos de personas que aplaudían. |
+| p22 | Wilson apenas logró escapar por el cañón. |
+| p23 | Y entonces, por primera vez, alguien vino por él. Deadpool. |
+| p24 | Pero no venía a darle un hogar. Venía a llevárselo a otra guerra. Y Wilson, como siempre… lo siguió. Porque un perro solo quiere que alguien lo necesite. |
