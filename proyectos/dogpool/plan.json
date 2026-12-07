@@ -5,12 +5,12 @@
  "tomas": [
   {
    "texto": "Dogpool era conocido como Wilson.",
-   "img": "paginas/p07.jpg",
+   "img": "paginas/p23.jpg",
    "caja_rel": [
-    0.12,
-    0.55,
-    1,
-    1
+    0.635,
+    0.67,
+    0.985,
+    0.955
    ],
    "mov": "zoom_in"
   },
