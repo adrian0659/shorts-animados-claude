@@ -1,0 +1,337 @@
+{
+ "style": "2.5d_cartoon",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "How an ATM knows how much cash to give you. One continuous camera rail through a painted street and the inside of the machine.",
+ "music": {
+  "bpm": 100,
+  "key": "D"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "question",
+   "label": "Dinero",
+   "title": "¿Cómo sabe cuánto dinero darte?",
+   "highlight": "dinero",
+   "mood": "curious",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "crane down onto Leo at the ATM; a ? pops over his head",
+   "keys": [
+    {
+     "id": "dinero",
+     "at": 11,
+     "sfx": "pop",
+     "t": 3.16
+    }
+   ],
+   "from": 0,
+   "transition": "cut",
+   "t0": 0,
+   "t1": 4.24
+  },
+  {
+   "id": "smart",
+   "type": "object",
+   "label": "Parece sencillo",
+   "title": "Un mecanismo inteligente",
+   "highlight": "inteligente",
+   "mood": "wonder",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "slow push in on Leo and the ATM; stars over the machine",
+   "keys": [
+    {
+     "id": "inteligente",
+     "at": 27,
+     "sfx": "shimmer",
+     "t": 8.08
+    }
+   ],
+   "from": 15,
+   "transition": "cut",
+   "t0": 4.24,
+   "t1": 8.87
+  },
+  {
+   "id": "bank",
+   "type": "process",
+   "label": "Paso 1",
+   "title": "Primero habla con tu banco",
+   "highlight": "banco",
+   "mood": "calm",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "Leo types; the camera pulls back along the street; blue pulses fly to the bank, a green check and green pulses come back",
+   "keys": [
+    {
+     "id": "banco",
+     "at": 38,
+     "sfx": "whoosh",
+     "t": 12.14
+    },
+    {
+     "id": "fondos",
+     "at": 43,
+     "sfx": "pop",
+     "t": 13.4
+    }
+   ],
+   "from": 28,
+   "transition": "cut",
+   "t0": 8.87,
+   "t1": 14.27
+  },
+  {
+   "id": "approved",
+   "type": "process",
+   "label": "Paso 2",
+   "title": "Operación aprobada",
+   "highlight": "aprobada",
+   "mood": "playful",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "screen turns green with a check; the camera dives into the cash slot",
+   "keys": [
+    {
+     "id": "aprobada",
+     "at": 49,
+     "sfx": "hit",
+     "t": 15.24
+    }
+   ],
+   "from": 45,
+   "transition": "cut",
+   "t0": 14.27,
+   "t1": 16.75
+  },
+  {
+   "id": "cassettes",
+   "type": "object",
+   "label": "Por dentro",
+   "title": "Billetes por denominación",
+   "highlight": "denominación",
+   "mood": "wonder",
+   "ambience": [
+    "room"
+   ],
+   "visual": "inside: crane over the four colour cassettes",
+   "keys": [
+    {
+     "id": "compartimentos",
+     "at": 57,
+     "sfx": "tick",
+     "t": 17.82
+    }
+   ],
+   "from": 53,
+   "transition": "cut",
+   "t0": 16.75,
+   "t1": 20.88
+  },
+  {
+   "id": "pick",
+   "type": "process",
+   "label": "Paso 3",
+   "title": "Los recoge uno por uno",
+   "highlight": "uno",
+   "mood": "energetic",
+   "ambience": [
+    "room"
+   ],
+   "visual": "the red rollers lift bills one by one onto the belt",
+   "keys": [
+    {
+     "id": "recoge",
+     "at": 69,
+     "sfx": "whoosh",
+     "t": 22.04
+    }
+   ],
+   "from": 66,
+   "transition": "cut",
+   "t0": 20.88,
+   "t1": 23.76
+  },
+  {
+   "id": "sensors",
+   "type": "process",
+   "label": "Paso 4",
+   "title": "Sensores que vigilan",
+   "highlight": "sensores",
+   "mood": "energetic",
+   "ambience": [
+    "room"
+   ],
+   "visual": "bills pass under the sensor arch; a crooked one and a double one turn it red and drop through the gate",
+   "keys": [
+    {
+     "id": "sensores",
+     "at": 80,
+     "sfx": "shimmer",
+     "t": 24.68
+    },
+    {
+     "id": "mal",
+     "at": 85,
+     "sfx": "tick",
+     "t": 26.04
+    },
+    {
+     "id": "varios",
+     "at": 92,
+     "sfx": "tick",
+     "t": 27.72
+    }
+   ],
+   "from": 75,
+   "transition": "cut",
+   "t0": 23.76,
+   "t1": 28.82
+  },
+  {
+   "id": "count",
+   "type": "process",
+   "label": "Paso 5",
+   "title": "Cuenta cada billete",
+   "highlight": "cuenta",
+   "mood": "calm",
+   "ambience": [
+    "room"
+   ],
+   "visual": "the stack on the tray; the counter counts up and turns green with a check",
+   "keys": [
+    {
+     "id": "cuenta",
+     "at": 99,
+     "sfx": "tick",
+     "t": 30.04
+    },
+    {
+     "id": "coincida",
+     "at": 107,
+     "sfx": "pop",
+     "t": 32
+    }
+   ],
+   "from": 96,
+   "transition": "cut",
+   "t0": 28.82,
+   "t1": 33.96
+  },
+  {
+   "id": "error",
+   "type": "question",
+   "label": "¿Y si falla?",
+   "title": "¿Qué pasa si hay un error?",
+   "highlight": "pasa",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "a bill stops under the sensor; snap zoom, red alarm",
+   "keys": [
+    {
+     "id": "pasa",
+     "at": 115,
+     "sfx": "riser",
+     "t": 34.76
+    }
+   ],
+   "from": 113,
+   "transition": "cut",
+   "t0": 33.96,
+   "t1": 35.95
+  },
+  {
+   "id": "reject",
+   "type": "process",
+   "label": "Rechazo",
+   "title": "Al compartimento de rechazo",
+   "highlight": "rechazo",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "visual": "the gate opens and the bill falls into the red bin; the X pops",
+   "keys": [
+    {
+     "id": "desviados",
+     "at": 124,
+     "sfx": "whoosh",
+     "t": 37.14
+    },
+    {
+     "id": "rechazo",
+     "at": 130,
+     "sfx": "thump",
+     "t": 38.92
+    }
+   ],
+   "from": 120,
+   "transition": "cut",
+   "t0": 35.95,
+   "t1": 41.64
+  },
+  {
+   "id": "next",
+   "type": "closing",
+   "label": "La próxima vez",
+   "title": "La próxima vez que retires",
+   "highlight": "retires",
+   "mood": "triumphant",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "the stack slides out of the exit slot; outside at golden hour the bundle comes out to Leo",
+   "keys": [
+    {
+     "id": "retires",
+     "at": 144,
+     "sfx": "whoosh",
+     "t": 42.78
+    }
+   ],
+   "from": 138,
+   "transition": "cut",
+   "t0": 41.64,
+   "t1": 44.14
+  },
+  {
+   "id": "system",
+   "type": "closing",
+   "label": "Detrás de la ranura",
+   "title": "Todo un sistema trabajando",
+   "highlight": "sistema",
+   "mood": "triumphant",
+   "ambience": [
+    "wind"
+   ],
+   "visual": "Leo raises the cash laughing; the camera cranes up over the golden street",
+   "keys": [
+    {
+     "id": "sistema",
+     "at": 156,
+     "sfx": "shimmer",
+     "t": 46.58
+    },
+    {
+     "id": "exactamente",
+     "at": 160,
+     "sfx": "pop",
+     "t": 48.12
+    }
+   ],
+   "from": 148,
+   "transition": "cut",
+   "t0": 44.14,
+   "t1": 49.789
+  }
+ ],
+ "duration": 49.789
+}

@@ -1,0 +1,133 @@
+{
+ "style": "2.5d_cartoon",
+ "shots": [
+  {
+   "id": "test-hook",
+   "title": "hook",
+   "duration": 1,
+   "snap": [
+    0.5
+   ]
+  },
+  {
+   "id": "test-atm",
+   "title": "atm",
+   "duration": 1,
+   "snap": [
+    0.5
+   ]
+  },
+  {
+   "id": "test-press",
+   "title": "press",
+   "duration": 1,
+   "snap": [
+    0.5
+   ]
+  },
+  {
+   "id": "test-bank",
+   "title": "bank",
+   "duration": 1,
+   "snap": [
+    0.5
+   ]
+  },
+  {
+   "id": "test-ok",
+   "title": "ok",
+   "duration": 1,
+   "snap": [
+    0.5
+   ]
+  },
+  {
+   "id": "test-dive",
+   "title": "dive",
+   "duration": 1,
+   "snap": [
+    0.5
+   ]
+  },
+  {
+   "id": "test-inside",
+   "title": "inside",
+   "duration": 1,
+   "snap": [
+    0.5
+   ]
+  },
+  {
+   "id": "test-pick",
+   "title": "pick",
+   "duration": 1,
+   "snap": [
+    0.5
+   ]
+  },
+  {
+   "id": "test-sensor",
+   "title": "sensor",
+   "duration": 1,
+   "snap": [
+    0.5
+   ]
+  },
+  {
+   "id": "test-double",
+   "title": "double",
+   "duration": 1,
+   "snap": [
+    0.5
+   ]
+  },
+  {
+   "id": "test-count",
+   "title": "count",
+   "duration": 1,
+   "snap": [
+    0.5
+   ]
+  },
+  {
+   "id": "test-error",
+   "title": "error",
+   "duration": 1,
+   "snap": [
+    0.5
+   ]
+  },
+  {
+   "id": "test-reject",
+   "title": "reject",
+   "duration": 1,
+   "snap": [
+    0.5
+   ]
+  },
+  {
+   "id": "test-exit",
+   "title": "exit",
+   "duration": 1,
+   "snap": [
+    0.5
+   ]
+  },
+  {
+   "id": "test-out",
+   "title": "out",
+   "duration": 1,
+   "snap": [
+    0.5
+   ]
+  },
+  {
+   "id": "test-golden",
+   "title": "golden",
+   "duration": 1,
+   "snap": [
+    0.5
+   ]
+  }
+ ]
+}
