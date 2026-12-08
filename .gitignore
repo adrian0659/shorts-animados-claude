@@ -1,0 +1,9 @@
+proyectos/*/paginas/
+proyectos/*/salida/
+proyectos/*/*.mp3
+proyectos/*/*.wav
+proyectos/*/*.palabras.json
+proyectos/*/todas/
+proyectos/*/paginas*/
+__pycache__/
+*.pyc
