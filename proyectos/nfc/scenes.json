@@ -1,0 +1,328 @@
+{
+ "style": "flat2d",
+ "fps": 30,
+ "format": "9:16",
+ "notes": "Contactless payment with NFC, in flat 2D. Original character Leo, a shop, the payment network at night.",
+ "music": {
+  "bpm": 104,
+  "key": "E"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "question",
+   "label": "Pago sin contacto",
+   "title": "¿Cómo te cobran sin meter la tarjeta?",
+   "highlight": "tarjeta",
+   "mood": "curious",
+   "visual": "Leo brings his card close to the terminal in a shop; a ? pops",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "tarjeta",
+     "at": 12,
+     "sfx": "whoosh",
+     "t": 3.66
+    }
+   ],
+   "ambience": [
+    "crowd"
+   ],
+   "t0": 0,
+   "t1": 6.97
+  },
+  {
+   "id": "nfc",
+   "from": 20,
+   "type": "object",
+   "label": "La tecnología",
+   "title": "Se llama NFC",
+   "highlight": "NFC",
+   "mood": "wonder",
+   "visual": "a big NFC badge pops between the card and the terminal",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "nfc",
+     "at": 27,
+     "sfx": "pop",
+     "t": 9.64
+    }
+   ],
+   "t0": 6.97,
+   "t1": 10.5
+  },
+  {
+   "id": "distance",
+   "from": 28,
+   "type": "comparison",
+   "label": "Sin cables",
+   "title": "Sin cables, a corta distancia",
+   "highlight": "distancia",
+   "mood": "calm",
+   "visual": "card and terminal trade data packets; a bracket shows the few centimetres between them",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "dos",
+     "at": 31,
+     "sfx": "pop",
+     "t": 11.24
+    },
+    {
+     "id": "stat",
+     "at": 40,
+     "t": 14.74
+    }
+   ],
+   "stat": {
+    "value": "≈ 4 cm",
+    "text": "alcance típico del NFC al pagar"
+   },
+   "t0": 10.5,
+   "t1": 16.15
+  },
+  {
+   "id": "field",
+   "from": 42,
+   "type": "process",
+   "label": "Paso 1",
+   "title": "Un campo electromagnético",
+   "highlight": "electromagnético",
+   "mood": "wonder",
+   "visual": "the card comes down to the terminal; rings pulse out; the card's antenna lights up",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "acercas",
+     "at": 43,
+     "sfx": "whoosh",
+     "t": 16.72
+    },
+    {
+     "id": "campo",
+     "at": 56,
+     "sfx": "shimmer",
+     "t": 21.28
+    }
+   ],
+   "t0": 16.15,
+   "t1": 22.42
+  },
+  {
+   "id": "data",
+   "from": 58,
+   "type": "process",
+   "label": "Paso 2",
+   "title": "Datos de seguridad",
+   "highlight": "seguridad",
+   "mood": "calm",
+   "visual": "packets go from the card to the terminal; a padlock locks them",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "informacion",
+     "at": 62,
+     "sfx": "pop",
+     "t": 23.64
+    },
+    {
+     "id": "seguridad",
+     "at": 74,
+     "sfx": "tick",
+     "t": 27.12
+    }
+   ],
+   "t0": 22.42,
+   "t1": 28.84
+  },
+  {
+   "id": "decide",
+   "from": 79,
+   "type": "question",
+   "label": "Lo interesante",
+   "title": "La terminal no decide sola",
+   "highlight": "decide",
+   "mood": "curious",
+   "visual": "the terminal's screen shows ? and it shakes no",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "interesante",
+     "at": 83,
+     "sfx": "scratch",
+     "t": 29.94
+    },
+    {
+     "id": "decide",
+     "at": 87,
+     "sfx": "fail",
+     "t": 31.56
+    }
+   ],
+   "t0": 28.84,
+   "t1": 33.79
+  },
+  {
+   "id": "network",
+   "from": 95,
+   "type": "process",
+   "label": "Paso 3",
+   "title": "Viaja hasta tu banco",
+   "highlight": "banco",
+   "mood": "energetic",
+   "visual": "an envelope travels through network nodes up to the bank",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "solicitud",
+     "at": 97,
+     "sfx": "whoosh",
+     "t": 34.56
+    },
+    {
+     "id": "banco",
+     "at": 108,
+     "sfx": "pop",
+     "t": 37.12
+    }
+   ],
+   "t0": 33.79,
+   "t1": 38.56
+  },
+  {
+   "id": "verify",
+   "from": 113,
+   "type": "comparison",
+   "label": "Paso 4",
+   "title": "¿Autoriza o rechaza?",
+   "highlight": "autoriza",
+   "mood": "tense",
+   "visual": "a magnifier checks the envelope at the bank; check and X buttons appear",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "verifica",
+     "at": 115,
+     "sfx": "tick",
+     "t": 39.08
+    },
+    {
+     "id": "autoriza",
+     "at": 121,
+     "sfx": "pop",
+     "t": 40.9
+    },
+    {
+     "id": "rechaza",
+     "at": 123,
+     "sfx": "pop",
+     "t": 41.64
+    }
+   ],
+   "t0": 38.56,
+   "t1": 42.48
+  },
+  {
+   "id": "approved",
+   "from": 126,
+   "type": "process",
+   "label": "Paso 5",
+   "title": "Pago aprobado",
+   "highlight": "pago",
+   "mood": "triumphant",
+   "visual": "a green envelope comes back; the terminal turns green; Leo grins",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "correcto",
+     "at": 129,
+     "sfx": "pop",
+     "t": 43.3
+    },
+    {
+     "id": "pago",
+     "at": 136,
+     "sfx": "hit",
+     "t": 45.42
+    }
+   ],
+   "t0": 42.48,
+   "t1": 46.26
+  },
+  {
+   "id": "seconds",
+   "from": 138,
+   "type": "object",
+   "label": "Rapidísimo",
+   "title": "En cuestión de segundos",
+   "highlight": "segundos",
+   "mood": "energetic",
+   "visual": "a stopwatch with a racing hand; card, terminal and bank orbit it",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "cuestion",
+     "at": 144,
+     "sfx": "tick",
+     "t": 48
+    }
+   ],
+   "t0": 46.26,
+   "t1": 49.03
+  },
+  {
+   "id": "pay",
+   "from": 147,
+   "type": "closing",
+   "label": "La próxima vez",
+   "title": "Pagas solo acercando la tarjeta",
+   "highlight": "acercando",
+   "mood": "playful",
+   "visual": "Leo taps his card again; the terminal turns green; sparkles",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "acercando",
+     "at": 155,
+     "sfx": "pop",
+     "t": 51.18
+    }
+   ],
+   "ambience": [
+    "crowd"
+   ],
+   "t0": 49.03,
+   "t1": 52.52
+  },
+  {
+   "id": "system",
+   "from": 158,
+   "type": "closing",
+   "label": "NFC",
+   "title": "Todo un sistema bancario",
+   "highlight": "sistema",
+   "mood": "triumphant",
+   "visual": "the card in the centre, linked to the terminal, the network and the bank",
+   "transition": "cut",
+   "keys": [
+    {
+     "id": "tecnologia",
+     "at": 163,
+     "sfx": "shimmer",
+     "t": 54.12
+    },
+    {
+     "id": "sistema",
+     "at": 172,
+     "sfx": "pop",
+     "t": 57.08
+    }
+   ],
+   "t0": 52.52,
+   "t1": 58.279
+  }
+ ],
+ "duration": 58.279
+}

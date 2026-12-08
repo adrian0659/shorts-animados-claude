@@ -1,0 +1,4 @@
+{ "style": "flat2d", "shots": [
+  { "id": "test-shop", "title": "Tienda y terminal", "duration": 1.2, "snap": [0.2, 0.6, 1.0] },
+  { "id": "test-net", "title": "Red y banco", "duration": 1, "snap": [0.5] }
+] }
