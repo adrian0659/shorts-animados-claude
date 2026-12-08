@@ -1,0 +1,190 @@
+{
+ "duration": 49.789,
+ "phrases": [
+  {
+   "n": 1,
+   "t0": 0,
+   "t1": 4.2,
+   "from": 0,
+   "to": 14,
+   "text": "¿Alguna vez te has preguntado cómo sabe un cajero automático cuánto dinero te está entregando?",
+   "question": true
+  },
+  {
+   "n": 2,
+   "t0": 4.44,
+   "t1": 8.82,
+   "from": 15,
+   "to": 27,
+   "text": "Aunque parece algo sencillo, dentro de estas máquinas existe un mecanismo bastante inteligente.",
+   "question": false
+  },
+  {
+   "n": 3,
+   "t0": 9.12,
+   "t1": 10.4,
+   "from": 28,
+   "to": 30,
+   "text": "Cuando solicitas dinero,",
+   "question": false
+  },
+  {
+   "n": 4,
+   "t0": 10.7,
+   "t1": 14.22,
+   "from": 31,
+   "to": 44,
+   "text": "el cajero primero se comunica con tu banco para comprobar que tienes fondos suficientes.",
+   "question": false
+  },
+  {
+   "n": 5,
+   "t0": 14.52,
+   "t1": 16.7,
+   "from": 45,
+   "to": 52,
+   "text": "Si la operación es aprobada, comienza a trabajar.",
+   "question": false
+  },
+  {
+   "n": 6,
+   "t0": 17,
+   "t1": 20.84,
+   "from": 53,
+   "to": 65,
+   "text": "En su interior hay compartimentos donde se guardan los billetes separados por denominación.",
+   "question": false
+  },
+  {
+   "n": 7,
+   "t0": 21.12,
+   "t1": 28.78,
+   "from": 66,
+   "to": 95,
+   "text": "Un mecanismo especial recoge los billetes uno por uno y los hace pasar por sensores que detectan si están mal colocados o si se han recogido varios al mismo tiempo.",
+   "question": false
+  },
+  {
+   "n": 8,
+   "t0": 28.78,
+   "t1": 29.3,
+   "from": 96,
+   "to": 96,
+   "text": "Después,",
+   "question": false
+  },
+  {
+   "n": 9,
+   "t0": 29.66,
+   "t1": 33.92,
+   "from": 97,
+   "to": 112,
+   "text": "el sistema cuenta los billetes y comprueba que la cantidad coincida con el dinero que solicitaste.",
+   "question": false
+  },
+  {
+   "n": 10,
+   "t0": 34.18,
+   "t1": 34.36,
+   "from": 113,
+   "to": 113,
+   "text": "Pero,",
+   "question": false
+  },
+  {
+   "n": 11,
+   "t0": 34.66,
+   "t1": 35.86,
+   "from": 114,
+   "to": 119,
+   "text": "¿qué pasa si detecta un error?",
+   "question": true
+  },
+  {
+   "n": 12,
+   "t0": 36.2,
+   "t1": 41.6,
+   "from": 120,
+   "to": 137,
+   "text": "Los billetes pueden ser desviados a un compartimento interno de rechazo para evitar que recibas una cantidad incorrecta.",
+   "question": false
+  },
+  {
+   "n": 13,
+   "t0": 41.74,
+   "t1": 49.54,
+   "from": 138,
+   "to": 163,
+   "text": "Así que la próxima vez que retires dinero, recuerda que detrás de esa pequeña ranura existe todo un sistema trabajando para entregarte exactamente lo que pediste.",
+   "question": false
+  }
+ ],
+ "pauses": [
+  {
+   "t0": 8.82,
+   "t1": 9.12,
+   "dur": 0.3,
+   "after": 27
+  },
+  {
+   "t0": 10.4,
+   "t1": 10.7,
+   "dur": 0.3,
+   "after": 30
+  },
+  {
+   "t0": 14.22,
+   "t1": 14.52,
+   "dur": 0.3,
+   "after": 44
+  },
+  {
+   "t0": 16.7,
+   "t1": 17,
+   "dur": 0.3,
+   "after": 52
+  },
+  {
+   "t0": 20.84,
+   "t1": 21.12,
+   "dur": 0.28,
+   "after": 65
+  },
+  {
+   "t0": 29.3,
+   "t1": 29.66,
+   "dur": 0.36,
+   "after": 96
+  },
+  {
+   "t0": 34.36,
+   "t1": 34.66,
+   "dur": 0.3,
+   "after": 113
+  },
+  {
+   "t0": 35.86,
+   "t1": 36.2,
+   "dur": 0.34,
+   "after": 119
+  }
+ ],
+ "numbers": [
+  {
+   "i": 72,
+   "w": "uno",
+   "t0": 22.98
+  },
+  {
+   "i": 74,
+   "w": "uno",
+   "t0": 23.52
+  },
+  {
+   "i": 135,
+   "w": "una",
+   "t0": 40.4
+  }
+ ],
+ "words": 164
+}

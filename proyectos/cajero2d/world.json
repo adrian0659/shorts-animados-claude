@@ -1,0 +1,5 @@
+{ "style": "flat2d", "shots": [
+  { "id": "test-leo", "title": "Leo y el cajero", "duration": 2, "snap": [0.2, 0.7, 1.2, 1.9] },
+  { "id": "test-xray", "title": "Rayos X y banco", "duration": 1, "snap": [0.6] },
+  { "id": "test-inside", "title": "Interior", "duration": 2, "snap": [0.5, 1.1, 1.6] }
+] }
