@@ -1,0 +1,711 @@
+{
+ "salida": "salida/new_guardians.mp4",
+ "voz": "voz.mp3",
+ "tomas": [
+  {
+   "texto": "Después de que los anillos de todos los colores lo eligieran a la vez,",
+   "img": "paginas/p19.png",
+   "caja_rel": [
+    0.02,
+    0.62,
+    0.98,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Kyle Rayner se convirtió en algo que el universo nunca había visto.",
+   "img": "paginas/p20.png",
+   "caja_rel": [
+    0.12,
+    0,
+    0.88,
+    0.55
+   ],
+   "mov": "pan_abajo",
+   "impacto": true
+  },
+  {
+   "texto": "Y los Guardianes de Oa… gritaron de MIEDO.",
+   "vinetas": [
+    {
+     "img": "paginas/p20.png",
+     "caja_rel": [
+      0,
+      0.7,
+      0.4,
+      1
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p20.png",
+     "caja_rel": [
+      0.7,
+      0,
+      1,
+      0.3
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Pero todo empezó en Times Square.",
+   "img": "paginas/p02.png",
+   "caja_rel": [
+    0,
+    0.1,
+    1,
+    0.45
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Kyle, un Green Lantern, tenía en sus manos un anillo de cada Cuerpo de Linternas.",
+   "img": "paginas/p02.png",
+   "caja_rel": [
+    0.05,
+    0.45,
+    0.75,
+    0.8
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Y sus dueños vinieron por ellos.",
+   "img": "paginas/p01.png",
+   "caja_rel": [
+    0,
+    0.15,
+    1,
+    0.85
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "Arkillo, de los Sinestro;",
+   "img": "paginas/p02.png",
+   "caja_rel": [
+    0.12,
+    0.15,
+    0.62,
+    0.55
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Fatality, de las Star Sapphire;",
+   "img": "paginas/p08.png",
+   "caja_rel": [
+    0.55,
+    0.55,
+    1,
+    0.8
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Munk, de la Tribu Índigo;",
+   "img": "paginas/p02.png",
+   "caja_rel": [
+    0.65,
+    0.15,
+    1,
+    0.5
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "y Bleez, una Red Lantern.",
+   "img": "paginas/p14.png",
+   "caja_rel": [
+    0.38,
+    0.5,
+    1,
+    0.85
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Todos lo acusaban de ladrón.",
+   "img": "paginas/p13.png",
+   "caja_rel": [
+    0,
+    0.02,
+    1,
+    0.27
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Pero Kyle no había robado nada. Los anillos habían llegado a él… solos.",
+   "img": "paginas/p09.png",
+   "caja_rel": [
+    0,
+    0.5,
+    1,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Bleez escupió sangre en llamas sobre la ciudad.",
+   "img": "paginas/p03.png",
+   "caja_rel": [
+    0.66,
+    0.28,
+    0.86,
+    0.47
+   ],
+   "mov": "pan_arriba",
+   "impacto": true
+  },
+  {
+   "texto": "Y Kyle tuvo que lanzarla al cielo para salvar a la gente.",
+   "img": "paginas/p03.png",
+   "caja_rel": [
+    0.66,
+    0.2,
+    0.86,
+    0.47
+   ],
+   "mov": "pan_arriba"
+  },
+  {
+   "texto": "Arkillo lo hundió hasta el metro de un golpe.",
+   "vinetas": [
+    {
+     "img": "paginas/p04.png",
+     "caja_rel": [
+      0,
+      0,
+      0.3,
+      0.6
+     ],
+     "mov": "pan_abajo",
+     "impacto": true
+    },
+    {
+     "img": "paginas/p04.png",
+     "caja_rel": [
+      0,
+      0.55,
+      1,
+      1
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Kyle le ofreció su anillo amarillo: «Tómalo, no lo quiero».",
+   "img": "paginas/p05.png",
+   "caja_rel": [
+    0.52,
+    0.02,
+    1,
+    0.25
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Pero cuando Arkillo lo tocó… el anillo le dio una descarga.",
+   "vinetas": [
+    {
+     "img": "paginas/p05.png",
+     "caja_rel": [
+      0.25,
+      0.2,
+      0.85,
+      0.68
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p06.png",
+     "caja_rel": [
+      0.22,
+      0,
+      0.72,
+      0.55
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Kyle lo amarró a las vías… justo cuando pasaba el tren.",
+   "vinetas": [
+    {
+     "img": "paginas/p06.png",
+     "caja_rel": [
+      0.22,
+      0.3,
+      0.72,
+      0.75
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p06.png",
+     "caja_rel": [
+      0.72,
+      0,
+      1,
+      0.55
+     ],
+     "mov": "pan_abajo",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Mientras tanto, Fatality encerró a Bleez en un cristal violeta… y fue tras Kyle.",
+   "vinetas": [
+    {
+     "img": "paginas/p07.png",
+     "caja_rel": [
+      0.05,
+      0.13,
+      0.95,
+      0.33
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/p07.png",
+     "caja_rel": [
+      0.05,
+      0.33,
+      0.95,
+      0.55
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Munk la detuvo.",
+   "img": "paginas/p08.png",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    0.37
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "No quería pelear, solo recuperar lo que le habían quitado a su tribu.",
+   "img": "paginas/p08.png",
+   "caja_rel": [
+    0,
+    0.55,
+    0.6,
+    0.8
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Pero de pronto, el anillo de Kyle se cargó al ciento dieciséis por ciento.",
+   "vinetas": [
+    {
+     "img": "paginas/p08.png",
+     "caja_rel": [
+      0,
+      0.82,
+      0.5,
+      1
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p09.png",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.55
+     ],
+     "mov": "pan_abajo",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Eso solo podía significar una cosa…",
+   "img": "paginas/p09.png",
+   "caja_rel": [
+    0.1,
+    0.55,
+    0.9,
+    0.95
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Saint Walker, el Blue Lantern, había llegado.",
+   "img": "paginas/p10.png",
+   "caja_rel": [
+    0.25,
+    0,
+    0.85,
+    0.6
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Y por primera vez, alguien le creyó a Kyle.",
+   "img": "paginas/p10.png",
+   "caja_rel": [
+    0,
+    0.5,
+    0.55,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Juntos volaron hacia Oa.",
+   "vinetas": [
+    {
+     "img": "paginas/p11.png",
+     "caja_rel": [
+      0,
+      0.1,
+      0.28,
+      0.95
+     ],
+     "mov": "pan_arriba"
+    },
+    {
+     "img": "paginas/p11.png",
+     "caja_rel": [
+      0.48,
+      0.1,
+      0.75,
+      0.95
+     ],
+     "mov": "pan_arriba"
+    }
+   ]
+  },
+  {
+   "texto": "Si alguien podía explicar el misterio, era Ganthet, el Guardián que había elegido a Kyle para el Cuerpo.",
+   "vinetas": [
+    {
+     "img": "paginas/p12.png",
+     "caja_rel": [
+      0,
+      0.02,
+      0.48,
+      0.5
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p12.png",
+     "caja_rel": [
+      0.05,
+      0.25,
+      0.48,
+      0.7
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Saint Walker notó algo: el anillo naranja solo tiene un dueño, Larfleeze.",
+   "img": "paginas/p12.png",
+   "caja_rel": [
+    0.25,
+    0.7,
+    1,
+    1
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Si estaba con Kyle… Larfleeze tenía que estar muerto.",
+   "img": "paginas/p12.png",
+   "caja_rel": [
+    0.25,
+    0.75,
+    0.7,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Mientras tanto, en la Tierra, Munk liberó a Bleez.",
+   "vinetas": [
+    {
+     "img": "paginas/p13.png",
+     "caja_rel": [
+      0,
+      0.02,
+      0.4,
+      0.27
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p13.png",
+     "caja_rel": [
+      0.4,
+      0.27,
+      0.97,
+      0.47
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Solos no podían con Kyle, así que se unieron para cazarlo.",
+   "img": "paginas/p14.png",
+   "caja_rel": [
+    0,
+    0.38,
+    1,
+    1
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "Aunque Oa estuviera prohibido… ellos no eran Green Lanterns.",
+   "img": "paginas/p14.png",
+   "caja_rel": [
+    0.45,
+    0.45,
+    1,
+    0.75
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "En la Ciudadela, Salaak intentó detener a Kyle: «Los Guardianes no reciben visitas».",
+   "vinetas": [
+    {
+     "img": "paginas/p16.png",
+     "caja_rel": [
+      0,
+      0.02,
+      1,
+      0.37
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/p16.png",
+     "caja_rel": [
+      0.33,
+      0.38,
+      0.66,
+      0.7
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Pero los Guardianes aparecieron, y con ellos, Ganthet.",
+   "vinetas": [
+    {
+     "img": "paginas/p17.png",
+     "caja_rel": [
+      0.02,
+      0.02,
+      0.6,
+      0.5
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p17.png",
+     "caja_rel": [
+      0.02,
+      0.57,
+      0.2,
+      0.95
+     ],
+     "mov": "pan_abajo"
+    }
+   ]
+  },
+  {
+   "texto": "Kyle lo saludó como a un amigo…",
+   "img": "paginas/p17.png",
+   "caja_rel": [
+    0.5,
+    0.57,
+    1,
+    0.72
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "y Ganthet lo miró como a un extraño.",
+   "img": "paginas/p17.png",
+   "caja_rel": [
+    0.22,
+    0.71,
+    0.52,
+    0.88
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Los otros Guardianes le habían arrancado sus emociones.",
+   "img": "paginas/p18.png",
+   "caja_rel": [
+    0.6,
+    0.02,
+    1,
+    0.3
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Le habían quitado el alma.",
+   "img": "paginas/p18.png",
+   "caja_rel": [
+    0,
+    0.25,
+    0.65,
+    0.62
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Los Guardianes exigieron respuestas, y le ordenaron entregar los anillos.",
+   "vinetas": [
+    {
+     "img": "paginas/p19.png",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.18
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/p19.png",
+     "caja_rel": [
+      0,
+      0.38,
+      1,
+      0.58
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Entonces, todos dijeron lo mismo: «Has sido elegido».",
+   "img": "paginas/p19.png",
+   "caja_rel": [
+    0,
+    0.18,
+    1,
+    0.37
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Y uno por uno, saltaron a sus dedos.",
+   "img": "paginas/p19.png",
+   "caja_rel": [
+    0,
+    0.6,
+    1,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "«Bienvenido a los Sinestro Corps. A los Red Lanterns.",
+   "vinetas": [
+    {
+     "img": "paginas/p20.png",
+     "caja_rel": [
+      0,
+      0.15,
+      0.5,
+      0.5
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p20.png",
+     "caja_rel": [
+      0.5,
+      0.15,
+      1,
+      0.45
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "A la Tribu Índigo. A los Blue Lanterns. A las Star Sapphire».",
+   "vinetas": [
+    {
+     "img": "paginas/p20.png",
+     "caja_rel": [
+      0.1,
+      0.35,
+      0.6,
+      0.7
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p20.png",
+     "caja_rel": [
+      0.5,
+      0.4,
+      1,
+      0.65
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p20.png",
+     "caja_rel": [
+      0.45,
+      0.6,
+      1,
+      0.95
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "¿Qué crees que pasará con Kyle Rayner?",
+   "img": "paginas/p20.png",
+   "caja_rel": [
+    0.05,
+    0,
+    0.95,
+    0.9
+   ],
+   "mov": "zoom_out"
+  }
+ ]
+}

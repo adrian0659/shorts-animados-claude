@@ -1,0 +1,12 @@
+proyectos/*/paginas/
+proyectos/*/salida/
+proyectos/*/*.mp3
+proyectos/*/*.wav
+proyectos/*/*.palabras.json
+proyectos/*/todas/
+proyectos/*/paginas*/
+proyectos/*/voz/*.mp3
+proyectos/*/voz/*.wav
+proyectos/*/voz/eventos.json
+proyectos/*/voz/mezcla.wav
+proyectos/*/resultados/*.mp4
