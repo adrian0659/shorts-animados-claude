@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>¿Qué tan alto eres comparado con el mundo?</title>
+<link rel="stylesheet" href="motor/explica.css">
+<script src="voz/timeline.js"></script>
+<script src="motor/explica.js"></script>
+<script src="motor/materiales.js"></script>
+<script src="personajes2.js"></script>
+<style>
+  .tg { font-family: 'Bricolage'; font-weight: 700; }
+  .tmo { font-family: 'Mono'; font-weight: 700; }
+  #rango { position: absolute; left: 50%; top: 150px; transform: translateX(-50%); padding: 16px 36px; border-radius: 999px; font-family: 'Bricolage';
+    font-weight: 700; font-size: 62px; letter-spacing: -1px; white-space: nowrap; color: #121016; box-shadow: 0 14px 40px rgba(0,0,0,.5); }
+  #velo { position: absolute; inset: 0; background: rgba(10,9,13,.88); opacity: 0; }
+  .capa { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+  .titular { font-size: 86px; }
+  #subs { z-index: 30; }
+</style></head>
+<body><div id="lienzo">
+  <div class="rejilla"></div>
+  <svg id="mundo-svg" viewBox="0 0 1080 1920"><g id="cam"><g id="contenido"></g></g></svg>
+  <div id="velo"></div>
+  <svg id="recuerda" class="capa" viewBox="0 0 1080 1920"></svg>
+  <svg id="cta" class="capa" viewBox="0 0 1080 1920"></svg>
+  <div id="titular" class="titular" style="top:170px">¿Qué tan <em>alto</em> eres?</div>
+  <div id="titular2" class="titular" style="top:170px;font-size:76px">Tu <em>estatura</em> vs<br>el mundo</div>
+  <div id="titular3" class="titular" style="top:170px;font-size:80px">La estatura <em>cambia</em> según…</div>
+  <div id="titular4" class="titular" style="top:170px">¿Cuánto <em>mides</em>?</div>
+  <div id="rango">MENOS DE 1,55 m</div>
+  <div id="subs"></div>
+  <div id="barra" class="progreso"></div>
+</div>
+<script>
+const PX = 4.6, SUELO = 1400, Y = (cm) => SUELO - cm * PX, ESC = (cm) => (cm * PX) / 512;
+const CX = 610;
+const NS = 'http://www.w3.org/2000/svg';
+const globo = (r, id = '') => `<g ${id ? `id="${id}"` : ''}><circle r="${r}" fill="#2E7BD6" stroke="#1B1820" stroke-width="5"/><g transform="scale(${r / 120})"><path d="M-70 -70 Q-40 -90 -20 -60 Q-40 -40 -30 -10 Q-60 0 -80 -30 Q-96 -50 -70 -70Z M10 -100 Q60 -96 70 -60 Q40 -50 50 -20 Q20 -10 10 -40 Q-6 -70 10 -100Z M-10 20 Q30 10 60 40 Q50 80 10 100 Q-20 80 -10 20Z M70 20 Q96 30 100 60 Q80 70 70 20Z" fill="#5BBE6A"/></g>
+  <ellipse rx="${r}" ry="${r * 0.33}" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="3"/><circle r="${r}" fill="url(#g-luz)"/></g>`;
+const pin = (c) => `<path d="M0 0 Q-16 -20 -16 -31 Q-16 -47 0 -47 Q16 -47 16 -31 Q16 -20 0 0Z" fill="${c}" stroke="#fff" stroke-width="3"/><circle cy="-31" r="6" fill="#fff"/>`;
+const estrella = (r, c) => { let d = ''; for (let i = 0; i < 10; i++) { const a = (i * Math.PI) / 5 - Math.PI / 2, rr = i % 2 ? r * 0.45 : r; d += (i ? 'L' : 'M') + (Math.cos(a) * rr).toFixed(1) + ' ' + (Math.sin(a) * rr).toFixed(1); } return `<path d="${d}Z" fill="${c}" stroke="#1B1820" stroke-width="4" stroke-linejoin="round"/>`; };
+const REAC = {
+  sudor: `<path d="M0 -50 Q30 -6 24 12 Q16 36 0 36 Q-16 36 -24 12 Q-30 -6 0 -50Z" fill="#8FD3FF" stroke="#1B1820" stroke-width="4"/><path d="M-8 4 Q-10 18 0 24" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>`,
+  estrella: estrella(46, '#FFC94D'),
+  ok: `<circle r="46" fill="#5BE49B" stroke="#1B1820" stroke-width="4"/><path d="M-20 0 L-6 16 L22 -16" stroke="#fff" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
+  mano: `<circle r="46" fill="#8FD158" stroke="#1B1820" stroke-width="4"/><text y="18" text-anchor="middle" class="tg" font-size="50" fill="#121016">5</text><path d="M-30 -36 l-12 -14 M0 -46 l0 -18 M30 -36 l12 -14" stroke="#FFC94D" stroke-width="6" stroke-linecap="round"/>`,
+  gafas: `<g stroke="#1B1820" stroke-width="5"><rect x="-58" y="-20" width="50" height="34" rx="12" fill="#121016"/><rect x="8" y="-20" width="50" height="34" rx="12" fill="#121016"/><path d="M-8 -6 L8 -6"/></g><path d="M-48 -12 L-30 -12 M18 -12 L36 -12" stroke="#fff" stroke-width="4" opacity=".6"/>`,
+  trofeo: `<path d="M-40 -50 L40 -50 L36 0 Q30 30 0 34 Q-30 30 -36 0 Z" fill="#FFC94D" stroke="#1B1820" stroke-width="4"/><path d="M-40 -40 Q-70 -40 -60 -10 Q-52 6 -34 4 M40 -40 Q70 -40 60 -10 Q52 6 34 4" fill="none" stroke="#FFC94D" stroke-width="8"/><rect x="-8" y="32" width="16" height="22" fill="#FFC94D" stroke="#1B1820" stroke-width="3"/><rect x="-30" y="52" width="60" height="16" rx="4" fill="#B5862A" stroke="#1B1820" stroke-width="3"/><text y="-8" text-anchor="middle" class="tg" font-size="36" fill="#B5862A">1</text>`,
+};
+
+X.listo(() => {
+  const $ = (id) => document.getElementById(id);
+  const svg = $('mundo-svg');
+  X.defs(svg); X.materiales(svg);
+  svg.querySelector('defs').insertAdjacentHTML('beforeend', `<linearGradient id="g-pared" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A2638"/><stop offset="1" stop-color="#1A1722"/></linearGradient>
+    <radialGradient id="g-foco" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE9C4" stop-opacity=".28"/><stop offset="1" stop-color="#FFE9C4" stop-opacity="0"/></radialGradient>
+    <linearGradient id="g-regla" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F7E7C6"/><stop offset=".7" stop-color="#EBD3A3"/><stop offset="1" stop-color="#C9AD78"/></linearGradient>`);
+
+  // ---------------- tramos
+  const e = (f, n = 1) => X.debe(X.en(f, n), f);
+  const T = [
+    { txt: 'MENOS DE 1,55 m', c: '#E5484D', cm: 150, t: e('menos de'), d: [130, 155] },
+    { txt: '1,55 – 1,64 m', c: '#F07A34', cm: 160, t: e('entre 1,55'), d: [155, 165] },
+    { txt: '1,65 – 1,69 m', c: '#E9C948', cm: 167, t: e('entre 1,65'), d: [165, 170] },
+    { txt: '1,70 – 1,74 m', c: '#8FD158', cm: 172, t: e('entre 1,70'), d: [170, 175] },
+    { txt: '1,75 – 1,79 m', c: '#4C9BF5', cm: 177, t: e('entre 1,75'), d: [175, 180] },
+    { txt: '1,80 m O MÁS', c: '#FFC94D', cm: 186, t: e('1,80'), d: [180, 200] },
+  ];
+  const A = {
+    crees: e('crees que'), hoy: e('hoy descubrirás'), mundo1: e('resto del mundo', 2), promedio: e('promedio de estatura'), todos: e('prácticamente'),
+    masc2: e('masculino en la mayoría'), mayoria: e('mayoría'), encima2: e('por encima'), fem2: e('femenino en algunos'),
+    cerca3: e('cerca del promedio de muchas'), femeninas: e('femeninas'), debajoMasc3: e('por debajo del masculino'),
+    cerca4: e('cerca del promedio masculino'), varios: e('varios países'), masAlto: e('más alto que'), muchos: e('muchos países'),
+    superior: e('superior'), granParte: e('gran parte'), recuerda: e('recuerda'), pais: e('el país'), sexo: e('sexo'), generacion: e('generación'),
+    cuanto: e('ahora dime'), escribe: e('escribe'), comentarios: e('comentarios'),
+  };
+  T.forEach((b, i) => (b.fin = i < 5 ? T[i + 1].t - 0.25 : A.recuerda - 0.2));
+
+  // ---------------- MUNDO
+  const H = [];
+  H.push(`<rect x="-600" y="-400" width="2280" height="1800" fill="url(#g-pared)"/>
+    ${Array.from({ length: 24 }, (_, i) => `<rect x="${-600 + i * 100}" y="-400" width="2" height="1800" fill="#fff" opacity=".025"/>`).join('')}
+    <ellipse cx="${CX}" cy="900" rx="620" ry="700" fill="url(#g-foco)"/>
+    <rect x="-600" y="${SUELO}" width="2280" height="600" fill="#5A4636" filter="url(#m-madera)"/><rect x="-600" y="${SUELO}" width="2280" height="10" fill="rgba(0,0,0,.4)"/>
+    <rect x="-600" y="${SUELO - 30}" width="2280" height="30" fill="#3A3346"/>`);
+  // multitud (gancho)
+  H.push(`<g id="multitud">${[[820, 168, '#3A3550'], [930, 182, '#2E2A40'], [1010, 156, '#34304A'], [760, 150, '#2A2638'], [880, 174, '#302C44']].map(([x, cm, c], i) => {
+    const h = cm * PX; return `<g transform="translate(${x} ${SUELO})" opacity=".9"><rect x="-46" y="${-h * 0.62}" width="92" height="${h * 0.62}" rx="40" fill="${c}"/><circle cy="${-h * 0.8}" r="${h * 0.12}" fill="${c}"/></g>`; }).join('')}</g>`);
+  // regla gigante
+  let marcas = '';
+  for (let cm = 120; cm <= 200; cm++) { const y = Y(cm), m = cm % 10 === 0, m5 = cm % 5 === 0;
+    marcas += `<rect x="${250 - (m ? 50 : m5 ? 34 : 18)}" y="${y - (m ? 2 : 1)}" width="${m ? 50 : m5 ? 34 : 18}" height="${m ? 4 : 2}" fill="#3A2E1C"/>`;
+    if (m) marcas += `<text x="170" y="${y + 10}" text-anchor="middle" class="tmo" font-size="28" fill="#3A2E1C">${(cm / 100).toFixed(2).replace('.', ',')}</text>`; }
+  H.push(`<g id="regla"><rect x="132" y="${Y(200) - 30}" width="128" height="${SUELO - Y(200) + 30}" rx="10" fill="url(#g-regla)" stroke="#1B1820" stroke-width="5" filter="url(#f-sombra-s)"/>${marcas}
+    ${T.map((b, i) => `<rect id="banda${i}" x="262" y="${Y(b.d[1])}" width="22" height="${(b.d[1] - b.d[0]) * PX}" fill="${b.c}" stroke="#1B1820" stroke-width="3"/>`).join('')}</g>`);
+  // líneas de promedio (aprox. mundial: hombres ~171 cm, mujeres ~159 cm)
+  const linea = (id, cm, c, txt) => `<g id="${id}"><path d="M120 ${Y(cm)} L1030 ${Y(cm)}" stroke="${c}" stroke-width="7" stroke-dasharray="22 14" class="trazo"/><path d="M120 ${Y(cm)} L1030 ${Y(cm)}" stroke="${c}" stroke-width="22" opacity="0" class="brillo"/>
+    <rect x="770" y="${Y(cm) - 48}" width="262" height="40" rx="10" fill="#121016" stroke="${c}" stroke-width="3"/><text x="901" y="${Y(cm) - 19}" text-anchor="middle" class="tg" font-size="26" fill="${c}">${txt}</text></g>`;
+  H.push(linea('linM', 171, '#4C9BF5', 'PROMEDIO HOMBRES'), linea('linF', 159, '#FF7BAC', 'PROMEDIO MUJERES'));
+  // personajes (uno por tramo + el del gancho)
+  const PJ = [
+    { id: 'p0', cm: 165, o: { camisa: '#FF8A5B', pelo: '#2E2320', peloTipo: 'corto', exprs: ['pensativo', 'asombro'], pose: 'piensa', ojosColor: '#5A3A22' } },
+    { id: 'p1', cm: 150, o: { camisa: '#E5484D', pelo: '#3A2A22', peloTipo: 'despeinado', exprs: ['preocupado', 'triste'], piel: '#C98E6A', ojosColor: '#3A2A22' } },
+    { id: 'p2', cm: 160, o: { camisa: '#F07A34', pelo: '#5A3A22', peloTipo: 'coleta', pestanas: true, labios: true, exprs: ['neutral', 'feliz'], piel: '#F0C29E', ojosColor: '#3A6B3E', acento: '#4C9BF5' } },
+    { id: 'p3', cm: 167, o: { camisa: '#E9C948', pelo: '#2A1A14', peloTipo: 'rizado', exprs: ['pensativo', 'feliz'], piel: '#8D5A3B', ojosColor: '#2A1A14', pose: 'cadera' } },
+    { id: 'p4', cm: 172, o: { camisa: '#8FD158', pelo: '#C9862E', peloTipo: 'largo', pestanas: true, labios: true, exprs: ['feliz', 'guino'], piel: '#F3D2B8', ojosColor: '#2E5A86', pose: 'arriba' } },
+    { id: 'p5', cm: 177, o: { camisa: '#4C9BF5', saco: '#1F2A44', pelo: '#1C1A20', peloTipo: 'peinado', exprs: ['orgulloso', 'feliz'], piel: '#D9A27C', pose: 'cruzados' } },
+    { id: 'p6', cm: 186, o: { camisa: '#FFC94D', pelo: '#3A2A22', peloTipo: 'corto', barba: '#3A2A22', exprs: ['orgulloso', 'feliz'], piel: '#E8B48F', pose: 'arriba2', ojosColor: '#2E5A86' } },
+  ];
+  PJ.forEach((p) => H.push(`<g id="w-${p.id}" transform="translate(1400 ${SUELO}) scale(${ESC(p.cm)})">${persona2(p.id, p.o)}</g>`));
+  // tope de medir + cifra
+  H.push(`<g id="tope"><rect x="120" y="-9" width="520" height="18" rx="6" fill="#F3EEE6" stroke="#1B1820" stroke-width="4"/><path d="M262 -24 L292 0 L262 24 Z" fill="#E5484D" stroke="#1B1820" stroke-width="3"/>
+    <g transform="translate(400 -62)"><rect id="medBox" x="-110" y="-38" width="220" height="70" rx="16" fill="#121016" stroke="#F3EEE6" stroke-width="4"/><text id="medTxt" y="16" text-anchor="middle" class="tg" font-size="46" fill="#F3EEE6">? m</text></g></g>`);
+  // reacción sobre la cabeza
+  H.push(`<g id="reacW"><g id="reac"></g></g>`);
+  // globo con chinchetas
+  H.push(`<g transform="translate(900 430)"><g id="globoW">${globo(88)}<g id="pines">${[[-40, -30], [30, -50], [10, 40], [55, 20], [-55, 25], [-10, -5]].map(([x, y], i) => `<g transform="translate(${x} ${y})"><g class="pin" data-i="${i}">${pin('#E5484D')}</g></g>`).join('')}</g></g></g>`);
+  // gancho: interrogante + globo con gente
+  H.push(`<g transform="translate(${CX + 150} ${Y(165) - 110})"><g id="interroga"><circle r="56" fill="#F3EEE6" stroke="#1B1820" stroke-width="5"/><path d="M-26 44 L-44 80 L0 52Z" fill="#F3EEE6" stroke="#1B1820" stroke-width="5"/><text y="28" text-anchor="middle" class="tg" font-size="80" fill="#121016">?</text></g></g>`);
+  H.push(`<g transform="translate(${CX} 380)"><g id="mundoG">${globo(150)}<g id="gentecita">${Array.from({ length: 12 }, (_, i) => { const a = (i / 12) * Math.PI * 2, h = 34 + (i % 4) * 9, c = ['#FF8A5B', '#4C9BF5', '#8FD158', '#FFC94D', '#FF7BAC', '#B58CFF'][i % 6];
+    return `<g transform="rotate(${(a * 57.3).toFixed(1)}) translate(0 -150)"><rect x="-9" y="${-h}" width="18" height="${h * 0.62}" rx="8" fill="${c}" stroke="#1B1820" stroke-width="2"/><circle cy="${-h * 1.05}" r="${h * 0.22}" fill="#E8B48F" stroke="#1B1820" stroke-width="2"/></g>`; }).join('')}</g></g></g>`);
+  $('contenido').innerHTML = H.join('');
+
+  // ---------------- capa «recuerda»: país, sexo, generación
+  const tarj = (y, c, tit, cont) => `<g transform="translate(540 ${y})"><g class="tarj"><rect x="-460" y="-150" width="920" height="300" rx="34" fill="#1B1920" stroke="${c}" stroke-width="6"/><text x="-410" y="-92" class="tg" font-size="56" fill="${c}">${tit}</text>${cont}</g></g>`;
+  const bandera = (x, cs) => `<g transform="translate(${x} 20)"><rect x="-6" y="-80" width="10" height="150" fill="#9AA3B2"/><g>${cs.map((c, i) => `<rect x="4" y="${-80 + i * 26}" width="120" height="26" fill="${c}"/>`).join('')}</g><rect x="4" y="-80" width="120" height="${cs.length * 26}" fill="none" stroke="#1B1820" stroke-width="4"/></g>`;
+  $('recuerda').innerHTML =
+    tarj(560, '#4C9BF5', 'PAÍS', `${bandera(-380, ['#E5484D', '#F3EEE6', '#E5484D'])}${bandera(-180, ['#2FBF71', '#F3EEE6', '#E5484D'])}${bandera(20, ['#4C9BF5', '#F3EEE6', '#4C9BF5'])}<g transform="translate(330 20)">${globo(90)}</g>`) +
+    tarj(900, '#FF7BAC', 'SEXO', `<g transform="translate(-120 140) scale(.42)">${persona2('rS1', { camisa: '#4C9BF5', peloTipo: 'corto', exprs: ['feliz'] })}</g><g transform="translate(120 140) scale(.38)">${persona2('rS2', { camisa: '#FF7BAC', peloTipo: 'largo', pelo: '#5A3A22', pestanas: true, labios: true, exprs: ['feliz'], piel: '#F0C29E' })}</g>
+      <text x="-260" y="30" text-anchor="middle" class="tg" font-size="70" fill="#4C9BF5">H</text><text x="260" y="30" text-anchor="middle" class="tg" font-size="70" fill="#FF7BAC">M</text>`) +
+    tarj(1240, '#8FD158', 'GENERACIÓN', `<g transform="translate(-200 140) scale(.34)">${persona2('rG1', { camisa: '#9AA3B2', peloTipo: 'calvo', pelo: '#E9E2D8', lentes: true, exprs: ['feliz'], piel: '#F0C29E' })}</g><g transform="translate(20 140) scale(.38)">${persona2('rG2', { camisa: '#8FD158', peloTipo: 'peinado', exprs: ['neutral'], piel: '#E8B48F' })}</g><g transform="translate(240 140) scale(.42)">${persona2('rG3', { camisa: '#FFC94D', peloTipo: 'despeinado', exprs: ['orgulloso'], piel: '#E8B48F' })}</g>
+      <path id="flechaG" d="M-300 100 L380 -60" stroke="#8FD158" stroke-width="8" fill="none" stroke-linecap="round" stroke-dasharray="16 12"/>`);
+  // ---------------- capa CTA: comentario que se escribe
+  $('cta').innerHTML = `<g transform="translate(540 760)"><g id="coment"><rect x="-460" y="-130" width="920" height="260" rx="36" fill="#F3EEE6" stroke="#1B1820" stroke-width="6"/><path d="M-320 126 L-360 200 L-250 126Z" fill="#F3EEE6" stroke="#1B1820" stroke-width="6"/><rect x="-330" y="118" width="90" height="14" fill="#F3EEE6"/>
+    <circle cx="-350" cy="-30" r="62" fill="#FF8A5B" stroke="#1B1820" stroke-width="5"/><text x="-350" y="-8" text-anchor="middle" class="tg" font-size="60" fill="#121016">TÚ</text>
+    <text x="-250" y="-50" class="tmo" font-size="30" fill="#7D8490">@tu_usuario</text><text id="comTxt" x="-250" y="30" class="tg" font-size="72" fill="#121016"></text>
+    <g transform="translate(380 70)"><g id="corazon"><path d="M0 26 Q-60 -14 -42 -50 Q-26 -76 0 -50 Q26 -76 42 -50 Q60 -14 0 26Z" fill="#E5484D" stroke="#1B1820" stroke-width="4"/></g></g></g></g>
+    <g transform="translate(540 1120)"><g id="comIco"><rect x="-200" y="-56" width="400" height="112" rx="56" fill="#FF8A5B" stroke="#1B1820" stroke-width="5"/><text y="18" text-anchor="middle" class="tg" font-size="48" fill="#121016" x="-24">COMENTA</text><path d="M150 -18 L150 18 M134 4 L150 20 L166 4" stroke="#121016" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g>`;
+
+  // ---------------- cámara
+  const cam = [
+    { t: 0, x: CX - 20, y: 920, z: 1.05 },
+    { t: A.crees, x: CX, y: 760, z: 1.3, dur: 1.2 },
+    { t: A.hoy, x: CX, y: 760, z: 0.95, dur: 1.2 },
+  ];
+  T.forEach((b, i) => {
+    cam.push({ t: b.t - 0.15, x: 560, y: 960, z: 1.0, dur: 0.9 });
+    cam.push({ t: b.t + 1.1, x: 600, y: Y(b.cm) + 330, z: 1.16, dur: 1.0, r: i % 2 ? 1.2 : -1.2 });
+    cam.push({ t: b.t + 3.0, x: 570, y: 900, z: 1.04, dur: 1.2 });
+  });
+  cam.push({ t: A.granParte, x: 640, y: 760, z: 1.12, dur: 0.9 });
+  cam.push({ t: A.recuerda, x: 560, y: 900, z: 0.9, dur: 1.2 });
+  cam.sort((a, b) => a.t - b.t);
+  cam.slice(1).forEach((c) => X.sonido(c.t - 0.45, 'whoosh', 0.4));
+
+  // ---------------- sonidos
+  X.sonido(0.4, 'pop', 0.8); X.sonido(A.hoy, 'swoosh', 0.8);
+  T.forEach((b) => { X.sonido(b.t, 'swoosh', 0.8); X.sonido(b.t + 0.9, 'click', 0.7); });
+  [A.todos, A.masc2, A.fem2, A.femeninas, A.cerca4, A.masAlto, A.superior, A.granParte].forEach((t) => X.sonido(t, 'pop', 0.6));
+  [A.pais, A.sexo, A.generacion].forEach((t) => X.sonido(t, 'pop', 0.7));
+  X.sonido(A.cuanto, 'swoosh', 0.9); X.sonido(A.escribe, 'teclado', 0.8); X.sonido(A.comentarios + 0.3, 'notificacion', 0.8);
+
+  const grano = X.grano($('lienzo'), 0.07);
+  const pp = X.primerPlano($('lienzo'), { n: 6, tipo: 'bokeh', color: '#FFE3C4', semilla: 9, op: [0.08, 0.16] });
+  const subs = X.subtitulos($('subs'), { max: 3, y: 1470, claves: ['alto', '1,55', '1,64', '1,65', '1,69', '1,70', '1,74', '1,75', '1,79', '1,80', 'masculino', 'femenino', 'femeninas', 'mundo', 'país', 'sexo', 'generación', 'mides', 'comentarios', 'estatura'] });
+  const pines = [...document.querySelectorAll('.pin')], tarjs = [...document.querySelectorAll('.tarj')];
+  const rangoEl = $('rango'); let rAct = -2, reacAct = '';
+  const pop = (el, t, t0, o = {}) => X.anima(typeof el === 'string' ? $(el) : el, t, { entra: t0, dur: 0.55, curva: 'blando', desde: { s: 0.3, y: 30, blur: 10, ...(o.desde || {}) }, ...o });
+  // reacciones: [desde, hasta, tramo, tipo]
+  const RE = [[A.promedio, T[1].t, 1, 'sudor'], [A.encima2, T[2].t, 2, 'estrella'], [A.femeninas, T[3].t, 3, 'ok'], [A.cerca4, T[4].t, 4, 'mano'], [A.masAlto, T[5].t, 5, 'gafas'], [A.superior, A.recuerda, 6, 'trofeo']];
+  // posición x de cada personaje
+  const posX = (t, tIn, tOut) => {
+    if (t < tIn) return null;
+    const u = X.C.out(X.seg(t, tIn, tIn + 0.7)), v = tOut == null ? 0 : X.C.in(X.seg(t, tOut, tOut + 0.5));
+    return { x: X.lerp(1350, CX, u) - 1300 * v, bob: (u < 1 || v > 0) ? -Math.abs(Math.sin(t * 14)) * 22 : 0 };
+  };
+  const entradas = [[0, T[0].t - 0.3], ...T.map((b) => [b.t - 0.1, b.fin])];
+  const lineas = { M: $('linM'), F: $('linF') };
+  const pulso = (el, t, t0) => { const u = X.seg(t, t0, t0 + 1.2); el.querySelector('.brillo').setAttribute('opacity', u > 0 && u < 1 ? (0.5 * Math.sin(u * Math.PI)).toFixed(3) : 0); };
+
+  return (t) => {
+    X.camara($('cam'), t, cam);
+    $('barra').style.width = (100 * t / X.dur).toFixed(2) + '%';
+    grano(t); pp(t); animaPersonas(t);
+
+    // -------- gancho
+    X.anima($('titular'), t, { entra: 0, dur: 0.5, sale: A.hoy - 0.2, desde: { y: -30, blur: 16, s: 0.96 } });
+    X.anima($('titular2'), t, { entra: A.hoy, dur: 0.5, sale: T[0].t - 0.3, desde: { y: -30, blur: 16, s: 0.96 } });
+    pop('interroga', t, 0.3, { sale: A.hoy - 0.3, mueve: { y: 8 * Math.sin(t * 4) } });
+    $('multitud').style.opacity = (1 - X.seg(t, A.hoy, A.hoy + 0.6)).toFixed(3);
+    pop('mundoG', t, A.hoy + 0.2, { sale: T[0].t - 1.0, desde: { s: 0.2, r: -90 } });
+    $('gentecita').setAttribute('transform', `rotate(${(t * 25).toFixed(1)})`);
+    cambiaGesto('p0', ['pensativo', 'asombro'], t, A.crees);
+
+    // -------- personajes
+    PJ.forEach((p, i) => { const [ti, to] = entradas[i], q = posX(t, ti, to), w = $('w-' + p.id);
+      if (!q || q.x < -400) { w.setAttribute('opacity', 0); return; }
+      w.setAttribute('opacity', 1); w.setAttribute('transform', `translate(${q.x.toFixed(1)} ${(SUELO + q.bob).toFixed(1)}) scale(${ESC(p.cm).toFixed(4)})`); });
+    cambiaGesto('p1', ['preocupado', 'triste'], t, A.todos);
+    cambiaGesto('p2', ['neutral', 'feliz'], t, A.encima2);
+    cambiaGesto('p3', ['pensativo', 'feliz'], t, A.femeninas);
+    cambiaGesto('p4', ['feliz', 'guino'], t, A.varios);
+    cambiaGesto('p5', ['orgulloso', 'feliz'], t, A.muchos);
+    cambiaGesto('p6', ['orgulloso', 'feliz'], t, A.granParte);
+
+    // -------- tramo actual: etiqueta, banda, tope de medir
+    let k = -1; T.forEach((b, i) => { if (t >= b.t - 0.1 && t < b.fin + 0.3) k = i; });
+    if (k !== rAct) { rAct = k; if (k >= 0) { rangoEl.style.background = T[k].c; rangoEl.textContent = T[k].txt; } }
+    if (k >= 0) X.anima(rangoEl, t, { entra: T[k].t - 0.1, dur: 0.6, curva: 'blando', sale: T[k].fin, desde: { y: -60, s: 0.7, blur: 12 } }); else rangoEl.style.opacity = '0';
+    T.forEach((b, i) => { const on = k === i; $('banda' + i).setAttribute('opacity', on ? (0.75 + 0.25 * Math.sin(t * 8)).toFixed(3) : (k >= 0 || t > A.recuerda ? 0.35 : 0.8)); $('banda' + i).setAttribute('stroke-width', on ? 6 : 3); });
+    // tope: baja desde arriba hasta la cabeza
+    { let cm = null, t0 = 0;
+      if (t < T[0].t - 0.3) { cm = 165; t0 = 0.6; } else if (k >= 0) { cm = T[k].cm; t0 = T[k].t + 0.5; }
+      const tp = $('tope');
+      if (cm == null || t < t0 - 0.2) { tp.setAttribute('opacity', 0); }
+      else { const u = X.C.natural(X.seg(t, t0, t0 + 0.8)), y = X.lerp(Y(205), Y(cm) - 6, u);
+        tp.setAttribute('opacity', 1); tp.setAttribute('transform', `translate(${CX - 400} ${y.toFixed(1)})`);
+        const uc = X.C.firme(X.seg(t, t0, t0 + 1.0)), v = X.lerp(2.0, cm / 100, uc);
+        $('medTxt').textContent = t < A.crees + 0.4 && k < 0 ? '¿ ? m' : v.toFixed(2).replace('.', ',') + ' m';
+        const col = k >= 0 ? T[k].c : '#F3EEE6'; $('medBox').setAttribute('stroke', col); $('medTxt').setAttribute('fill', col); } }
+
+    // -------- líneas de promedio
+    const linOn = X.C.suave(X.seg(t, A.promedio - 0.2, A.promedio + 0.6)) * (1 - X.C.suave(X.seg(t, A.recuerda - 0.2, A.recuerda + 0.4)));
+    ['M', 'F'].forEach((s) => { lineas[s].setAttribute('opacity', linOn.toFixed(3)); X.traza(lineas[s].querySelector('.trazo'), t, A.promedio - 0.1 + (s === 'F' ? 0.25 : 0), 0.8); });
+    pulso(lineas.M, t, A.masc2); pulso(lineas.F, t, A.fem2); pulso(lineas.F, t, A.femeninas); pulso(lineas.M, t, A.debajoMasc3); pulso(lineas.M, t, A.cerca4); pulso(lineas.M, t, A.masAlto); pulso(lineas.M, t, A.superior);
+    if (t > A.fem2 + 1.2 && t < A.femeninas) pulso(lineas.F, t, A.fem2);
+
+    // -------- globo con chinchetas
+    const GV = [[A.todos, T[1].t - 0.3, '#E5484D'], [A.mayoria, T[2].t - 0.3, '#F07A34'], [A.varios - 0.2, T[4].t - 0.3, '#8FD158'], [A.muchos - 0.2, T[5].t - 0.3, '#4C9BF5'], [A.granParte - 0.2, A.recuerda - 0.3, '#FFC94D']];
+    let gv = null; GV.forEach((g) => { if (t >= g[0] - 0.1 && t < g[1] + 0.4) gv = g; });
+    if (gv) { pop('globoW', t, gv[0], { sale: gv[1], desde: { s: 0.2, r: -60 } });
+      pines.forEach((p, i) => { p.querySelector('path').setAttribute('fill', gv[2]); X.anima(p, t, { entra: gv[0] + 0.25 + i * 0.09, dur: 0.4, curva: 'blando', desde: { y: -60, s: 1, blur: 4 } }); });
+    } else $('globoW').style.opacity = '0';
+
+    // -------- reacción sobre la cabeza
+    let re = null; RE.forEach((r) => { if (t >= r[0] && t < r[1] - 0.2) re = r; });
+    if (re) { if (reacAct !== re[3]) { reacAct = re[3]; $('reac').innerHTML = REAC[re[3]]; }
+      const cm = PJ[re[2]].cm; $('reacW').setAttribute('transform', `translate(${CX + 200} ${Y(cm) + 30 + 6 * Math.sin(t * 4)})`);
+      pop('reac', t, re[0], { desde: { s: 0.1, y: 20, r: -30 } }); }
+    else { $('reac').style.opacity = '0'; reacAct = ''; }
+
+    // -------- recuerda (país, sexo, generación)
+    const vR = X.C.suave(X.seg(t, A.recuerda - 0.2, A.recuerda + 0.4)) * (1 - X.C.suave(X.seg(t, A.cuanto - 0.4, A.cuanto))), vC = X.C.suave(X.seg(t, A.cuanto - 0.2, A.cuanto + 0.3));
+    $('velo').style.opacity = Math.max(vR, vC).toFixed(3); svg.style.filter = Math.max(vR, vC) > 0.01 ? `blur(${(6 * Math.max(vR, vC)).toFixed(2)}px)` : '';
+    $('recuerda').style.opacity = vR.toFixed(3);
+    X.anima($('titular3'), t, { entra: A.recuerda, dur: 0.5, sale: A.cuanto - 0.4, desde: { y: -30, blur: 16, s: 0.96 } });
+    [A.pais - 0.15, A.sexo - 0.15, A.generacion - 0.15].forEach((t0, i) => X.anima(tarjs[i], t, { entra: t0, dur: 0.5, curva: 'firme', desde: { x: 400, y: 0, s: 1, blur: 12 } }));
+    X.traza($('flechaG'), t, A.generacion + 0.2, 0.6);
+
+    // -------- CTA
+    $('cta').style.opacity = vC.toFixed(3);
+    X.anima($('titular4'), t, { entra: A.cuanto, dur: 0.5, desde: { y: -30, blur: 16, s: 0.96 } });
+    pop('coment', t, A.cuanto + 0.3, { desde: { s: 0.6, y: 60 } });
+    { const s = 'Mido 1,72 m', n = Math.floor(X.limita((t - A.escribe) / 1.1) * s.length), cur = Math.floor(t * 2.5) % 2 ? '|' : ' '; $('comTxt').textContent = t < A.escribe ? cur : s.slice(0, n) + (n < s.length || Math.floor(t * 2.5) % 2 ? '|' : ''); }
+    pop('corazon', t, A.comentarios + 0.3, { desde: { s: 0.1, y: 0 } });
+    pop('comIco', t, A.comentarios, { desde: { s: 0.5, y: 40 }, mueve: { y: 6 * Math.sin(t * 5) } });
+
+    subs.dibuja(t);
+  };
+});
+</script></body></html>
