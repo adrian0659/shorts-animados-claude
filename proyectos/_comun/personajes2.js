@@ -101,7 +101,8 @@
     const lentes = p.lentes ? `<g fill="rgba(190,227,255,.18)" stroke="${LINEA}" stroke-width="6"><rect x="-54" y="-450" width="50" height="44" rx="14"/><rect x="4" y="-450" width="50" height="44" rx="14"/><path d="M-4 -432 L4 -432" fill="none"/></g>` : '';
     const barba = p.barba ? `<path d="M-74 -410 Q-76 -320 0 -310 Q76 -320 74 -410 Q60 -360 0 -350 Q-60 -360 -74 -410Z" fill="${p.barba}" ${L}/>` : '';
     const caras = p.exprs.map((e, i) => `<g ${i ? 'opacity="0"' : ''}>${cara(id, e, p)}</g>`).join('');
-    return `<g id="${id}" class="persona2"><ellipse cx="0" cy="4" rx="104" ry="18" fill="#000" opacity=".4"/><g class="resp">
+    // ---- complexión: ecto (delgado), meso (atlético), endo (robusto); sin «cuerpo», el dibujo de siempre
+    let cuerpo = `
       <path d="M-50 -186 L-50 -12 Q-50 -2 -40 -2 L-14 -2 Q-6 -2 -6 -12 L-2 -186 Z" fill="${p.pantalon}" ${L}/><path d="M50 -186 L50 -12 Q50 -2 40 -2 L14 -2 Q6 -2 6 -12 L2 -186 Z" fill="${p.pantalon}" ${L}/>
       <path d="M-28 -150 L-28 -30 M28 -150 L28 -30" stroke="${panS}" stroke-width="3" opacity=".7"/>
       <path d="M-70 -14 Q-70 -32 -40 -32 L-6 -30 Q4 -28 4 -12 L4 4 L-66 4 Q-74 2 -70 -14Z" fill="${p.zapatos}" ${L}/><path d="M70 -14 Q70 -32 40 -32 L6 -30 Q-4 -28 -4 -12 L-4 4 L66 4 Q74 2 70 -14Z" fill="${p.zapatos}" ${L}/>
@@ -112,7 +113,37 @@
       <path d="M-22 -346 L0 -318 L22 -346" fill="${tono(p.camisa, 0.25)}" ${L}/>
       <rect x="-70" y="-182" width="140" height="16" rx="4" fill="${tono(p.pantalon, -0.3)}" ${L}/><rect x="-10" y="-182" width="20" height="16" rx="3" fill="#C9A24A" stroke="${LINEA}" stroke-width="3"/>
       ${ex.join('')}
-      <g class="brazoD">${brazo(B[1])}${mano(B[1])}</g>${mano(B[0])}
+      <g class="brazoD">${brazo(B[1])}${mano(B[1])}</g>${mano(B[0])}`, abre = '', cierra = '';
+    if (p.cuerpo) {
+      const K = { ecto: { sw: 58, ww: 50, ar: 24, lw: 30, ll: 222, al: 1.16, be: 0, gap: 6 }, meso: { sw: 100, ww: 64, ar: 46, lw: 48, ll: 190, al: 1, be: 0, gap: 4, mu: 1 },
+        endo: { sw: 90, ww: 110, ar: 46, lw: 58, ll: 168, al: 0.94, be: 36, gap: 4 } }[p.cuerpo];
+      const dy = -(K.ll - 186), sh = K.sw - 6;
+      const ajusta = (d) => { const n = d.match(/-?\d+(\.\d+)?/g).map(Number), side = Math.sign(n[0]) || 1; let k = 0, out = '';
+        return d.replace(/-?\d+(\.\d+)?\s+-?\d+(\.\d+)?/g, (m) => { const [x, y] = m.split(/\s+/).map(Number); const i = k++;
+          const nx = x + side * (sh - 66) + (i ? side * K.be * 0.7 : 0), ny = -312 + (y + 312) * K.al; return nx.toFixed(1) + ' ' + ny.toFixed(1); }); };
+      const BB = B.map(ajusta);
+      const brazoK = (d) => { const n = d.match(/-?\d+(\.\d+)?/g).map(Number); const bx = (n[0] + n[2]) / 2, by = (n[1] + n[3]) / 2;
+        return `<path d="${d}" fill="none" stroke="${LINEA}" stroke-width="${K.ar + 8}" stroke-linecap="round"/><path d="${d}" fill="none" stroke="${ropa}" stroke-width="${K.ar}" stroke-linecap="round"/>${K.mu ? `<ellipse cx="${bx.toFixed(1)}" cy="${by.toFixed(1)}" rx="${K.ar * 0.62}" ry="${K.ar * 0.5}" fill="${ropa}" stroke="${LINEA}" stroke-width="3"/><path d="M${(bx - 8).toFixed(1)} ${(by - 6).toFixed(1)} q8 -6 16 0" stroke="#fff" stroke-width="3" opacity=".35" fill="none"/>` : ''}`; };
+      const manoK = (d) => { const n = d.match(/-?\d+(\.\d+)?/g).map(Number), x = n[n.length - 2], y = n[n.length - 1], r = 14 + K.ar * 0.18; return `<g transform="translate(${x} ${y})"><circle r="${r.toFixed(1)}" fill="${p.piel}" ${L}/><ellipse cx="${x > 0 ? -r * 0.7 : r * 0.7}" cy="-8" rx="${(r * 0.4).toFixed(1)}" ry="${(r * 0.55).toFixed(1)}" fill="${p.piel}" stroke="${LINEA}" stroke-width="3"/></g>`; };
+      const g0 = K.gap, w = K.lw, sx = w / 44;
+      const torso = `M${-K.sw} -306 Q${-K.sw - 8} -342 ${-K.sw + 32} -346 L${K.sw - 32} -346 Q${K.sw + 8} -342 ${K.sw} -306 Q${K.ww + K.be} -240 ${K.ww} -168 Q0 ${-150 + K.be * 0.6} ${-K.ww} -168 Q${-K.ww - K.be} -240 ${-K.sw} -306 Z`;
+      cuerpo = `
+      <path d="M${-g0 - w} ${-K.ll} L${-g0 - w} -12 Q${-g0 - w} -2 ${-g0 - w + 10} -2 L${-g0 - 8} -2 Q${-g0} -2 ${-g0} -12 L${-g0} ${-K.ll} Z" fill="${p.pantalon}" ${L}/><path d="M${g0 + w} ${-K.ll} L${g0 + w} -12 Q${g0 + w} -2 ${g0 + w - 10} -2 L${g0 + 8} -2 Q${g0} -2 ${g0} -12 L${g0} ${-K.ll} Z" fill="${p.pantalon}" ${L}/>
+      <g transform="translate(${-g0 - w / 2 + 28} 0) scale(${sx.toFixed(3)} 1) translate(-28 0)"><path d="M-70 -14 Q-70 -32 -40 -32 L-6 -30 Q4 -28 4 -12 L4 4 L-66 4 Q-74 2 -70 -14Z" fill="${p.zapatos}" ${L}/></g>
+      <g transform="translate(${g0 + w / 2 - 28} 0) scale(${sx.toFixed(3)} 1) translate(28 0)"><path d="M70 -14 Q70 -32 40 -32 L6 -30 Q-4 -28 -4 -12 L-4 4 L66 4 Q74 2 70 -14Z" fill="${p.zapatos}" ${L}/></g>
+      <g transform="translate(0 ${dy})">
+      ${brazoK(BB[0])}
+      <path d="${torso}" fill="${p.camisa}" ${L}/>
+      <path d="M${K.sw * 0.3} -344 L${K.sw - 32} -346 Q${K.sw + 8} -342 ${K.sw} -306 Q${K.ww + K.be} -240 ${K.ww} -168 Q${K.ww * 0.6} -160 ${K.ww * 0.35} -158 Q${K.sw * 0.5} -250 ${K.sw * 0.3} -344Z" fill="${tono(p.camisa, -0.18)}" opacity=".55"/>
+      ${K.mu ? `<path d="M-46 -302 Q-22 -276 0 -296 Q22 -276 46 -302 M0 -290 L0 -200 M-22 -250 L22 -250 M-20 -222 L20 -222" stroke="${tono(p.camisa, -0.3)}" stroke-width="4" fill="none" stroke-linecap="round"/>` : ''}
+      ${K.be ? `<ellipse cx="-20" cy="-250" rx="${K.ww * 0.45}" ry="40" fill="#fff" opacity=".08"/><path d="M-14 -214 Q0 -208 14 -214" stroke="${tono(p.camisa, -0.3)}" stroke-width="4" fill="none" stroke-linecap="round"/>` : ''}
+      <path d="M-22 -346 L0 -318 L22 -346" fill="${tono(p.camisa, 0.25)}" ${L}/>
+      <rect x="${-K.ww - 2}" y="-182" width="${2 * K.ww + 4}" height="16" rx="4" fill="${tono(p.pantalon, -0.3)}" ${L}/><rect x="-10" y="-182" width="20" height="16" rx="3" fill="#C9A24A" stroke="${LINEA}" stroke-width="3"/>
+      <g class="brazoD">${brazoK(BB[1])}${manoK(BB[1])}</g>${manoK(BB[0])}
+      `;
+      cierra = '</g>';
+    }
+    return `<g id="${id}" class="persona2"><ellipse cx="0" cy="4" rx="${p.cuerpo === 'endo' ? 124 : 104}" ry="18" fill="#000" opacity=".4"/><g class="resp">${cuerpo}
       <g class="cabeza">
         <rect x="-19" y="-372" width="38" height="40" fill="${p.piel}" ${L}/><path d="M-19 -350 Q0 -338 19 -350 L19 -340 Q0 -330 -19 -340Z" fill="${ps}"/>
         ${pd}
@@ -122,7 +153,7 @@
         <path d="M60 -470 Q84 -420 58 -362 Q30 -340 0 -338 Q50 -356 60 -470Z" fill="${ps}" opacity=".45"/>
         <ellipse cx="-30" cy="-470" rx="30" ry="16" fill="#fff" opacity=".16"/>
         ${barba}${caras}${pf}${lentes}${gorro}
-      </g>
+      </g>${cierra}
     </g></g>`;
   };
 
