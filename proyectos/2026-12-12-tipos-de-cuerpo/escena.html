@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>¿Qué tipo de complexión corporal tienes?</title>
+<link rel="stylesheet" href="motor/explica.css">
+<script src="voz/timeline.js"></script>
+<script src="motor/explica.js"></script>
+<script src="motor/materiales.js"></script>
+<script src="personajes2.js"></script>
+<style>
+  .tg { font-family: 'Bricolage'; font-weight: 700; }
+  .tmo { font-family: 'Mono'; font-weight: 700; }
+  #rango { position: absolute; left: 50%; top: 150px; transform: translateX(-50%); padding: 16px 40px; border-radius: 999px; font-family: 'Bricolage';
+    font-weight: 700; font-size: 64px; letter-spacing: -1px; white-space: nowrap; color: #121016; box-shadow: 0 14px 40px rgba(0,0,0,.5); }
+  #tag { position: absolute; left: 50%; top: 278px; transform: translateX(-50%); padding: 8px 28px; border-radius: 16px; font-family: 'Bricolage'; font-weight: 700;
+    font-size: 46px; letter-spacing: 2px; white-space: nowrap; background: #121016; border: 4px solid #fff; }
+  .titular { font-size: 84px; }
+  #subs { z-index: 30; }
+</style></head>
+<body><div id="lienzo">
+  <div class="rejilla"></div>
+  <svg id="mundo-svg" viewBox="0 0 1080 1920"><g id="cam"><g id="contenido"></g></g></svg>
+  <div id="titular" class="titular" style="top:170px">¿Qué tipo de <em>complexión</em><br>tienes?</div>
+  <div id="titular4" class="titular" style="top:170px">¿Cuál <em>eres</em> tú?</div>
+  <div id="rango">Nº 1 · ECTOMORFO</div>
+  <div id="tag">DELGADO</div>
+  <div id="subs"></div>
+  <div id="barra" class="progreso"></div>
+</div>
+<script>
+const SUELO = 1360, S = 1.5, SL = 1.1, CXc = 540;
+const COL = ['#4C9BF5', '#5BE49B', '#FF8A5B'];
+const LX = [205, 540, 872];
+const estrella = (r, c) => { let d = ''; for (let i = 0; i < 10; i++) { const a = (i * Math.PI) / 5 - Math.PI / 2, rr = i % 2 ? r * 0.42 : r; d += (i ? 'L' : 'M') + (Math.cos(a) * rr).toFixed(1) + ' ' + (Math.sin(a) * rr).toFixed(1); } return `<path d="${d}Z" fill="${c}" stroke="#1B1820" stroke-width="4" stroke-linejoin="round"/>`; };
+// ---------- iconos
+const ICO = {
+  bascula: (id) => `<rect x="-120" y="-110" width="240" height="210" rx="40" fill="#E9EDF2" stroke="#1B1820" stroke-width="6"/><rect x="-120" y="70" width="240" height="30" rx="14" fill="#B9C0CA" stroke="#1B1820" stroke-width="5"/>
+    <circle cy="-10" r="72" fill="#fff" stroke="#1B1820" stroke-width="5"/>${Array.from({ length: 9 }, (_, i) => { const a = (-150 + i * 37.5) * Math.PI / 180; return `<path d="M${(Math.sin(a) * 58).toFixed(1)} ${(-10 - Math.cos(a) * 58).toFixed(1)} L${(Math.sin(a) * 68).toFixed(1)} ${(-10 - Math.cos(a) * 68).toFixed(1)}" stroke="#1B1820" stroke-width="4"/>`; }).join('')}
+    <path d="M-50 -10 A50 50 0 0 1 50 -10" fill="none" stroke="#E5484D" stroke-width="6" opacity=".5"/><text y="44" text-anchor="middle" class="tmo" font-size="22" fill="#5A6070">kg</text>
+    <g transform="translate(0 -10)"><g id="${id}"><path d="M-5 0 L0 -60 L5 0 Z" fill="#E5484D" stroke="#1B1820" stroke-width="3"/></g></g><circle cy="-10" r="9" fill="#1B1820"/>`,
+  plato: () => `<ellipse cx="0" cy="40" rx="160" ry="34" fill="#000" opacity=".3"/><ellipse rx="160" ry="62" fill="#F3EEE6" stroke="#1B1820" stroke-width="6"/><ellipse rx="118" ry="42" fill="#fff" stroke="#D5CFC4" stroke-width="4"/>
+    <ellipse cx="-50" cy="-14" rx="56" ry="30" fill="#F5F0DC" stroke="#1B1820" stroke-width="4"/><path d="M-78 -18 l6 -4 M-56 -26 l6 -3 M-40 -10 l6 -4 M-64 -4 l6 -2" stroke="#D8CFAE" stroke-width="4"/>
+    <path d="M10 -40 Q60 -64 84 -34 Q96 -10 70 0 Q40 6 20 -6 Q4 -18 10 -40Z" fill="#C9772E" stroke="#1B1820" stroke-width="4"/><rect x="66" y="-6" width="40" height="12" rx="6" fill="#F3EEE6" stroke="#1B1820" stroke-width="3" transform="rotate(20 86 0)"/>
+    <g transform="translate(-6 18)"><circle cx="-14" cy="-8" r="16" fill="#3E9B4A" stroke="#1B1820" stroke-width="3"/><circle cx="8" cy="-14" r="16" fill="#4FB35B" stroke="#1B1820" stroke-width="3"/><circle cx="24" cy="-2" r="14" fill="#3E9B4A" stroke="#1B1820" stroke-width="3"/></g>
+    <g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".75"><path d="M-30 -90 q-10 -20 0 -40" class="vap"/><path d="M10 -96 q-10 -20 0 -40" class="vap"/><path d="M50 -90 q-10 -20 0 -40" class="vap"/></g>`,
+  mancuerna: (c = '#5A6070') => `<rect x="-90" y="-10" width="180" height="20" rx="8" fill="#B9C0CA" stroke="#1B1820" stroke-width="5"/>
+    <rect x="-110" y="-46" width="34" height="92" rx="10" fill="${c}" stroke="#1B1820" stroke-width="5"/><rect x="-140" y="-34" width="34" height="68" rx="10" fill="${c}" stroke="#1B1820" stroke-width="5"/>
+    <rect x="76" y="-46" width="34" height="92" rx="10" fill="${c}" stroke="#1B1820" stroke-width="5"/><rect x="106" y="-34" width="34" height="68" rx="10" fill="${c}" stroke="#1B1820" stroke-width="5"/>
+    <path d="M-100 -36 L-100 20 M86 -36 L86 20" stroke="#fff" stroke-width="5" opacity=".3" stroke-linecap="round"/>`,
+  ensalada: () => `<path d="M-120 -10 Q-116 80 0 86 Q116 80 120 -10 Z" fill="#F3EEE6" stroke="#1B1820" stroke-width="6"/>
+    <g stroke="#1B1820" stroke-width="4"><path d="M-100 -10 Q-90 -70 -40 -50 Q-30 -14 -100 -10Z" fill="#4FB35B"/><path d="M-50 -14 Q-30 -90 20 -60 Q20 -20 -50 -14Z" fill="#3E9B4A"/><path d="M10 -14 Q40 -80 96 -40 Q80 -6 10 -14Z" fill="#7CCB5A"/>
+    <circle cx="-30" cy="-30" r="20" fill="#E5484D"/><circle cx="50" cy="-34" r="16" fill="#E5484D"/><ellipse cx="10" cy="-50" rx="22" ry="12" fill="#F5E27A"/></g>
+    <path d="M-120 -10 L120 -10" stroke="#1B1820" stroke-width="6"/><path d="M-80 30 Q-40 60 20 56" stroke="#fff" stroke-width="6" opacity=".6" fill="none" stroke-linecap="round"/>`,
+  barra: () => `<rect x="-190" y="-9" width="380" height="18" rx="8" fill="#B9C0CA" stroke="#1B1820" stroke-width="5"/>
+    ${[-1, 1].map((s) => `<rect x="${s > 0 ? 110 : -146}" y="-78" width="36" height="156" rx="10" fill="#E5484D" stroke="#1B1820" stroke-width="5"/><rect x="${s > 0 ? 146 : -178}" y="-60" width="32" height="120" rx="10" fill="#4C9BF5" stroke="#1B1820" stroke-width="5"/>`).join('')}
+    <text x="0" y="-26" text-anchor="middle" class="tg" font-size="40" fill="#F3EEE6">100 kg</text>`,
+  flechaUp: (c) => `<path d="M0 -110 L80 -20 L34 -20 L34 90 L-34 90 L-34 -20 L-80 -20 Z" fill="${c}" stroke="#1B1820" stroke-width="6" stroke-linejoin="round"/><path d="M-14 -70 L-50 -30" stroke="#fff" stroke-width="7" opacity=".45" stroke-linecap="round"/>`,
+};
+// etiqueta: caja con 1 o 2 líneas
+const etiq = (id, x, y, c, l1, l2 = '') => { const w = Math.max(l1.length, l2.length) * 24 + 56, h = l2 ? 120 : 78;
+  return `<g transform="translate(${x} ${y})"><g id="${id}"><rect x="${-w / 2}" y="${-h / 2}" width="${w}" height="${h}" rx="20" fill="#121016" stroke="${c}" stroke-width="5"/>
+  <text y="${l2 ? -6 : 15}" text-anchor="middle" class="tg" font-size="40" fill="${c}">${l1}</text>${l2 ? `<text y="40" text-anchor="middle" class="tg" font-size="40" fill="#F3EEE6">${l2}</text>` : ''}</g></g>`; };
+// cota: línea con topes en los extremos
+const cota = (id, x1, y1, x2, y2, c, flechas = 'in') => { const vx = x2 - x1, vy = y2 - y1, L = Math.hypot(vx, vy), ux = vx / L, uy = vy / L, px = -uy * 18, py = ux * 18;
+  const a = (x, y, d) => `M${x + px + ux * 22 * d} ${y + py + uy * 22 * d} L${x} ${y} L${x - px + ux * 22 * d} ${y - py + uy * 22 * d}`;
+  const ar = flechas === 'out' ? a(x1, y1, 1) + a(x2, y2, -1) : `M${x1 + px} ${y1 + py} L${x1 - px} ${y1 - py} M${x2 + px} ${y2 + py} L${x2 - px} ${y2 - py}`;
+  return `<g id="${id}"><path d="M${x1} ${y1} L${x2} ${y2}" stroke="#121016" stroke-width="16" stroke-linecap="round" class="t"/><path d="M${x1} ${y1} L${x2} ${y2}" stroke="${c}" stroke-width="8" stroke-linecap="round" class="t"/>
+    <path d="${ar}" stroke="#121016" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round" class="p"/><path d="${ar}" stroke="${c}" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" class="p"/></g>`; };
+const guia = (id, x1, y1, x2, y2, c) => `<path id="${id}" d="M${x1} ${y1} L${x2} ${y2}" stroke="${c}" stroke-width="5" stroke-dasharray="4 10" stroke-linecap="round" fill="none"/>`;
+
+X.listo(() => {
+  const $ = (id) => document.getElementById(id);
+  const svg = $('mundo-svg');
+  X.defs(svg); X.materiales(svg);
+  svg.querySelector('defs').insertAdjacentHTML('beforeend', `<linearGradient id="g-pared" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A2638"/><stop offset="1" stop-color="#1A1722"/></linearGradient>
+    ${COL.map((c, i) => `<radialGradient id="g-foco${i}" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="${c}" stop-opacity=".32"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient>`).join('')}
+    <radialGradient id="g-foco" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE9C4" stop-opacity=".22"/><stop offset="1" stop-color="#FFE9C4" stop-opacity="0"/></radialGradient>
+    ${[0, 1, 2].map((i) => `<filter id="sil${i}" x="-20%" y="-10%" width="140%" height="120%"><feComponentTransfer><feFuncR type="linear" slope="0.12" intercept="0.03"/><feFuncG type="linear" slope="0.12" intercept="0.03"/><feFuncB type="linear" slope="0.12" intercept="0.05"/></feComponentTransfer></filter>`).join('')}`);
+
+  const e = (f, n = 1) => X.debe(X.en(f, n), f);
+  const A = {
+    complexion: e('complexión'), num1: e('número 1'), delgado: e('delgado'), brazos: e('brazos'), piernas: e('piernas'), hombrosE: e('hombros estrechos'), grasa: e('poca grasa'),
+    cuesta: e('cuesta'), subir1: e('subir de peso'), ganar: e('ganar músculo'), comen: e('comen bastante'),
+    num2: e('número 2'), atletico: e('atlético'), hombrosA: e('hombros anchos'), cintura: e('cintura'), estrecha: e('más estrecha'), musculosa: e('musculosa'),
+    desarrolla: e('desarrollar músculo'), facilidad: e('facilidad'), ejercicio: e('ejercicio'), alimentacion: e('alimentación'),
+    num3: e('número 3'), robusto: e('robusto'), ancha: e('estructura más ancha'), volumen: e('volumen'), grasa3: e('acumular grasa'), subir3: e('subir de peso', 2), fuerza: e('fuerza'), masa: e('masa muscular'),
+    ahora: e('ahora que'), tres: e('tres tipos'), eres: e('eres ectomorfo'), meso2: e('mesomorfo', 2), endo2: e('endomorfo', 2), comenta: e('comenta'), cuerpoF: e('tu cuerpo'),
+  };
+  const SEC = [{ t: A.num1, fin: A.num2 - 0.35, txt: 'Nº 1 · ECTOMORFO', tag: 'DELGADO', tt: A.delgado },
+    { t: A.num2, fin: A.num3 - 0.35, txt: 'Nº 2 · MESOMORFO', tag: 'ATLÉTICO', tt: A.atletico },
+    { t: A.num3, fin: A.ahora - 0.35, txt: 'Nº 3 · ENDOMORFO', tag: 'ROBUSTO', tt: A.robusto }];
+
+  // ---------------- MUNDO
+  const H = [];
+  H.push(`<rect x="-600" y="-400" width="2280" height="2000" fill="url(#g-pared)"/>
+    ${Array.from({ length: 12 }, (_, i) => `<rect x="${-600 + i * 200}" y="-400" width="4" height="${SUELO + 370}" fill="#fff" opacity=".03"/>`).join('')}
+    <rect x="-600" y="${SUELO - 520}" width="2280" height="10" fill="#fff" opacity=".04"/>
+    <ellipse id="foco" cx="${CXc}" cy="950" rx="640" ry="720" fill="url(#g-foco)"/>
+    ${COL.map((c, i) => `<ellipse id="foco${i}" cx="${CXc}" cy="950" rx="640" ry="720" fill="url(#g-foco${i})" opacity="0"/>`).join('')}
+    <rect x="-600" y="${SUELO}" width="2280" height="700" fill="#4A3E52" filter="url(#m-madera)"/><rect x="-600" y="${SUELO}" width="2280" height="10" fill="rgba(0,0,0,.4)"/>
+    <rect x="-600" y="${SUELO - 30}" width="2280" height="30" fill="#3A3346"/>`);
+  // espejo de gimnasio y marcas de pared
+  H.push(`<g opacity=".55"><rect x="-200" y="520" width="190" height="640" rx="14" fill="#2E3A4E" stroke="#1B1820" stroke-width="6"/><path d="M-170 560 L-60 520 M-170 640 L-30 590" stroke="#fff" stroke-width="10" opacity=".08"/>
+    <rect x="1090" y="520" width="190" height="640" rx="14" fill="#2E3A4E" stroke="#1B1820" stroke-width="6"/></g>`);
+  // marcadores del final (bajo cada personaje)
+  H.push(LX.map((x, i) => `<g transform="translate(${x} ${SUELO + 6})"><ellipse id="aro${i}" rx="190" ry="34" fill="none" stroke="${COL[i]}" stroke-width="8" opacity="0"/></g>`).join(''));
+  // personajes
+  const PJ = [
+    { id: 'pe', o: { cuerpo: 'ecto', camisa: '#4C9BF5', pantalon: '#2F3445', peloTipo: 'despeinado', pelo: '#3A2A22', exprs: ['neutral', 'preocupado', 'feliz', 'asombro'], ojosColor: '#3A6B3E' } },
+    { id: 'pm', o: { cuerpo: 'meso', camisa: '#2FBF71', pantalon: '#2A2F3E', peloTipo: 'corto', pelo: '#1C1A20', exprs: ['orgulloso', 'feliz', 'guino'], pose: 'arriba2', piel: '#C98E6A' } },
+    { id: 'pn', o: { cuerpo: 'endo', camisa: '#FF8A5B', pantalon: '#2F3445', peloTipo: 'rizado', pelo: '#2A1A14', exprs: ['feliz', 'preocupado', 'orgulloso', 'guino'], piel: '#8D5A3B', ojosColor: '#2A1A14' } },
+  ];
+  PJ.forEach((p, i) => H.push(`<g id="w${i}" transform="translate(${LX[i]} ${SUELO}) scale(${SL})"><g id="f${i}" filter="url(#sil${i})">${persona2(p.id, p.o)}</g></g>`));
+  // interrogantes del gancho
+  H.push(LX.map((x, i) => `<g transform="translate(${x} ${[640, 680, 700][i]})"><g id="q${i}"><circle r="46" fill="#F3EEE6" stroke="#1B1820" stroke-width="5"/><text y="24" text-anchor="middle" class="tg" font-size="68" fill="#121016">?</text></g></g>`).join(''));
+  // nombres del final
+  H.push(LX.map((x, i) => etiq('nom' + i, x, [650, 690, 712][i], COL[i], ['ECTO', 'MESO', 'ENDO'][i])).join(''));
+  H.push(LX.map((x, i) => `<g transform="translate(${x} ${[570, 610, 632][i]})"><g id="flm${i}"><path d="M-30 -40 L30 -40 L0 0 Z" fill="${COL[i]}" stroke="#1B1820" stroke-width="5" stroke-linejoin="round"/></g></g>`).join(''));
+
+  // ---------- ECTO: cotas y etiquetas (personaje en el centro, escala 1.5)
+  H.push(cota('cBrazo', 380, 832, 380, 1090, COL[0]), guia('gBrazo', 330, 960, 380, 960, COL[0]), etiq('eBrazo', 190, 960, COL[0], 'BRAZOS', 'LARGOS'));
+  H.push(cota('cPierna', 650, 1030, 650, 1352, COL[0]), guia('gPierna', 650, 1190, 710, 1190, COL[0]), etiq('ePierna', 870, 1190, COL[0], 'PIERNAS', 'LARGAS'));
+  H.push(cota('cHombro', 456, 812, 624, 812, '#F3EEE6'), guia('gHombro', 624, 812, 720, 770, COL[0]), etiq('eHombro', 880, 770, COL[0], 'HOMBROS', 'ESTRECHOS'));
+  H.push(guia('gGrasa', 330, 1150, 462, 1060, COL[0]), etiq('eGrasa', 190, 1150, COL[0], 'POCA', 'GRASA'));
+  H.push(`<g transform="translate(870 1110)"><g id="iBascula">${ICO.bascula('aguja1')}</g></g>`);
+  H.push(`<g transform="translate(870 880)"><g id="iCero"><rect x="-110" y="-44" width="220" height="88" rx="22" fill="#121016" stroke="${COL[0]}" stroke-width="5"/><text y="18" text-anchor="middle" class="tg" font-size="52" fill="${COL[0]}">+0 kg</text></g></g>`);
+  H.push(`<g transform="translate(210 1150)"><g id="iPlato">${ICO.plato()}</g></g>`);
+  H.push(`<g transform="translate(210 880)"><g id="iMusc0"><g transform="scale(.6)">${ICO.mancuerna()}</g><path d="M-60 -60 L60 60 M60 -60 L-60 60" stroke="#E5484D" stroke-width="16" stroke-linecap="round"/><path d="M-60 -60 L60 60 M60 -60 L-60 60" stroke="#1B1820" stroke-width="4" stroke-linecap="round" opacity=".0"/></g></g>`);
+
+  // ---------- MESO
+  H.push(cota('cHombroA', 392, 872, 688, 872, '#F3EEE6', 'out'), guia('gHombroA', 392, 872, 250, 990, COL[1]), etiq('eHombroA', 190, 1000, COL[1], 'HOMBROS', 'ANCHOS'));
+  H.push(cota('cCintura', 446, 1098, 634, 1098, '#F3EEE6'), guia('gCintura', 634, 1098, 720, 1110, COL[1]), etiq('eCintura', 880, 1110, COL[1], 'CINTURA', 'ESTRECHA'));
+  H.push(`<path id="vShape" d="M372 826 L470 1124 M708 826 L610 1124" stroke="${COL[1]}" stroke-width="12" stroke-linecap="round" fill="none" stroke-dasharray="26 16"/>`, etiq('eV', 880, 950, COL[1], 'FORMA DE V'));
+  H.push(etiq('eMusc', 190, 1190, COL[1], 'MUSCULOSO'));
+  H.push([[340, 760], [745, 760], [470, 930], [610, 930], [300, 650]].map(([x, y], i) => `<g transform="translate(${x} ${y})"><g class="chispa">${estrella(i > 3 ? 22 : 30, '#FFE27A')}</g></g>`).join(''));
+  H.push(`<g transform="translate(880 900)"><g id="iUp">${ICO.flechaUp(COL[1])}<text y="160" text-anchor="middle" class="tg" font-size="50" fill="${COL[1]}">MÚSCULO</text></g></g>`);
+  H.push(`<g transform="translate(200 1130)"><g id="iMan"><g transform="rotate(-20) scale(.85)">${ICO.mancuerna()}</g><text y="130" text-anchor="middle" class="tg" font-size="42" fill="#F3EEE6">EJERCICIO</text></g></g>`);
+  H.push(`<g transform="translate(880 1130)"><g id="iEns"><g transform="scale(.9)">${ICO.ensalada()}</g><text y="130" text-anchor="middle" class="tg" font-size="42" fill="#F3EEE6">ALIMENTACIÓN</text></g></g>`);
+  H.push(`<g transform="translate(540 560)"><g id="iMas"><circle r="44" fill="${COL[1]}" stroke="#1B1820" stroke-width="5"/><path d="M-20 0 L20 0 M0 -20 L0 20" stroke="#121016" stroke-width="10" stroke-linecap="round"/></g></g>`);
+
+  // ---------- ENDO
+  H.push(cota('cAncha', 344, 1306, 736, 1306, COL[2], 'out'), guia('gAncha', 736, 1306, 800, 1240, COL[2]), etiq('eAncha', 890, 1180, COL[2], 'ESTRUCTURA', 'MÁS ANCHA'));
+  H.push(`<ellipse id="oVol" cx="540" cy="1010" rx="250" ry="210" fill="none" stroke="${COL[2]}" stroke-width="8" stroke-dasharray="22 14"/>`, etiq('eVol', 190, 800, COL[2], 'MÁS', 'VOLUMEN'));
+  H.push(`<g transform="translate(870 1110)"><g id="iBascula3">${ICO.bascula('aguja3')}</g></g>`);
+  H.push(`<g transform="translate(870 880)"><g id="iKg"><rect x="-110" y="-44" width="220" height="88" rx="22" fill="#121016" stroke="${COL[2]}" stroke-width="5"/><text id="kgTxt" y="18" text-anchor="middle" class="tg" font-size="52" fill="${COL[2]}">+5 kg</text></g></g>`);
+  H.push(`<g transform="translate(185 1080)"><g id="iBarra"><g transform="scale(.7)">${ICO.barra()}</g><text y="120" text-anchor="middle" class="tg" font-size="44" fill="${COL[2]}">FUERZA</text></g></g>`);
+
+  // ---------- final: burbuja de comentario
+  H.push(`<g transform="translate(540 440)"><g id="coment"><rect x="-440" y="-110" width="880" height="200" rx="34" fill="#F3EEE6" stroke="#1B1820" stroke-width="6"/>
+    <circle cx="-330" cy="-10" r="58" fill="#FF8A5B" stroke="#1B1820" stroke-width="5"/><text x="-330" y="12" text-anchor="middle" class="tg" font-size="54" fill="#121016">TÚ</text>
+    <text x="-240" y="-36" class="tmo" font-size="28" fill="#7D8490">@tu_usuario</text><text id="comTxt" x="-240" y="40" class="tg" font-size="64" fill="#121016"></text>
+    <g transform="translate(370 40)"><g id="corazon"><path d="M0 22 Q-50 -12 -36 -42 Q-22 -64 0 -42 Q22 -64 36 -42 Q50 -12 0 22Z" fill="#E5484D" stroke="#1B1820" stroke-width="4"/></g></g></g></g>`);
+  H.push(`<g transform="translate(700 548)"><g id="comIco"><rect x="-200" y="-54" width="400" height="108" rx="54" fill="#FFC94D" stroke="#1B1820" stroke-width="5"/><text x="-24" y="17" text-anchor="middle" class="tg" font-size="46" fill="#121016">COMENTA</text><path d="M150 -18 L150 18 M134 4 L150 20 L166 4" stroke="#121016" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g>`);
+  $('contenido').innerHTML = H.join('');
+
+  // ---------------- posiciones de los personajes: claves [t, x, escala]
+  const ON = { x: CXc, s: S }, OFFR = { x: 1500, s: S }, OFFL = { x: -450, s: S };
+  const KF = [0, 1, 2].map((i) => {
+    const k = [[0, LX[i], SL]], ini = SEC[i].t, fin = SEC[i].fin;
+    if (i > 0) k.push([A.num1 - 0.45, OFFR.x + i * 250, S]);
+    k.push([ini - 0.45, ON.x, ON.s], [fin, OFFL.x, OFFL.s], [A.ahora - 0.1 + i * 0.15, LX[i], SL]);
+    return k;
+  });
+  const posicion = (i, t) => { const k = KF[i]; let x = k[0][1], s = k[0][2], mov = false;
+    for (let j = 1; j < k.length; j++) { const [tj, xj, sj] = k[j]; if (t < tj) break; const u = X.seg(t, tj, tj + 0.75), c = X.C.inOut(u);
+      x = X.lerp(x, xj, c); s = X.lerp(s, sj, c); if (u > 0 && u < 1) mov = true; }
+    return { x, s, mov }; };
+  const gesto = (id, exprs, idx) => exprs.forEach((ex, k) => { const el = document.getElementById(`${id}-cara-${ex}`); if (el) el.parentNode.setAttribute('opacity', k === idx ? 1 : 0); });
+  const gestoEn = (i, t, cambios) => { let idx = 0; cambios.forEach(([tc, k]) => { if (t >= tc) idx = k; }); gesto(PJ[i].id, PJ[i].o.exprs, idx); };
+
+  // ---------------- cámara
+  const cam = [
+    { t: 0, x: 540, y: 1000, z: 1.04 },
+    { t: A.num1 - 0.4, x: 540, y: 960, z: 1.0, dur: 0.9 },
+    { t: A.brazos - 0.3, x: 540, y: 990, z: 1.03, dur: 1.0 },
+    { t: A.hombrosE - 0.2, x: 540, y: 930, z: 1.04, dur: 0.8 },
+    { t: A.grasa - 0.1, x: 540, y: 990, z: 1.03, dur: 0.8 },
+    { t: A.cuesta - 0.3, x: 540, y: 960, z: 1.0, dur: 1.0 },
+    { t: A.num2 - 0.4, x: 540, y: 960, z: 1.0, dur: 0.8 },
+    { t: A.hombrosA - 0.2, x: 540, y: 950, z: 1.03, dur: 0.9 },
+    { t: A.musculosa - 0.2, x: 540, y: 920, z: 1.05, dur: 0.9 },
+    { t: A.desarrolla - 0.2, x: 540, y: 960, z: 1.0, dur: 1.0 },
+    { t: A.num3 - 0.4, x: 540, y: 960, z: 1.0, dur: 0.8 },
+    { t: A.ancha - 0.2, x: 540, y: 990, z: 1.03, dur: 0.9 },
+    { t: A.grasa3 - 0.3, x: 540, y: 960, z: 1.0, dur: 1.0 },
+    { t: A.ahora - 0.3, x: 540, y: 960, z: 1.0, dur: 0.8 },
+    { t: A.eres - 0.2, x: 540, y: 970, z: 1.02, dur: 1.5 },
+  ];
+  cam.forEach((c) => (c.z *= 0.885));   // el motor añade scale(1.14) con la inclinación de cámara en mano
+  cam.slice(2).forEach((c) => X.sonido(c.t - 0.4, 'whoosh', 0.35));
+
+  // ---------------- sonidos
+  X.sonido(0.3, 'pop', 0.7); [0, 1, 2].forEach((i) => X.sonido(A.complexion + i * 0.22, 'click', 0.6));
+  SEC.forEach((s) => { X.sonido(s.t - 0.4, 'swoosh', 0.8); X.sonido(s.tt, 'pop', 0.6); });
+  [A.brazos, A.piernas, A.hombrosE, A.grasa, A.hombrosA, A.cintura, A.estrecha, A.musculosa, A.ancha, A.volumen].forEach((t) => X.sonido(t, 'click', 0.7));
+  [A.cuesta, A.comen, A.desarrolla, A.ejercicio, A.alimentacion, A.grasa3, A.fuerza].forEach((t) => X.sonido(t, 'pop', 0.7));
+  X.sonido(A.ahora - 0.2, 'swoosh', 0.9); [A.eres, A.meso2, A.endo2].forEach((t) => X.sonido(t, 'click', 0.8));
+  X.sonido(A.comenta, 'teclado', 0.7); X.sonido(A.cuerpoF, 'notificacion', 0.8);
+
+  const grano = X.grano($('lienzo'), 0.07);
+  const pp = X.primerPlano($('lienzo'), { n: 6, tipo: 'bokeh', color: '#FFE3C4', semilla: 4, op: [0.07, 0.15] });
+  const subs = X.subtitulos($('subs'), { max: 3, y: 1470, claves: ['complexión', 'ectomorfo', 'delgado', 'largos', 'estrechos', 'grasa', 'mesomorfo', 'atlético', 'anchos', 'musculosa', 'músculo', 'endomorfo', 'robusto', 'ancha', 'volumen', 'fuerza', 'comenta', 'peso'] });
+  const chispas = [...document.querySelectorAll('.chispa')], vaps = [...document.querySelectorAll('.vap')];
+  const rangoEl = $('rango'), tagEl = $('tag'); let rAct = -2;
+  const pop = (id, t, t0, o = {}) => X.anima(typeof id === 'string' ? $(id) : id, t, { entra: t0, dur: 0.5, curva: 'blando', desde: { s: 0.3, y: 30, blur: 10, ...(o.desde || {}) }, ...o });
+  const cotaV = (id, t, t0, tSale) => { const g = $(id), v = 1 - X.C.suave(X.seg(t, tSale, tSale + 0.35)); g.setAttribute('opacity', t < t0 ? 0 : v.toFixed(3));
+    g.querySelectorAll('.t').forEach((p) => X.traza(p, t, t0, 0.55)); g.querySelectorAll('.p').forEach((p) => p.setAttribute('opacity', X.seg(t, t0 + 0.4, t0 + 0.6).toFixed(3))); };
+  const guiaV = (id, t, t0, tSale) => { const g = $(id); g.setAttribute('opacity', t < t0 ? 0 : (1 - X.C.suave(X.seg(t, tSale, tSale + 0.35))).toFixed(3)); X.traza(g, t, t0, 0.35); };
+  const callout = (c, g, et, t, t0, tSale) => { if (c) cotaV(c, t, t0, tSale); if (g) guiaV(g, t, t0 + 0.2, tSale); pop(et, t, t0 + 0.25, { sale: tSale, desde: { s: 0.5, y: 0, blur: 8 } }); };
+
+  return (t) => {
+    X.camara($('cam'), t, cam);
+    $('barra').style.width = (100 * t / X.dur).toFixed(2) + '%';
+    grano(t); pp(t); animaPersonas(t);
+
+    // -------- tramo actual
+    let k = -1; SEC.forEach((s, i) => { if (t >= s.t - 0.4 && t < s.fin + 0.3) k = i; });
+    if (k !== rAct) { rAct = k; if (k >= 0) { rangoEl.style.background = COL[k]; rangoEl.textContent = SEC[k].txt; tagEl.textContent = SEC[k].tag; tagEl.style.color = COL[k]; tagEl.style.borderColor = COL[k]; } }
+    if (k >= 0) { X.anima(rangoEl, t, { entra: SEC[k].t - 0.3, dur: 0.6, curva: 'blando', sale: SEC[k].fin, desde: { y: -60, s: 0.7, blur: 12 } });
+      X.anima(tagEl, t, { entra: SEC[k].tt, dur: 0.5, curva: 'blando', sale: SEC[k].fin, desde: { y: -20, s: 0.4, blur: 8 } }); }
+    else { rangoEl.style.opacity = '0'; tagEl.style.opacity = '0'; }
+    // focos de color
+    const foc = (i) => k === i ? X.C.suave(X.seg(t, SEC[i].t - 0.4, SEC[i].t + 0.4)) * (1 - X.C.suave(X.seg(t, SEC[i].fin, SEC[i].fin + 0.4))) : 0;
+    let fsum = 0; [0, 1, 2].forEach((i) => { const f = foc(i); fsum += f; $('foco' + i).setAttribute('opacity', f.toFixed(3)); });
+    $('foco').setAttribute('opacity', (1 - fsum).toFixed(3));
+
+    // -------- personajes
+    [0, 1, 2].forEach((i) => { const q = posicion(i, t), w = $('w' + i), bob = q.mov ? -Math.abs(Math.sin(t * 13)) * 18 : 0;
+      w.setAttribute('opacity', q.x < -400 || q.x > 1440 ? 0 : 1);
+      w.setAttribute('transform', `translate(${q.x.toFixed(1)} ${(SUELO + bob).toFixed(1)}) scale(${q.s.toFixed(4)})`);
+      // silueta del gancho → se ilumina en «complexión»
+      const u = X.C.suave(X.seg(t, A.complexion + i * 0.22, A.complexion + i * 0.22 + 0.45)), f = $('f' + i);
+      if (u >= 1) f.removeAttribute('filter'); else { f.setAttribute('filter', `url(#sil${i})`); const sl = X.lerp(0.12, 1, u).toFixed(3), ic = X.lerp(0.03, 0, u).toFixed(3);
+        $('sil' + i).querySelectorAll('feFuncR,feFuncG,feFuncB').forEach((n) => { n.setAttribute('slope', sl); n.setAttribute('intercept', ic); }); }
+      pop('q' + i, t, 0.15 + i * 0.12, { sale: A.num1 - 0.6, mueve: { y: 7 * Math.sin(t * 4 + i) }, desde: { s: 0.2, y: 20, blur: 6 } });
+    });
+    gestoEn(0, t, [[A.cuesta, 1], [A.ahora, 2], [A.eres, 3], [A.eres + 0.9, 2]]);
+    gestoEn(1, t, [[A.musculosa, 1], [A.facilidad, 2], [A.alimentacion + 0.6, 1]]);
+    gestoEn(2, t, [[A.grasa3, 1], [A.fuerza, 2], [A.endo2, 3], [A.endo2 + 0.9, 0]]);
+
+    // -------- gancho
+    X.anima($('titular'), t, { entra: 0, dur: 0.5, sale: A.num1 - 0.5, desde: { y: -30, blur: 16, s: 0.96 } });
+
+    // -------- ECTO
+    const s1 = A.cuesta - 0.3;
+    callout('cBrazo', 'gBrazo', 'eBrazo', t, A.brazos, s1);
+    callout('cPierna', 'gPierna', 'ePierna', t, A.piernas, s1);
+    callout('cHombro', 'gHombro', 'eHombro', t, A.hombrosE, s1);
+    callout(null, 'gGrasa', 'eGrasa', t, A.grasa, s1);
+    { const fin = SEC[0].fin - 0.1;
+      pop('iBascula', t, A.cuesta, { sale: fin, desde: { s: 0.4, y: 60 } });
+      // la aguja tiembla pero no sube
+      $('aguja1').setAttribute('transform', `rotate(${(-118 + 9 * Math.sin(t * 17) * X.seg(t, A.subir1, A.subir1 + 0.3) * (1 - X.seg(t, A.subir1 + 1.6, A.subir1 + 2.4))).toFixed(2)})`);
+      pop('iCero', t, A.subir1 + 0.2, { sale: fin, desde: { s: 0.4, y: 20 } });
+      pop('iMusc0', t, A.ganar, { sale: fin, desde: { s: 0.3, y: 0, r: -20 } });
+      pop('iPlato', t, A.comen - 0.1, { sale: fin, desde: { s: 0.3, y: 80 } });
+      vaps.forEach((v, j) => { const a = (t * 0.9 + j * 0.33) % 1; v.setAttribute('transform', `translate(0 ${(-a * 30).toFixed(1)})`); v.setAttribute('opacity', (Math.sin(a * Math.PI) * 0.9).toFixed(3)); }); }
+
+    // -------- MESO
+    const s2 = A.desarrolla - 0.3;
+    callout('cHombroA', 'gHombroA', 'eHombroA', t, A.hombrosA, s2);
+    callout('cCintura', 'gCintura', 'eCintura', t, A.cintura, s2);
+    { const v = $('vShape'); v.setAttribute('opacity', t < A.estrecha ? 0 : (1 - X.seg(t, s2, s2 + 0.35)).toFixed(3)); X.traza(v, t, A.estrecha, 0.6); }
+    pop('eV', t, A.estrecha + 0.3, { sale: s2, desde: { s: 0.5, y: 0, blur: 8 } });
+    pop('eMusc', t, A.musculosa, { sale: s2, desde: { s: 0.5, y: 0, blur: 8 } });
+    chispas.forEach((c, j) => { const t0 = A.musculosa + j * 0.12, u = X.seg(t, t0, t0 + 0.9), v2 = X.seg(t, A.facilidad + 0.4, A.facilidad + 0.8);
+      c.style.opacity = u <= 0 || u >= 1 && v2 >= 1 ? 0 : (Math.sin(Math.min(u, 0.5) * Math.PI) * (1 - v2)).toFixed(3);
+      c.style.transform = `scale(${(0.4 + 0.6 * Math.sin(Math.min(u, 0.5) * Math.PI) + 0.12 * Math.sin(t * 9 + j)).toFixed(3)}) rotate(${(t * 90 + j * 40) % 360}deg)`; c.style.transformBox = 'fill-box'; c.style.transformOrigin = '50% 50%'; });
+    { const fin = SEC[1].fin - 0.1;
+      pop('iUp', t, A.desarrolla, { sale: A.ejercicio - 0.2, desde: { s: 0.3, y: 80 }, mueve: { y: -10 * Math.abs(Math.sin(t * 5)) } });
+      pop('iMan', t, A.ejercicio, { sale: fin, desde: { s: 0.3, y: 60, r: -30 }, mueve: { y: -14 * Math.abs(Math.sin(t * 4)) } });
+      pop('iEns', t, A.alimentacion, { sale: fin, desde: { s: 0.3, y: 60 } });
+      pop('iMas', t, A.alimentacion + 0.3, { sale: fin, desde: { s: 0.1, y: 0, r: -90 } }); }
+
+    // -------- ENDO
+    const s3 = A.grasa3 - 0.3;
+    callout('cAncha', 'gAncha', 'eAncha', t, A.ancha, s3);
+    { const o = $('oVol'); o.setAttribute('opacity', t < A.volumen ? 0 : (1 - X.seg(t, s3, s3 + 0.35)).toFixed(3)); X.traza(o, t, A.volumen, 0.7);
+      o.setAttribute('stroke-width', (8 + 3 * Math.sin(t * 7)).toFixed(2)); }
+    pop('eVol', t, A.volumen + 0.2, { sale: s3, desde: { s: 0.5, y: 0, blur: 8 } });
+    { const fin = SEC[2].fin - 0.1;
+      pop('iBascula3', t, A.grasa3, { sale: A.fuerza - 0.2, desde: { s: 0.4, y: 60 } });
+      const u = X.C.natural(X.seg(t, A.subir3, A.subir3 + 1.2));
+      $('aguja3').setAttribute('transform', `rotate(${(-118 + 200 * u + 2 * Math.sin(t * 20) * (u > 0 ? 1 : 0)).toFixed(2)})`);
+      pop('iKg', t, A.subir3 + 0.2, { sale: A.fuerza - 0.2, desde: { s: 0.4, y: 30 }, mueve: { y: -6 * Math.sin(t * 4) } });
+      $('kgTxt').textContent = '+' + Math.round(X.lerp(0, 5, X.seg(t, A.subir3, A.subir3 + 1.0))) + ' kg';
+      pop('iBarra', t, A.fuerza - 0.1, { sale: fin, desde: { s: 0.3, y: 60 }, mueve: { y: -40 * Math.max(0, Math.sin((t - A.fuerza) * 4)) } }); }
+
+    // -------- FINAL
+    [0, 1, 2].forEach((i) => { pop('nom' + i, t, A.tres + i * 0.12, { desde: { s: 0.4, y: 20, blur: 8 } });
+      const mk = [A.eres, A.meso2, A.endo2][i], nx = [A.meso2, A.endo2, A.comenta][i], on = t >= mk && t < nx;
+      pop('flm' + i, t, mk, { sale: nx - 0.1, durSale: 0.2, desde: { s: 0.2, y: -40, blur: 4 }, mueve: { y: -10 * Math.abs(Math.sin(t * 7)) } });
+      const a = $('aro' + i); a.setAttribute('opacity', on ? (0.6 + 0.4 * Math.sin(t * 10)).toFixed(3) : (t >= A.comenta ? 0.5 : 0)); a.setAttribute('stroke-width', on ? 10 : 6); });
+    X.anima($('titular4'), t, { entra: A.ahora + 0.2, dur: 0.5, sale: A.comenta - 0.3, desde: { y: -30, blur: 16, s: 0.96 } });
+    pop('coment', t, A.comenta - 0.15, { desde: { s: 0.6, y: 60 } });
+    { const s = 'Yo soy…', n = Math.floor(X.limita((t - A.comenta - 0.2) / 0.9) * s.length); $('comTxt').textContent = t < A.comenta + 0.2 ? '' : s.slice(0, n) + (Math.floor(t * 2.5) % 2 ? '|' : ''); }
+    pop('corazon', t, A.cuerpoF, { desde: { s: 0.1, y: 0 } });
+    pop('comIco', t, A.comenta + 0.3, { desde: { s: 0.5, y: 40 }, mueve: { y: 6 * Math.sin(t * 5) } });
+
+    subs.dibuja(t);
+  };
+});
+</script></body></html>
