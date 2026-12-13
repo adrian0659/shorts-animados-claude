@@ -1,0 +1,5 @@
+[
+ {"name": "horn", "query": "horn blast alarm", "kind": "oneshot", "min": 0.5, "max": 15, "keep": 2.5},
+ {"name": "anvil", "query": "anvil hammer strike metal", "kind": "oneshot", "min": 0.05, "max": 6, "keep": 0.9},
+ {"name": "chains", "query": "chain rattle heavy", "kind": "loop", "min": 2, "max": 60}
+]
