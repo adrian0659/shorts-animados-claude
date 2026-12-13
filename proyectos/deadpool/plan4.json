@@ -1,0 +1,409 @@
+{
+ "salida": "salida/deadpool_parte4.mp4",
+ "voz": "voz4.mp3",
+ "encuadre": "completo",
+ "tomas": [
+  {
+   "texto": "Después de matar a todo el universo Marvel, Deadpool cruzó al mundo real…",
+   "img": "paginas04/p20.jpg",
+   "caja_rel": [
+    0.02,
+    0.52,
+    0.98,
+    1
+   ],
+   "mov": "pan_der",
+   "impacto": true
+  },
+  {
+   "texto": "y vino por los que escriben sus cómics. Parte final.",
+   "img": "paginas04/p21.jpg",
+   "caja_rel": [
+    0.02,
+    0.25,
+    0.98,
+    0.6
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "El mundo enloqueció. Héroes y villanos peleaban en las calles.",
+   "img": "paginas04/p03.jpg",
+   "caja_rel": [
+    0.0,
+    0.0,
+    1,
+    0.75
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "Muchos subían a las azoteas… y se lanzaban al vacío.",
+   "img": "paginas04/p04.jpg",
+   "caja_rel": [
+    0.02,
+    0.0,
+    0.98,
+    0.72
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "El Punisher le disparó a Deadpool desde un edificio.",
+   "img": "paginas04/p05.jpg",
+   "caja_rel": [
+    0.02,
+    0.65,
+    0.98,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Y fue a rematarlo, antes de que su factor de curación lo levantara.",
+   "vinetas": [
+    {
+     "img": "paginas04/p06.jpg",
+     "caja_rel": [
+      0.02,
+      0.0,
+      0.98,
+      0.27
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas04/p06.jpg",
+     "caja_rel": [
+      0.02,
+      0.68,
+      0.98,
+      1
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Pero Deadpool tenía en su mano a un muñeco del Amo de las Marionetas.",
+   "img": "paginas04/p08.jpg",
+   "caja_rel": [
+    0.6,
+    0.68,
+    0.98,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Y el Punisher… se disparó a sí mismo.",
+   "img": "paginas04/p08.jpg",
+   "caja_rel": [
+    0.02,
+    0.17,
+    0.98,
+    0.32
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "«Perdón, Frank».",
+   "img": "paginas04/p07.jpg",
+   "caja_rel": [
+    0.02,
+    0.72,
+    0.98,
+    1
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Después subió al espacio. Silver Surfer, Nova y los guardianes del cosmos cayeron también.",
+   "vinetas": [
+    {
+     "img": "paginas04/p09.jpg",
+     "caja_rel": [
+      0.02,
+      0.0,
+      0.98,
+      0.68
+     ],
+     "mov": "pan_abajo"
+    },
+    {
+     "img": "paginas04/p09.jpg",
+     "caja_rel": [
+      0.02,
+      0.68,
+      0.98,
+      1
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Taskmaster por fin lo alcanzó en un pantano.",
+   "img": "paginas04/p10.jpg",
+   "caja_rel": [
+    0.02,
+    0.0,
+    0.98,
+    0.35
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "«Te voy a enterrar tan profundo que nadie te encontrará».",
+   "img": "paginas04/p10.jpg",
+   "caja_rel": [
+    0.02,
+    0.5,
+    0.98,
+    1
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "Deadpool lo esperaba. «Tenía que ser entre tú y yo».",
+   "img": "paginas04/p11.jpg",
+   "caja_rel": [
+    0.02,
+    0.25,
+    0.98,
+    0.42
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Taskmaster copia cada movimiento que ve.",
+   "img": "paginas04/p11.jpg",
+   "caja_rel": [
+    0.02,
+    0.65,
+    0.98,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Pero ¿cómo copias a alguien que pelea como un loco?",
+   "vinetas": [
+    {
+     "img": "paginas04/p13.jpg",
+     "caja_rel": [
+      0.02,
+      0.0,
+      0.98,
+      0.22
+     ],
+     "mov": "pan_der",
+     "impacto": true
+    },
+    {
+     "img": "paginas04/p13.jpg",
+     "caja_rel": [
+      0.02,
+      0.72,
+      0.98,
+      1
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Deadpool se rio entre las voces de su cabeza.",
+   "img": "paginas04/p14.jpg",
+   "caja_rel": [
+    0.02,
+    0.33,
+    0.98,
+    0.55
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Y Taskmaster vio, por primera vez, el miedo.",
+   "vinetas": [
+    {
+     "img": "paginas04/p15.jpg",
+     "caja_rel": [
+      0.02,
+      0.37,
+      0.98,
+      0.6
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas04/p15.jpg",
+     "caja_rel": [
+      0.02,
+      0.6,
+      0.98,
+      1
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Detrás de él estaba el Hombre Cosa. Y quien siente miedo… arde al tocarlo.",
+   "img": "paginas04/p16.jpg",
+   "caja_rel": [
+    0.02,
+    0.0,
+    0.98,
+    0.95
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "El Hombre Cosa custodiaba la puerta a todas las realidades.",
+   "img": "paginas04/p17.jpg",
+   "caja_rel": [
+    0.02,
+    0.0,
+    0.98,
+    0.3
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Deadpool le ofreció «liberarlo».",
+   "img": "paginas04/p17.jpg",
+   "caja_rel": [
+    0.02,
+    0.65,
+    0.98,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Y cruzó al otro lado.",
+   "img": "paginas04/p18.jpg",
+   "caja_rel": [
+    0.02,
+    0.25,
+    0.98,
+    0.85
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Saltó entre universos, matando a todas las versiones de los héroes que encontraba.",
+   "img": "paginas04/p19.jpg",
+   "caja_rel": [
+    0.02,
+    0.0,
+    0.98,
+    1
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Hasta que encontró el centro de todo.",
+   "vinetas": [
+    {
+     "img": "paginas04/p20.jpg",
+     "caja_rel": [
+      0.02,
+      0.0,
+      0.98,
+      0.25
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas04/p20.jpg",
+     "caja_rel": [
+      0.02,
+      0.52,
+      0.98,
+      1
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Una oficina. Los escritores y dibujantes de Marvel, trabajando en su cómic.",
+   "img": "paginas04/p21.jpg",
+   "caja_rel": [
+    0.02,
+    0.25,
+    0.98,
+    0.6
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Deadpool alzó su espada… y miró a la cámara.",
+   "vinetas": [
+    {
+     "img": "paginas04/p21.jpg",
+     "caja_rel": [
+      0.02,
+      0.0,
+      0.3,
+      0.27
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas04/p21.jpg",
+     "caja_rel": [
+      0.02,
+      0.6,
+      0.98,
+      0.72
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "«Hey… te veo ahí afuera, mirando. No te preocupes: terminaré rápido con estos payasos… y con este universo.",
+   "img": "paginas04/p21.jpg",
+   "caja_rel": [
+    0.02,
+    0.72,
+    0.98,
+    1
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Y luego te encontraré a ti».",
+   "img": "paginas04/p21.jpg",
+   "caja_rel": [
+    0.35,
+    0.72,
+    0.98,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "¿Crees que Deadpool es el villano más peligroso de Marvel?",
+   "img": "paginas01/p01.jpg",
+   "caja_rel": [
+    0.02,
+    0.05,
+    0.98,
+    0.95
+   ],
+   "mov": "zoom_out"
+  }
+ ]
+}

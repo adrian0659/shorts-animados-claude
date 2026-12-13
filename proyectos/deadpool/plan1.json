@@ -1,0 +1,514 @@
+{
+ "salida": "salida/deadpool_parte1.mp4",
+ "voz": "voz1.mp3",
+ "encuadre": "completo",
+ "tomas": [
+  {
+   "texto": "Deadpool mató a todo el universo Marvel…",
+   "img": "paginas01/p20.jpg",
+   "caja_rel": [
+    0.02,
+    0.02,
+    0.98,
+    0.75
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "y empezó por los Cuatro Fantásticos y por el Vigilante, el ser que lo ha visto todo. Parte uno.",
+   "vinetas": [
+    {
+     "img": "paginas01/p08.jpg",
+     "caja_rel": [
+      0.02,
+      0.02,
+      0.98,
+      0.26
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas01/p03.jpg",
+     "caja_rel": [
+      0.02,
+      0.0,
+      0.6,
+      0.5
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "En otra realidad, Uatu el Vigilante nos cuenta cómo terminó su mundo: en dolor y terror.",
+   "vinetas": [
+    {
+     "img": "paginas01/p03.jpg",
+     "caja_rel": [
+      0.02,
+      0.0,
+      0.98,
+      0.47
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas01/p03.jpg",
+     "caja_rel": [
+      0.02,
+      0.47,
+      0.98,
+      0.65
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Todo empezó cuando los X-Men llevaron a Deadpool al Asilo Ravencroft.",
+   "vinetas": [
+    {
+     "img": "paginas01/p10.jpg",
+     "caja_rel": [
+      0,
+      0.2,
+      0.98,
+      0.5
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas01/p11.jpg",
+     "caja_rel": [
+      0,
+      0.02,
+      0.98,
+      0.48
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "El profesor Xavier creía que necesitaba una ayuda que ellos no podían darle.",
+   "img": "paginas01/p11.jpg",
+   "caja_rel": [
+    0.02,
+    0.5,
+    0.98,
+    0.8
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Ahí, el doctor Brighton prometió curarlo.",
+   "img": "paginas01/p13.jpg",
+   "caja_rel": [
+    0.02,
+    0.02,
+    0.98,
+    0.47
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Pero mentía.",
+   "img": "paginas01/p11.jpg",
+   "caja_rel": [
+    0.05,
+    0.82,
+    0.95,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Trabajaba para el Hombre Psico,",
+   "img": "paginas01/p14.jpg",
+   "caja_rel": [
+    0,
+    0,
+    0.5,
+    0.55
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "que conectó a Deadpool a su Caja de Control para convertirlo en su soldado.",
+   "vinetas": [
+    {
+     "img": "paginas01/p14.jpg",
+     "caja_rel": [
+      0.48,
+      0.55,
+      0.98,
+      0.78
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas01/p14.jpg",
+     "caja_rel": [
+      0,
+      0.78,
+      0.98,
+      1
+     ],
+     "mov": "pan_der",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Deadpool gritó…",
+   "img": "paginas01/p16.jpg",
+   "caja_rel": [
+    0.33,
+    0.02,
+    0.98,
+    0.32
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "hasta que algo dentro de su cabeza se rompió.",
+   "img": "paginas01/p14.jpg",
+   "caja_rel": [
+    0.02,
+    0.78,
+    0.98,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Pero las voces de su mente se rebelaron contra la máquina.",
+   "img": "paginas01/p17.jpg",
+   "caja_rel": [
+    0.02,
+    0.02,
+    0.44,
+    0.72
+   ],
+   "mov": "pan_abajo",
+   "impacto": true
+  },
+  {
+   "texto": "Y el Hombre Psico perdió el control.",
+   "img": "paginas01/p17.jpg",
+   "caja_rel": [
+    0.02,
+    0.72,
+    0.98,
+    1
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Muerte uno y dos: el Hombre Psico y el doctor Brighton.",
+   "img": "paginas01/p18.jpg",
+   "caja_rel": [
+    0,
+    0.33,
+    0.98,
+    0.52
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Deadpool usó al pequeño villano como sello… para firmar su propia alta médica.",
+   "vinetas": [
+    {
+     "img": "paginas01/p18.jpg",
+     "caja_rel": [
+      0.02,
+      0.02,
+      0.98,
+      0.32
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas01/p18.jpg",
+     "caja_rel": [
+      0.02,
+      0.52,
+      0.98,
+      0.77
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Muerte tres: los internos de Ravencroft.",
+   "img": "paginas01/p19.jpg",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    0.17
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Le suplicaron que los liberara.",
+   "img": "paginas01/p19.jpg",
+   "caja_rel": [
+    0.02,
+    0.35,
+    0.98,
+    0.5
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Él roció gasolina por los pasillos.",
+   "img": "paginas01/p19.jpg",
+   "caja_rel": [
+    0.05,
+    0.5,
+    0.95,
+    0.98
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "Salió entre las llamas.",
+   "img": "paginas01/p20.jpg",
+   "caja_rel": [
+    0.02,
+    0.02,
+    0.98,
+    0.75
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Las voces de siempre ya no estaban. Ahora había una sola… y tenía hambre.",
+   "img": "paginas01/p20.jpg",
+   "caja_rel": [
+    0.02,
+    0.72,
+    0.98,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Su primer gran objetivo: los Cuatro Fantásticos.",
+   "img": "paginas01/p04.jpg",
+   "caja_rel": [
+    0.02,
+    0.02,
+    0.98,
+    0.6
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "Sue Storm encontró a Reed Richards agonizando en el laboratorio.",
+   "img": "paginas01/p04.jpg",
+   "caja_rel": [
+    0.02,
+    0.62,
+    0.98,
+    0.8
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "La Mole estaba hecha polvo.",
+   "img": "paginas01/p05.jpg",
+   "caja_rel": [
+    0.02,
+    0.25,
+    0.29,
+    0.6
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Y los niños, Franklin y Valeria, habían sido enviados a la Zona Negativa, sin forma de volver.",
+   "vinetas": [
+    {
+     "img": "paginas01/p05.jpg",
+     "caja_rel": [
+      0.29,
+      0.25,
+      0.62,
+      0.6
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas01/p05.jpg",
+     "caja_rel": [
+      0.02,
+      0.62,
+      0.98,
+      0.86
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Johnny Storm, la Antorcha Humana, cayó en medio del fuego.",
+   "img": "paginas01/p07.jpg",
+   "caja_rel": [
+    0.05,
+    0.0,
+    0.95,
+    0.62
+   ],
+   "mov": "pan_abajo",
+   "impacto": true
+  },
+  {
+   "texto": "Sue se lanzó contra Deadpool con toda su furia.",
+   "vinetas": [
+    {
+     "img": "paginas01/p08.jpg",
+     "caja_rel": [
+      0.02,
+      0.02,
+      0.98,
+      0.26
+     ],
+     "mov": "pan_der",
+     "impacto": true
+    },
+    {
+     "img": "paginas01/p06.jpg",
+     "caja_rel": [
+      0.72,
+      0.0,
+      1,
+      0.25
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "«Ya no lastimarás a nadie», le dijo.",
+   "img": "paginas01/p06.jpg",
+   "caja_rel": [
+    0.02,
+    0.25,
+    0.98,
+    0.52
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Y él le respondió con una bala.",
+   "img": "paginas01/p08.jpg",
+   "caja_rel": [
+    0.02,
+    0.82,
+    0.42,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Así cayó la primera familia de los superhéroes.",
+   "img": "paginas01/p10.jpg",
+   "caja_rel": [
+    0.02,
+    0.12,
+    0.98,
+    0.48
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Pero Deadpool ni siquiera había terminado ese día.",
+   "img": "paginas01/p01.jpg",
+   "caja_rel": [
+    0.6,
+    0.35,
+    0.95,
+    0.92
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Encontró a Uatu, el Vigilante, el ser que juró nunca intervenir,",
+   "img": "paginas01/p21.jpg",
+   "caja_rel": [
+    0.05,
+    0.0,
+    0.55,
+    0.45
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "y lo atacó con un arma robada del laboratorio de Reed.",
+   "vinetas": [
+    {
+     "img": "paginas01/p21.jpg",
+     "caja_rel": [
+      0.55,
+      0.33,
+      0.98,
+      0.6
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    },
+    {
+     "img": "paginas01/p21.jpg",
+     "caja_rel": [
+      0.02,
+      0.8,
+      0.98,
+      1
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Antes de acabar con él, Deadpool miró hacia afuera… hacia nosotros.",
+   "img": "paginas01/p22.jpg",
+   "caja_rel": [
+    0.02,
+    0.02,
+    0.98,
+    0.25
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "«Van a querer ver lo que sigue. Van a querer ver arder este mundo».",
+   "img": "paginas01/p21.jpg",
+   "caja_rel": [
+    0.55,
+    0.8,
+    0.98,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "En la parte dos: Spider-Man, los Vengadores y Hulk. Síguenos para no perdértela.",
+   "img": "paginas02/p04.jpg",
+   "caja_rel": [
+    0.05,
+    0,
+    0.98,
+    0.75
+   ],
+   "mov": "zoom_out"
+  }
+ ]
+}

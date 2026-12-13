@@ -1,0 +1,210 @@
+{
+ "salida": "salida/dogpool_1min.mp4",
+ "voz": "voz_1min.mp3",
+ "encuadre": "completo",
+ "tomas": [
+  {
+   "texto": "Dogpool era conocido como Wilson.",
+   "img": "paginas/p23.jpg",
+   "caja_rel": [
+    0.635,
+    0.67,
+    0.985,
+    0.955
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Un perro callejero que nadie quiso.",
+   "img": "paginas/p08.jpg",
+   "caja_rel": [
+    0.0,
+    0.2,
+    1,
+    0.6
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Unos científicos lo usaron en un experimento,",
+   "img": "paginas/p05.jpg",
+   "caja_rel": [
+    0.0,
+    0.38,
+    1,
+    0.83
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "y cuando creyeron que había fallado… lo tiraron a la basura.",
+   "img": "paginas/p06.jpg",
+   "caja_rel": [
+    0.12,
+    0.72,
+    0.98,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Pero Wilson sobrevivió. Ya no podía morir.",
+   "img": "paginas/p07.jpg",
+   "caja_rel": [
+    0.12,
+    0.55,
+    1,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Buscó un hogar, pero la gente lo perseguía con antorchas.",
+   "img": "paginas/p08.jpg",
+   "caja_rel": [
+    0.28,
+    0.62,
+    0.68,
+    1
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Y una noche, cansado de estar solo, se lanzó frente a los autos…",
+   "img": "paginas/p09.jpg",
+   "caja_rel": [
+    0.0,
+    0.0,
+    1,
+    0.28
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "y ni siquiera eso pudo matarlo.",
+   "img": "paginas/p10.jpg",
+   "caja_rel": [
+    0.3,
+    0.6,
+    1,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Un circo lo recogió, no por cariño, sino para dispararlo de un cañón cada noche.",
+   "img": "paginas/p11.jpg",
+   "caja_rel": [
+    0.0,
+    0.0,
+    1,
+    1
+   ],
+   "mov": "pan_abajo",
+   "impacto": true
+  },
+  {
+   "texto": "Y mientras el público aplaudía,",
+   "img": "paginas/p14.jpg",
+   "caja_rel": [
+    0.0,
+    0.78,
+    1,
+    1
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Wilson se preguntaba si su vida era una condena de la que nunca escaparía.",
+   "img": "paginas/p12.jpg",
+   "caja_rel": [
+    0.58,
+    0.6,
+    1,
+    0.95
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Sus creadores volvieron, y crearon otro perro solo para matarlo: Wolverine.",
+   "vinetas": [
+    {
+     "img": "paginas/p18.jpg",
+     "caja_rel": [
+      0.0,
+      0.3,
+      1,
+      0.7
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/p20.jpg",
+     "caja_rel": [
+      0.42,
+      0.55,
+      1,
+      1
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Y Wilson, una vez más, sobrevivió.",
+   "img": "paginas/p20.jpg",
+   "caja_rel": [
+    0.4,
+    0.4,
+    0.98,
+    0.55
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Hasta que Deadpool vino por él.",
+   "img": "paginas/p23.jpg",
+   "caja_rel": [
+    0.0,
+    0.62,
+    0.6,
+    1
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "No para darle un hogar… sino para llevárselo a otra guerra.",
+   "img": "paginas/p24.jpg",
+   "caja_rel": [
+    0.0,
+    0.0,
+    1,
+    0.32
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Y Wilson lo siguió.",
+   "img": "paginas/p23.jpg",
+   "caja_rel": [
+    0.635,
+    0.67,
+    0.985,
+    0.955
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Porque un perro solo quiere que alguien lo necesite.",
+   "img": "paginas/p12.jpg",
+   "caja_rel": [
+    0.72,
+    0.62,
+    1,
+    0.95
+   ],
+   "mov": "zoom_out"
+  }
+ ]
+}

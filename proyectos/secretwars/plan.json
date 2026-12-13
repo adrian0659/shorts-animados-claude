@@ -1,0 +1,651 @@
+{
+ "salida": "salida/secret_wars_1.mp4",
+ "tomas": [
+  {
+   "texto": "Así murió el universo Marvel.",
+   "img": "paginas/p-021.jpg",
+   "caja_rel": [
+    0.05,
+    0,
+    0.95,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "En el vacío, frente a los seres que crearon toda la realidad,",
+   "img": "paginas/p-022.jpg",
+   "caja_rel": [
+    0.05,
+    0.25,
+    0.95,
+    0.75
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "tres hombres siguen en pie: Doctor Strange, el Hombre Molécula…",
+   "img": "paginas/p-020.jpg",
+   "caja_rel": [
+    0.1,
+    0.4,
+    0.95,
+    0.6
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "y DOCTOR DOOM.",
+   "vinetas": [
+    {
+     "img": "paginas/p-022.jpg",
+     "caja_rel": [
+      0.3,
+      0,
+      0.75,
+      0.3
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p-022.jpg",
+     "caja_rel": [
+      0.05,
+      0.78,
+      0.95,
+      1
+     ],
+     "mov": "pan_der",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Pero todo comenzó horas antes, en otra Tierra: el universo Ultimate.",
+   "img": "paginas/p-024.jpg",
+   "caja_rel": [
+    0,
+    0,
+    0.95,
+    0.6
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Su planeta estaba a punto de chocar con el nuestro.",
+   "img": "paginas/p-024.jpg",
+   "caja_rel": [
+    0.55,
+    0.05,
+    0.97,
+    0.55
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Nick Fury le pidió ayuda",
+   "img": "paginas/p-025.jpg",
+   "caja_rel": [
+    0.45,
+    0.7,
+    0.95,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "al único que podía salvarlos: el Hacedor, el Reed Richards malvado de ese mundo.",
+   "img": "paginas/p-025.jpg",
+   "caja_rel": [
+    0.35,
+    0,
+    0.95,
+    0.36
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Y él le mintió.",
+   "img": "paginas/p-026.jpg",
+   "caja_rel": [
+    0.45,
+    0.4,
+    0.95,
+    0.6
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Sabía que no había salvación… pero aun así mandó a su flota entera a destruir nuestra Tierra.",
+   "vinetas": [
+    {
+     "img": "paginas/p-026.jpg",
+     "caja_rel": [
+      0,
+      0,
+      0.95,
+      0.42
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/p-029.jpg",
+     "caja_rel": [
+      0.05,
+      0,
+      0.95,
+      0.6
+     ],
+     "mov": "pan_abajo"
+    }
+   ]
+  },
+  {
+   "texto": "Junto a él estaba su Cábala: Thanos",
+   "img": "paginas/p-026.jpg",
+   "caja_rel": [
+    0.55,
+    0.6,
+    0.92,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "y los peores villanos del multiverso.",
+   "img": "paginas/p-026.jpg",
+   "caja_rel": [
+    0.35,
+    0.6,
+    1,
+    1
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "En nuestro mundo, los héroes habían advertido a todos los gobiernos. Nadie les creyó.",
+   "img": "paginas/p-029.jpg",
+   "caja_rel": [
+    0.1,
+    0.35,
+    0.9,
+    1
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "Y ahora el cielo se llenaba de naves enemigas.",
+   "img": "paginas/p-029.jpg",
+   "caja_rel": [
+    0.05,
+    0,
+    0.95,
+    0.5
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Mientras los Vengadores peleaban,",
+   "img": "paginas/p-030.jpg",
+   "caja_rel": [
+    0.15,
+    0,
+    0.5,
+    0.25
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Reed Richards construía en secreto una balsa salvavidas:",
+   "img": "paginas/p-030.jpg",
+   "caja_rel": [
+    0.5,
+    0.68,
+    0.88,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "una nave para salvar a un puñado de personas… y volver a empezar.",
+   "img": "paginas/p-046.jpg",
+   "caja_rel": [
+    0.2,
+    0,
+    0.47,
+    0.45
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Black Widow y Spider-Woman evacuaban la ciudad.",
+   "img": "paginas/p-031.jpg",
+   "caja_rel": [
+    0.62,
+    0.05,
+    1,
+    0.45
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Iron Man y Capitana Marvel derribaban robots gigantes.",
+   "vinetas": [
+    {
+     "img": "paginas/p-032.jpg",
+     "caja_rel": [
+      0.55,
+      0.05,
+      0.82,
+      0.35
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p-032.jpg",
+     "caja_rel": [
+      0.25,
+      0.05,
+      0.6,
+      0.5
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Thor, Storm y el Capitán América resistían como podían.",
+   "vinetas": [
+    {
+     "img": "paginas/p-047.jpg",
+     "caja_rel": [
+      0.15,
+      0.6,
+      0.5,
+      1
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p-033.jpg",
+     "caja_rel": [
+      0,
+      0.38,
+      0.35,
+      0.7
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p-033.jpg",
+     "caja_rel": [
+      0.68,
+      0.65,
+      1,
+      0.95
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Los Hulks y Colossus destrozaron un helicarrier entero.",
+   "vinetas": [
+    {
+     "img": "paginas/p-035.jpg",
+     "caja_rel": [
+      0.6,
+      0,
+      1,
+      0.45
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p-036.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.4
+     ],
+     "mov": "pan_der",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Y mientras tanto, Kingpin hacía una fiesta con los villanos…",
+   "img": "paginas/p-041.jpg",
+   "caja_rel": [
+    0.06,
+    0.58,
+    0.34,
+    0.72
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "para ver el fin del mundo con una copa en la mano.",
+   "img": "paginas/p-041.jpg",
+   "caja_rel": [
+    0.05,
+    0.3,
+    0.95,
+    0.58
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Pero el Hacedor atacó el Edificio Baxter,",
+   "img": "paginas/p-042.jpg",
+   "caja_rel": [
+    0.05,
+    0,
+    0.95,
+    0.3
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "y el equipo que iba a reconstruir la humanidad murió.",
+   "img": "paginas/p-042.jpg",
+   "caja_rel": [
+    0.55,
+    0.6,
+    0.95,
+    0.95
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Entonces Cíclope abrió el huevo del Fénix…",
+   "img": "paginas/p-043.jpg",
+   "caja_rel": [
+    0.45,
+    0.6,
+    0.78,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "y renació convertido en un dios de FUEGO.",
+   "img": "paginas/p-044.jpg",
+   "caja_rel": [
+    0.2,
+    0,
+    0.8,
+    0.4
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Thanos se burló del Hacedor:",
+   "img": "paginas/p-046.jpg",
+   "caja_rel": [
+    0.72,
+    0.2,
+    1,
+    0.46
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "«Algunas cosas se niegan a morir».",
+   "img": "paginas/p-047.jpg",
+   "caja_rel": [
+    0.25,
+    0,
+    0.8,
+    0.45
+   ],
+   "mov": "zoom_out"
+  },
+  {
+   "texto": "La balsa salvavidas despegó entre rayos, con Reed, sus hijos y un grupo de héroes a bordo.",
+   "vinetas": [
+    {
+     "img": "paginas/p-049.jpg",
+     "caja_rel": [
+      0.1,
+      0.1,
+      0.9,
+      0.6
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p-048.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.4
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Pero un impacto rompió el casco.",
+   "img": "paginas/p-049.jpg",
+   "caja_rel": [
+    0.05,
+    0.65,
+    0.95,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Susan, Johnny y Ben se quedaron afuera.",
+   "img": "paginas/p-050.jpg",
+   "caja_rel": [
+    0.4,
+    0.42,
+    0.95,
+    0.65
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Para traerlos de vuelta, Reed tenía que apagar el escudo cinco segundos.",
+   "vinetas": [
+    {
+     "img": "paginas/p-050.jpg",
+     "caja_rel": [
+      0.7,
+      0.68,
+      1,
+      1
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p-051.jpg",
+     "caja_rel": [
+      0,
+      0,
+      0.95,
+      0.3
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "«Hazlo», dijo Susan.",
+   "img": "paginas/p-051.jpg",
+   "caja_rel": [
+    0.75,
+    0.47,
+    0.97,
+    0.72
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Cinco… cuatro… tres…",
+   "vinetas": [
+    {
+     "img": "paginas/p-051.jpg",
+     "caja_rel": [
+      0,
+      0.3,
+      0.25,
+      0.6
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p-051.jpg",
+     "caja_rel": [
+      0.3,
+      0.3,
+      0.95,
+      0.72
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Pero la sección se desprendió.",
+   "vinetas": [
+    {
+     "img": "paginas/p-052.jpg",
+     "caja_rel": [
+      0,
+      0,
+      0.95,
+      0.3
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/p-051.jpg",
+     "caja_rel": [
+      0.05,
+      0.72,
+      0.95,
+      1
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Y su familia desapareció frente a sus ojos.",
+   "vinetas": [
+    {
+     "img": "paginas/p-052.jpg",
+     "caja_rel": [
+      0.25,
+      0.33,
+      0.95,
+      0.66
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    },
+    {
+     "img": "paginas/p-052.jpg",
+     "caja_rel": [
+      0.05,
+      0.66,
+      0.9,
+      0.98
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "«Pasas toda tu vida buscando a alguien especial…",
+   "img": "paginas/p-053.jpg",
+   "caja_rel": [
+    0,
+    0,
+    0.95,
+    0.2
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Luego tienes hijos…",
+   "img": "paginas/p-048.jpg",
+   "caja_rel": [
+    0.25,
+    0,
+    0.62,
+    0.35
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Y ahora lo he perdido todo».",
+   "img": "paginas/p-052.jpg",
+   "caja_rel": [
+    0.7,
+    0,
+    0.95,
+    0.32
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Las dos Tierras chocaron.",
+   "img": "paginas/p-053.jpg",
+   "caja_rel": [
+    0.1,
+    0.4,
+    0.95,
+    0.6
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Y el universo Marvel… dejó de existir.",
+   "img": "paginas/p-053.jpg",
+   "caja_rel": [
+    0,
+    0.6,
+    0.95,
+    0.8
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Solo quedó una nave rota a la deriva.",
+   "img": "paginas/p-058.jpg",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    0.9
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "¿Quién crees que sobrevivió?",
+   "img": "paginas/p-058.jpg",
+   "caja_rel": [
+    0.15,
+    0.25,
+    0.95,
+    0.8
+   ],
+   "mov": "zoom_in"
+  }
+ ],
+ "voz": "voz.mp3"
+}

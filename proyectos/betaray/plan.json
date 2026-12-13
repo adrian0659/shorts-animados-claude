@@ -1,0 +1,702 @@
+{
+ "salida": "salida/beta_ray_bill.mp4",
+ "voz": "voz.mp3",
+ "tomas": [
+  {
+   "texto": "Después de que Beta Ray Bill levantara el martillo de Thor,",
+   "img": "paginas/p21.png",
+   "caja_rel": [
+    0.18,
+    0.62,
+    0.78,
+    0.97
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "el mismísimo Odín bajó del cielo…",
+   "img": "paginas/p23.png",
+   "caja_rel": [
+    0.12,
+    0.53,
+    0.8,
+    0.8
+   ],
+   "mov": "pan_abajo",
+   "impacto": true
+  },
+  {
+   "texto": "y se lo llevó a Asgard pensando que era su hijo.",
+   "img": "paginas/p23.png",
+   "caja_rel": [
+    0.05,
+    0.53,
+    0.95,
+    0.93
+   ],
+   "mov": "zoom_out"
+  },
+  {
+   "texto": "Mientras el verdadero Thor se quedaba en la Tierra, sin poderes.",
+   "img": "paginas/p25.png",
+   "caja_rel": [
+    0.25,
+    0,
+    1,
+    0.6
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Pero todo empezó con un martillo forjado del corazón de una estrella.",
+   "vinetas": [
+    {
+     "img": "paginas/p02.png",
+     "caja_rel": [
+      0.02,
+      0.12,
+      0.67,
+      0.92
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/p02.png",
+     "caja_rel": [
+      0.66,
+      0.12,
+      0.97,
+      0.92
+     ],
+     "mov": "pan_abajo"
+    }
+   ]
+  },
+  {
+   "texto": "Su trueno se escuchó en mil millones de mundos.",
+   "img": "paginas/p04.png",
+   "caja_rel": [
+    0.05,
+    0,
+    0.95,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Mientras tanto, en Chicago, el doctor Donald Blake paseaba por el parque.",
+   "img": "paginas/p05.png",
+   "caja_rel": [
+    0.05,
+    0.05,
+    0.97,
+    0.58
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Nadie sabía que dentro de ese hombre con bastón vivía el poderoso Thor.",
+   "img": "paginas/p05.png",
+   "caja_rel": [
+    0.02,
+    0.6,
+    0.43,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "De pronto, unos agentes lo metieron a la fuerza en un auto.",
+   "vinetas": [
+    {
+     "img": "paginas/p06.png",
+     "caja_rel": [
+      0.02,
+      0,
+      0.5,
+      0.35
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p06.png",
+     "caja_rel": [
+      0.02,
+      0.35,
+      1,
+      0.55
+     ],
+     "mov": "pan_der",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Al volante estaba Nick Fury, el director de SHIELD.",
+   "img": "paginas/p06.png",
+   "caja_rel": [
+    0.5,
+    0.55,
+    0.97,
+    0.74
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Fury sabía su secreto. Y necesitaba su otra mitad.",
+   "vinetas": [
+    {
+     "img": "paginas/p07.png",
+     "caja_rel": [
+      0.45,
+      0,
+      0.97,
+      0.22
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p06.png",
+     "caja_rel": [
+      0.5,
+      0.74,
+      0.97,
+      1
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "En el helicarrier le mostró unas imágenes:",
+   "img": "paginas/p07.png",
+   "caja_rel": [
+    0.02,
+    0.33,
+    0.97,
+    1
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "una nave alienígena que tragaba estrellas enteras para alimentarse…",
+   "vinetas": [
+    {
+     "img": "paginas/p08.png",
+     "caja_rel": [
+      0.35,
+      0.27,
+      0.65,
+      0.68
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p08.png",
+     "caja_rel": [
+      0.65,
+      0.27,
+      0.97,
+      0.68
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "y venía directo a nuestro sistema solar.",
+   "img": "paginas/p08.png",
+   "caja_rel": [
+    0.35,
+    0.7,
+    0.97,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Blake golpeó el suelo con su bastón… y se convirtió en THOR.",
+   "img": "paginas/p09.png",
+   "caja_rel": [
+    0.02,
+    0.05,
+    0.97,
+    0.7
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "El dios del trueno voló al espacio y alcanzó la nave.",
+   "vinetas": [
+    {
+     "img": "paginas/p11.png",
+     "caja_rel": [
+      0.02,
+      0.05,
+      0.97,
+      0.6
+     ],
+     "mov": "pan_abajo"
+    },
+    {
+     "img": "paginas/p11.png",
+     "caja_rel": [
+      0.02,
+      0.62,
+      0.97,
+      0.82
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Pero la nave lo detectó como un demonio… y abrió fuego.",
+   "vinetas": [
+    {
+     "img": "paginas/p11.png",
+     "caja_rel": [
+      0.55,
+      0.82,
+      0.95,
+      1
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p12.png",
+     "caja_rel": [
+      0.02,
+      0,
+      0.28,
+      0.55
+     ],
+     "mov": "pan_abajo",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Thor respondió con su martillo y atravesó el casco.",
+   "vinetas": [
+    {
+     "img": "paginas/p12.png",
+     "caja_rel": [
+      0.05,
+      0.6,
+      0.5,
+      1
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p12.png",
+     "caja_rel": [
+      0.5,
+      0.6,
+      0.97,
+      1
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Adentro encontró un cristal gigante, el corazón de la nave.",
+   "img": "paginas/p13.png",
+   "caja_rel": [
+    0.02,
+    0.25,
+    0.97,
+    0.67
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Hasta que algo despertó…",
+   "img": "paginas/p13.png",
+   "caja_rel": [
+    0.25,
+    0.68,
+    0.5,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "y lo lanzó lejos de un solo golpe.",
+   "vinetas": [
+    {
+     "img": "paginas/p13.png",
+     "caja_rel": [
+      0.5,
+      0.68,
+      0.97,
+      1
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    },
+    {
+     "img": "paginas/p16.png",
+     "caja_rel": [
+      0.02,
+      0,
+      0.5,
+      0.22
+     ],
+     "mov": "pan_der",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "«Levántate, demonio. Me llamo Bill… Beta Ray Bill».",
+   "img": "paginas/p16.png",
+   "caja_rel": [
+    0.15,
+    0.24,
+    0.85,
+    0.75
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "La pelea fue brutal. Bill era tan fuerte como Thor.",
+   "vinetas": [
+    {
+     "img": "paginas/p17.png",
+     "caja_rel": [
+      0.02,
+      0,
+      0.5,
+      0.4
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p17.png",
+     "caja_rel": [
+      0.02,
+      0.78,
+      0.5,
+      1
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Thor destrozó la nave por dentro para que no llegara a la Tierra.",
+   "vinetas": [
+    {
+     "img": "paginas/p18.png",
+     "caja_rel": [
+      0.02,
+      0,
+      0.5,
+      0.35
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p18.png",
+     "caja_rel": [
+      0.38,
+      0.35,
+      0.97,
+      0.6
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Pero en medio del combate, el martillo se le escapó de la mano.",
+   "vinetas": [
+    {
+     "img": "paginas/p19.png",
+     "caja_rel": [
+      0.02,
+      0,
+      0.97,
+      0.33
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/p19.png",
+     "caja_rel": [
+      0.02,
+      0.6,
+      0.27,
+      1
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Y al pasar sesenta segundos sin él… volvió a ser el frágil Donald Blake.",
+   "img": "paginas/p19.png",
+   "caja_rel": [
+    0.27,
+    0.6,
+    0.5,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Bill lo noqueó de un golpe.",
+   "img": "paginas/p19.png",
+   "caja_rel": [
+    0.5,
+    0.6,
+    0.97,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "La nave se estrelló en la Tierra, rodeada de tanques de SHIELD.",
+   "vinetas": [
+    {
+     "img": "paginas/p20.png",
+     "caja_rel": [
+      0.02,
+      0.36,
+      0.97,
+      0.6
+     ],
+     "mov": "pan_der",
+     "impacto": true
+    },
+    {
+     "img": "paginas/p20.png",
+     "caja_rel": [
+      0.32,
+      0.62,
+      0.97,
+      1
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Bill buscó el martillo, pero solo encontró un bastón de madera.",
+   "vinetas": [
+    {
+     "img": "paginas/p21.png",
+     "caja_rel": [
+      0.33,
+      0,
+      0.62,
+      0.34
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p21.png",
+     "caja_rel": [
+      0.62,
+      0,
+      0.97,
+      0.34
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Lo golpeó con fuerza contra el suelo…",
+   "img": "paginas/p21.png",
+   "caja_rel": [
+    0.02,
+    0.35,
+    0.97,
+    0.52
+   ],
+   "mov": "pan_der",
+   "impacto": true
+  },
+  {
+   "texto": "¡Y un rayo lo transformó!",
+   "img": "paginas/p21.png",
+   "caja_rel": [
+    0.02,
+    0.54,
+    0.97,
+    0.7
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Beta Ray Bill era digno de levantar a Mjolnir. Tenía el poder de Thor.",
+   "img": "paginas/p21.png",
+   "caja_rel": [
+    0.18,
+    0.62,
+    0.78,
+    0.97
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Lanzó el martillo y destrozó un tanque.",
+   "vinetas": [
+    {
+     "img": "paginas/p22.png",
+     "caja_rel": [
+      0.28,
+      0,
+      0.97,
+      0.18
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/p22.png",
+     "caja_rel": [
+      0.28,
+      0.18,
+      0.97,
+      0.48
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "«¡Su propia arma se volverá contra ustedes!».",
+   "img": "paginas/p22.png",
+   "caja_rel": [
+    0.02,
+    0.74,
+    0.97,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Entonces se escuchó una voz desde el cielo: era Odín.",
+   "img": "paginas/p23.png",
+   "caja_rel": [
+    0.12,
+    0.53,
+    0.8,
+    0.8
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "«Thor, hijo mío… te necesitamos en Asgard».",
+   "img": "paginas/p23.png",
+   "caja_rel": [
+    0.25,
+    0.53,
+    0.68,
+    0.72
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Pero Odín no sabía que ese no era su hijo… y se llevó a Beta Ray Bill.",
+   "vinetas": [
+    {
+     "img": "paginas/p23.png",
+     "caja_rel": [
+      0.25,
+      0.15,
+      0.55,
+      0.55
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p24.png",
+     "caja_rel": [
+      0.02,
+      0,
+      0.97,
+      0.3
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Thor despertó sin bastón y sin martillo.",
+   "vinetas": [
+    {
+     "img": "paginas/p24.png",
+     "caja_rel": [
+      0.02,
+      0.55,
+      0.5,
+      1
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p24.png",
+     "caja_rel": [
+      0.5,
+      0.55,
+      0.97,
+      1
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Gritó al cielo: «¡Padre!».",
+   "img": "paginas/p25.png",
+   "caja_rel": [
+    0.05,
+    0.02,
+    0.95,
+    0.6
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Pero solo el viento y la lluvia respondieron.",
+   "img": "paginas/p25.png",
+   "caja_rel": [
+    0.05,
+    0.3,
+    0.95,
+    0.98
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "¿Crees que Beta Ray Bill merecía el martillo de Thor?",
+   "img": "paginas/p01.png",
+   "caja_rel": [
+    0.05,
+    0.1,
+    0.95,
+    0.98
+   ],
+   "mov": "zoom_out"
+  }
+ ]
+}

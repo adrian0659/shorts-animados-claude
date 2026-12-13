@@ -1,0 +1,805 @@
+{
+ "salida": "salida/ironman_doom.mp4",
+ "voz": "voz.mp3",
+ "tomas": [
+  {
+   "texto": "Hace quince años, en la universidad, Tony Stark llegó a su nuevo cuarto…",
+   "img": "paginas/p02.png",
+   "caja_rel": [
+    0.35,
+    0.4,
+    1,
+    0.82
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "y conoció a su compañero: Victor von Doom.",
+   "img": "paginas/p03.png",
+   "caja_rel": [
+    0.68,
+    0.2,
+    1,
+    0.48
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Victor era frío y arrogante.",
+   "img": "paginas/p03.png",
+   "caja_rel": [
+    0.53,
+    0.25,
+    0.98,
+    0.48
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Le reprochaba a Tony haber nacido rico, mientras él peleaba por cada beca.",
+   "img": "paginas/p04.png",
+   "caja_rel": [
+    0.42,
+    0.25,
+    0.97,
+    0.5
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Pero Tony encontró un error en su fórmula…",
+   "img": "paginas/p04.png",
+   "caja_rel": [
+    0,
+    0.55,
+    0.48,
+    0.83
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "y de a poco se hicieron amigos.",
+   "img": "paginas/p05.png",
+   "caja_rel": [
+    0,
+    0.03,
+    1,
+    0.23
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Un día, Victor le confesó un secreto:",
+   "img": "paginas/p05.png",
+   "caja_rel": [
+    0,
+    0.58,
+    0.32,
+    0.95
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "estaba construyendo una máquina para despertar la telequinesis en las personas.",
+   "img": "paginas/p06.png",
+   "caja_rel": [
+    0,
+    0.22,
+    0.5,
+    0.53
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Y le pidió ayuda.",
+   "img": "paginas/p06.png",
+   "caja_rel": [
+    0.5,
+    0.22,
+    0.98,
+    0.53
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Tony aceptó. Le dio la mano…",
+   "img": "paginas/p06.png",
+   "caja_rel": [
+    0,
+    0.85,
+    1,
+    1
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "sin saber que estaba cayendo en una trampa.",
+   "img": "paginas/p06.png",
+   "caja_rel": [
+    0.52,
+    0.53,
+    0.97,
+    0.84
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Cuando la máquina estuvo lista, Tony se sentó a probarla.",
+   "img": "paginas/p07.png",
+   "caja_rel": [
+    0.5,
+    0.42,
+    0.98,
+    0.72
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Pero unas correas lo atraparon.",
+   "img": "paginas/p07.png",
+   "caja_rel": [
+    0,
+    0.75,
+    1,
+    0.98
+   ],
+   "mov": "pan_der",
+   "impacto": true
+  },
+  {
+   "texto": "La telequinesis era una MENTIRA.",
+   "img": "paginas/p08.png",
+   "caja_rel": [
+    0.42,
+    0.22,
+    0.97,
+    0.55
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Con un solo botón, Victor intercambió sus mentes.",
+   "vinetas": [
+    {
+     "img": "paginas/p08.png",
+     "caja_rel": [
+      0.5,
+      0.42,
+      0.85,
+      0.62
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    },
+    {
+     "img": "paginas/p08.png",
+     "caja_rel": [
+      0,
+      0.62,
+      1,
+      1
+     ],
+     "mov": "pan_der",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Tony quedó en el cuerpo de Victor… y sin memoria.",
+   "img": "paginas/p09.png",
+   "caja_rel": [
+    0,
+    0.2,
+    0.33,
+    0.62
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Los guardias encontraron al verdadero Tony, confundido, y lo culparon de todo.",
+   "vinetas": [
+    {
+     "img": "paginas/p09.png",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.28
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/p09.png",
+     "caja_rel": [
+      0.33,
+      0.2,
+      0.66,
+      0.62
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Y cuando preguntaron por Tony Stark, Victor sonrió:",
+   "img": "paginas/p09.png",
+   "caja_rel": [
+    0.62,
+    0.2,
+    0.98,
+    0.62
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "«Yo soy».",
+   "img": "paginas/p09.png",
+   "caja_rel": [
+    0,
+    0.62,
+    1,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Así, el verdadero Tony fue expulsado a Latveria, sin dinero, sin memoria y sin esperanza.",
+   "vinetas": [
+    {
+     "img": "paginas/p10.png",
+     "caja_rel": [
+      0,
+      0.2,
+      0.48,
+      0.58
+     ],
+     "mov": "pan_abajo"
+    },
+    {
+     "img": "paginas/p10.png",
+     "caja_rel": [
+      0.5,
+      0.2,
+      0.97,
+      0.58
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Mientras Victor, en su nuevo cuerpo, tomaba la vida de un millonario.",
+   "vinetas": [
+    {
+     "img": "paginas/p10.png",
+     "caja_rel": [
+      0,
+      0.6,
+      0.48,
+      1
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p10.png",
+     "caja_rel": [
+      0.5,
+      0.6,
+      0.97,
+      1
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Tony cayó en el alcohol…",
+   "img": "paginas/p11.png",
+   "caja_rel": [
+    0,
+    0.02,
+    0.48,
+    0.48
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "hasta que un día dijo «no» y se levantó.",
+   "img": "paginas/p11.png",
+   "caja_rel": [
+    0.5,
+    0.02,
+    0.97,
+    0.48
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "Mientras tanto, el falso Tony discutía con su padre.",
+   "img": "paginas/p11.png",
+   "caja_rel": [
+    0,
+    0.52,
+    0.48,
+    0.97
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Poco después, el señor Stark murió en un accidente que nadie pudo explicar.",
+   "img": "paginas/p11.png",
+   "caja_rel": [
+    0.5,
+    0.52,
+    0.97,
+    0.97
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Con los años, Tony se ganó becas, títulos…",
+   "img": "paginas/p12.png",
+   "caja_rel": [
+    0,
+    0.02,
+    0.48,
+    0.48
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "y se convirtió en el Doctor Victor von Doom.",
+   "img": "paginas/p12.png",
+   "caja_rel": [
+    0.5,
+    0.02,
+    0.97,
+    0.48
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "El otro, en cambio, construyó su imperio con amenazas y explosiones.",
+   "vinetas": [
+    {
+     "img": "paginas/p12.png",
+     "caja_rel": [
+      0,
+      0.52,
+      0.48,
+      0.97
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p12.png",
+     "caja_rel": [
+      0.5,
+      0.52,
+      0.97,
+      0.97
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Doom Industries creó inventos para salvar vidas y sacó adelante a Latveria.",
+   "vinetas": [
+    {
+     "img": "paginas/p13.png",
+     "caja_rel": [
+      0,
+      0.02,
+      0.48,
+      0.48
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p13.png",
+     "caja_rel": [
+      0.5,
+      0.02,
+      0.97,
+      0.48
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Hasta que el falso Tony Stark se enteró del nuevo reactor de Latveria.",
+   "img": "paginas/p14.png",
+   "caja_rel": [
+    0.5,
+    0.6,
+    1,
+    0.98
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "«Esa prueba fallará, porque no lo permitiré».",
+   "vinetas": [
+    {
+     "img": "paginas/p15.png",
+     "caja_rel": [
+      0.05,
+      0,
+      0.62,
+      0.18
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p15.png",
+     "caja_rel": [
+      0.55,
+      0.18,
+      0.97,
+      0.42
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Y sacó su armadura verde.",
+   "img": "paginas/p15.png",
+   "caja_rel": [
+    0,
+    0.2,
+    0.4,
+    1
+   ],
+   "mov": "pan_abajo",
+   "impacto": true
+  },
+  {
+   "texto": "En Latveria, Doom presentaba su nuevo invento:",
+   "img": "paginas/p15.png",
+   "caja_rel": [
+    0.52,
+    0.72,
+    0.97,
+    0.98
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "un traje de rescate, hecho para ayudar después de los desastres.",
+   "img": "paginas/p16.png",
+   "caja_rel": [
+    0.45,
+    0,
+    1,
+    0.6
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "Justo entonces, atacaron el complejo del reactor.",
+   "img": "paginas/p16.png",
+   "caja_rel": [
+    0.03,
+    0.52,
+    0.38,
+    0.82
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "No había tiempo para el ejército.",
+   "img": "paginas/p16.png",
+   "caja_rel": [
+    0.38,
+    0.52,
+    0.66,
+    0.82
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Así que Doom se puso la armadura… y salió a improvisar.",
+   "vinetas": [
+    {
+     "img": "paginas/p16.png",
+     "caja_rel": [
+      0,
+      0.78,
+      1,
+      1
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/p17.png",
+     "caja_rel": [
+      0,
+      0,
+      0.6,
+      0.62
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Frente a frente, el falso Stark se burló,",
+   "vinetas": [
+    {
+     "img": "paginas/p17.png",
+     "caja_rel": [
+      0,
+      0.62,
+      0.48,
+      1
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p18.png",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.25
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "robó la tecnología del reactor y destruyó el lugar.",
+   "vinetas": [
+    {
+     "img": "paginas/p18.png",
+     "caja_rel": [
+      0,
+      0.25,
+      0.48,
+      0.62
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p18.png",
+     "caja_rel": [
+      0.48,
+      0.25,
+      1,
+      0.62
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Doom no era un guerrero,",
+   "img": "paginas/p18.png",
+   "caja_rel": [
+    0.5,
+    0.62,
+    1,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "pero usó los imanes de su traje y le devolvió sus propios misiles.",
+   "vinetas": [
+    {
+     "img": "paginas/p19.png",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.3
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/p19.png",
+     "caja_rel": [
+      0.7,
+      0.48,
+      1,
+      1
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Stark lo golpeó una y otra vez.",
+   "img": "paginas/p20.png",
+   "caja_rel": [
+    0.5,
+    0,
+    1,
+    0.37
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "«Tu armadura es fuerte, pero se está rompiendo».",
+   "img": "paginas/p20.png",
+   "caja_rel": [
+    0,
+    0.37,
+    1,
+    0.58
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Hasta que Doom descubrió que la armadura de Stark obedecía a su mente…",
+   "img": "paginas/p21.png",
+   "caja_rel": [
+    0.33,
+    0.25,
+    1,
+    0.5
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "y la hackeó.",
+   "vinetas": [
+    {
+     "img": "paginas/p21.png",
+     "caja_rel": [
+      0.35,
+      0.5,
+      1,
+      0.73
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p21.png",
+     "caja_rel": [
+      0.35,
+      0.73,
+      1,
+      1
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Los misiles explotaron antes de despegar.",
+   "img": "paginas/p22.png",
+   "caja_rel": [
+    0,
+    0,
+    0.38,
+    0.42
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Stark cayó de rodillas.",
+   "img": "paginas/p22.png",
+   "caja_rel": [
+    0.2,
+    0.1,
+    1,
+    0.55
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Y entonces le reveló la verdad: «Yo soy Tony Stark.",
+   "img": "paginas/p22.png",
+   "caja_rel": [
+    0.48,
+    0.56,
+    1,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Te robé tu cuerpo y tu nombre.",
+   "img": "paginas/p23.png",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    0.25
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Dame la libertad… y te devuelvo todo».",
+   "img": "paginas/p22.png",
+   "caja_rel": [
+    0.02,
+    0.6,
+    0.5,
+    0.98
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Pero Doom respondió:",
+   "img": "paginas/p23.png",
+   "caja_rel": [
+    0.5,
+    0.26,
+    1,
+    0.58
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "«El nombre de Stark ahora significa codicia y crueldad.",
+   "img": "paginas/p23.png",
+   "caja_rel": [
+    0.55,
+    0.3,
+    1,
+    0.5
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Pagarás por el daño que hiciste, no por quién eras… sino por quién soy yo».",
+   "img": "paginas/p22.png",
+   "caja_rel": [
+    0.6,
+    0,
+    0.95,
+    0.42
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "«Soy Victor von Doom.",
+   "img": "paginas/p23.png",
+   "caja_rel": [
+    0.1,
+    0.58,
+    0.66,
+    1
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "Y Doctor Doom… es un hombre de honor».",
+   "img": "paginas/p23.png",
+   "caja_rel": [
+    0.65,
+    0.6,
+    1,
+    0.95
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "¿Tú habrías aceptado recuperar tu vida?",
+   "img": "paginas/p01.png",
+   "caja_rel": [
+    0.05,
+    0.1,
+    0.95,
+    0.9
+   ],
+   "mov": "zoom_out"
+  }
+ ]
+}
