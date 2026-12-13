@@ -188,5 +188,90 @@
     "shoes": "#141826"
    }
   }
+ },
+ "nicoSin": {
+  "skin": "#e0ad86",
+  "hair": {
+   "style": "sidePart",
+   "color": "#4a2e1c"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#1fa3a8"
+   },
+   "sleeves": {
+    "color": "#1fa3a8",
+    "cuff": "#f2efe6"
+   },
+   "legs": {
+    "color": "#2b3a67",
+    "shoes": "#141826"
+   }
+  }
+ },
+ "lolaSin": {
+  "skin": "#f0c8a8",
+  "hair": {
+   "style": "ponytail",
+   "color": "#8a3a1e"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "stripes",
+    "color": "#e86aa0",
+    "color2": "#fbe8f0",
+    "bands": 6
+   },
+   "sleeves": {
+    "color": "#e86aa0",
+    "length": 0.4
+   },
+   "legs": {
+    "color": "#5a4a6a",
+    "length": 0.7,
+    "shoes": "#f2f0ee"
+   }
+  }
+ },
+ "tomasSin": {
+  "skin": "#8a5a3a",
+  "hair": {
+   "style": "curly",
+   "color": "#1c1a1a"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#6a4ab0"
+   },
+   "sleeves": {
+    "color": "#6a4ab0"
+   },
+   "legs": {
+    "color": "#2b2726",
+    "shoes": "#141414"
+   }
+  }
+ },
+ "brunoSin": {
+  "skin": "#c08a62",
+  "hair": {
+   "style": "spikyTop",
+   "color": "#1c1a1a"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#e0a020"
+   },
+   "sleeves": {
+    "color": "#e0a020"
+   },
+   "legs": {
+    "color": "#3a4a2a",
+    "shoes": "#2a2420"
+   }
+  }
  }
 }

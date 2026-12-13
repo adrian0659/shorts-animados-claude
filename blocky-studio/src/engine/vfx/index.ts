@@ -426,6 +426,7 @@ vfx.add("cloud", (p, seed) => {
 // items: [{ shape: "box" | "cyl", pos: [x, y, z] (centre), size: [w, h, d] or [radius, height], color, rotY, rotZ, glow }]
 vfx.add("props", (p) => {
   const g = new THREE.Group();
+  const anim: { m: THREE.Mesh; keys: any[]; rot0: number[]; appear?: number; vanish?: number }[] = [];
   for (const it of (p.items ?? []) as any[]) {
     const s = it.size ?? [1, 1, 1];
     const geo = it.shape === "cyl" ? new THREE.CylinderGeometry(s[0], s[2] ?? s[0], s[1], 20) : new THREE.BoxGeometry(s[0], s[1], s[2]);
@@ -435,6 +436,33 @@ vfx.add("props", (p) => {
     m.rotation.set(THREE.MathUtils.degToRad(it.rotX ?? 0), THREE.MathUtils.degToRad(it.rotY ?? 0), THREE.MathUtils.degToRad(it.rotZ ?? 0));
     m.castShadow = m.receiveShadow = true;
     g.add(m);
+    // optional motion: keys [{ f (local frame), pos, rot (degrees) }], eased in and out between keys; "appear"/"vanish" frames
+    if (Array.isArray(it.keys) && it.keys.length) anim.push({ m, keys: it.keys, rot0: [it.rotX ?? 0, it.rotY ?? 0, it.rotZ ?? 0], appear: it.appear, vanish: it.vanish });
+    else if (it.appear !== undefined || it.vanish !== undefined) anim.push({ m, keys: [], rot0: [0, 0, 0], appear: it.appear, vanish: it.vanish });
   }
-  return { object: g, update: () => {} };
+  // one motion for the whole group: "keys" on the effect itself
+  const groupKeys = Array.isArray(p.keys) ? p.keys : null;
+  const lerp = (keys: any[], f: number, field: string, base: number[]) => {
+    if (f <= keys[0].f) return keys[0][field] ?? base;
+    for (let i = 1; i < keys.length; i++) {
+      if (f <= keys[i].f) {
+        const a = keys[i - 1], b = keys[i], u = (f - a.f) / Math.max(1e-6, b.f - a.f);
+        const e = b.ease === "linear" ? u : b.ease === "in" ? u * u * u : b.ease === "out" ? 1 - Math.pow(1 - u, 3) : u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2;
+        const va = a[field] ?? base, vb = b[field] ?? va;
+        return va.map((x: number, k: number) => x + (vb[k] - x) * e);
+      }
+    }
+    return keys[keys.length - 1][field] ?? base;
+  };
+  const d2r = THREE.MathUtils.degToRad;
+  return { object: g, update: (f: number) => {
+    for (const a of anim) {
+      if (a.keys.length) {
+        a.m.position.set(...(lerp(a.keys, f, "pos", a.m.position.toArray()) as [number, number, number]));
+        const r = lerp(a.keys, f, "rot", a.rot0); a.m.rotation.set(d2r(r[0]), d2r(r[1]), d2r(r[2]));
+      }
+      a.m.visible = (a.appear === undefined || f >= a.appear) && (a.vanish === undefined || f < a.vanish);
+    }
+    if (groupKeys) { const q = lerp(groupKeys, f, "pos", [0, 0, 0]); g.position.set(q[0], q[1], q[2]); }
+  } };
 });

@@ -1,0 +1,782 @@
+[
+ {
+  "n": 1,
+  "id": "01_mundo",
+  "t": 0,
+  "dur": 0.87,
+  "line": "En este mundo,",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, whip-in, push-in 33 %"
+ },
+ {
+  "n": 2,
+  "id": "02_cumples",
+  "t": 0.87,
+  "dur": 1.4,
+  "line": "cuando cumples 10 años,",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 23 %"
+ },
+ {
+  "n": 3,
+  "id": "03_cae",
+  "t": 2.27,
+  "dur": 1.47,
+  "line": "un sombrero cae del cielo.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 4,
+  "id": "04_decide",
+  "t": 3.73,
+  "dur": 2.1,
+  "line": "Y decide tu oficio para siempre.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 5,
+  "id": "05_lola",
+  "t": 5.83,
+  "dur": 2.37,
+  "line": "Verás, a Lola le cayó un gorro de panadera.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 6,
+  "id": "06_pan",
+  "t": 8.2,
+  "dur": 1.47,
+  "line": "Hace pan con forma de gato.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 7,
+  "id": "07_tomas",
+  "t": 9.67,
+  "dur": 1.87,
+  "line": "A Tomás le cayó un casco de bombero.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 40 %"
+ },
+ {
+  "n": 8,
+  "id": "08_velas",
+  "t": 11.53,
+  "dur": 1.77,
+  "line": "Apaga velas antes de que soplen.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 9 %"
+ },
+ {
+  "n": 9,
+  "id": "09_regla",
+  "t": 13.3,
+  "dur": 1.4,
+  "line": "Y solo hay una regla.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 42 %"
+ },
+ {
+  "n": 10,
+  "id": "10_cuerno",
+  "t": 14.7,
+  "dur": 1.5,
+  "line": "Si suena el cuerno de tormenta,",
+  "look": "DAY_SUN",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 20 %, rising"
+ },
+ {
+  "n": 11,
+  "id": "11_corren",
+  "t": 16.2,
+  "dur": 1.43,
+  "line": "todos corren al castillo.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 12,
+  "id": "12_raro",
+  "t": 17.63,
+  "dur": 1.07,
+  "line": "Lo raro es esto.",
+  "look": "DAY_SUN",
+  "set": "fireCourtyard",
+  "camera": "medium, whip-in, push-in 29 %"
+ },
+ {
+  "n": 13,
+  "id": "13_porton",
+  "t": 18.7,
+  "dur": 2.2,
+  "line": "El portón del castillo tiene dos cerraduras.",
+  "look": "DAY_SUN",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 20 %"
+ },
+ {
+  "n": 14,
+  "id": "14_enorme",
+  "t": 20.9,
+  "dur": 0.8,
+  "line": "Una enorme.",
+  "look": "DAY_SUN",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 7 %, shake"
+ },
+ {
+  "n": 15,
+  "id": "15_boton",
+  "t": 21.7,
+  "dur": 1.87,
+  "line": "Y otra del tamaño de un botón.",
+  "look": "DAY_SUN",
+  "set": "fireCourtyard",
+  "camera": "close-up"
+ },
+ {
+  "n": 16,
+  "id": "16_nadie",
+  "t": 23.57,
+  "dur": 1.97,
+  "line": "Nadie sabe para qué es la pequeña.",
+  "look": "DAY_SUN",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 17,
+  "id": "17_nico",
+  "t": 25.53,
+  "dur": 0.73,
+  "line": "Me llamo Nico.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 42 %"
+ },
+ {
+  "n": 18,
+  "id": "18_manos",
+  "t": 26.27,
+  "dur": 1.9,
+  "line": "Tengo las manos más pequeñas del pueblo.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 19,
+  "id": "19_colecciono",
+  "t": 28.17,
+  "dur": 2.33,
+  "line": "Colecciono tornillos y llaves que no abren nada.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 4 %"
+ },
+ {
+  "n": 20,
+  "id": "20_tiro",
+  "t": 30.5,
+  "dur": 1.47,
+  "line": "Y el cielo me tiró esto.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 21,
+  "id": "21_taza",
+  "t": 31.97,
+  "dur": 2,
+  "line": "Un sombrero del tamaño de una taza.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 4 %"
+ },
+ {
+  "n": 22,
+  "id": "22_dice",
+  "t": 33.97,
+  "dur": 2.4,
+  "line": "Dice: Guardián de Cosas Pequeñas.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 42 %"
+ },
+ {
+  "n": 23,
+  "id": "23_bruno",
+  "t": 36.37,
+  "dur": 2.43,
+  "line": "A Bruno le cayó el casco más grande del pueblo.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 19 %, shake"
+ },
+ {
+  "n": 24,
+  "id": "24_guardian",
+  "t": 38.8,
+  "dur": 1.27,
+  "line": "Guardián del Portón.",
+  "look": "DAY_SUN",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 25,
+  "id": "25_llamaTaza",
+  "t": 40.07,
+  "dur": 1.2,
+  "line": "Bruno me llama Taza.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 26,
+  "id": "26_todos",
+  "t": 41.27,
+  "dur": 1.57,
+  "line": "Ahora todos me llaman Taza.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 27,
+  "id": "27_abuela",
+  "t": 42.83,
+  "dur": 1.83,
+  "line": "La abuela siempre decía una cosa.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 28,
+  "id": "28_frase",
+  "t": 44.67,
+  "dur": 2.07,
+  "line": "\"Lo grande se abre con lo pequeño.\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 29,
+  "id": "29_colgo",
+  "t": 46.73,
+  "dur": 1.57,
+  "line": "Me colgó una llavecita al cuello.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 30,
+  "id": "30_nunca",
+  "t": 48.3,
+  "dur": 1.3,
+  "line": "Nunca supe qué abría.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 31,
+  "id": "31_tormenta",
+  "t": 49.6,
+  "dur": 1.9,
+  "line": "Entonces llegó la gran tormenta.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireStreet",
+  "camera": "wide, push-in 25 %, shake"
+ },
+ {
+  "n": 32,
+  "id": "32_sono",
+  "t": 51.5,
+  "dur": 0.9,
+  "line": "Sonó el cuerno.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 20 %, rising, shake"
+ },
+ {
+  "n": 33,
+  "id": "33_corrio",
+  "t": 52.4,
+  "dur": 1.77,
+  "line": "Todo el pueblo corrió al castillo.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 34,
+  "id": "34_noAbrio",
+  "t": 54.17,
+  "dur": 1.43,
+  "line": "Pero el portón no se abrió.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 23 %"
+ },
+ {
+  "n": 35,
+  "id": "35_atascada",
+  "t": 55.6,
+  "dur": 1.97,
+  "line": "La cerradura grande estaba atascada.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "medium"
+ },
+ {
+  "n": 36,
+  "id": "36_tiro",
+  "t": 57.57,
+  "dur": 1.6,
+  "line": "Bruno tiró con todas sus fuerzas.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 12 %, shake"
+ },
+ {
+  "n": 37,
+  "id": "37_nada1",
+  "t": 59.17,
+  "dur": 0.77,
+  "line": "Nada.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 3 %"
+ },
+ {
+  "n": 38,
+  "id": "38_herrero",
+  "t": 59.93,
+  "dur": 1.93,
+  "line": "El herrero le dio diez martillazos.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "medium, whip-in, push-in 52 %"
+ },
+ {
+  "n": 39,
+  "id": "39_bum1",
+  "t": 61.87,
+  "dur": 0.7,
+  "line": "¡Bum!",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up, shake"
+ },
+ {
+  "n": 40,
+  "id": "40_bum2",
+  "t": 62.57,
+  "dur": 0.6,
+  "line": "¡Bum!",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 9 %, shake"
+ },
+ {
+  "n": 41,
+  "id": "41_bum3",
+  "t": 63.17,
+  "dur": 0.6,
+  "line": "¡Bum!",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 4 %, shake"
+ },
+ {
+  "n": 42,
+  "id": "42_nada2",
+  "t": 63.77,
+  "dur": 0.73,
+  "line": "Nada.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 43,
+  "id": "43_tronco",
+  "t": 64.5,
+  "dur": 2.03,
+  "line": "Veinte vecinos empujaron con un tronco.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 13 %"
+ },
+ {
+  "n": 44,
+  "id": "44_nisemovio",
+  "t": 66.53,
+  "dur": 1.5,
+  "line": "El portón ni se movió.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 7 %, shake"
+ },
+ {
+  "n": 45,
+  "id": "45_lluvia",
+  "t": 68.03,
+  "dur": 1.4,
+  "line": "La lluvia caía de lado.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 24 %"
+ },
+ {
+  "n": 46,
+  "id": "46_tobillos",
+  "t": 69.43,
+  "dur": 1.8,
+  "line": "El agua ya nos llegaba a los tobillos.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 47,
+  "id": "47_lloraban",
+  "t": 71.23,
+  "dur": 1.13,
+  "line": "Los niños lloraban.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 3 %"
+ },
+ {
+  "n": 48,
+  "id": "48_cesta",
+  "t": 72.37,
+  "dur": 2.27,
+  "line": "Lola se tapaba la cabeza con una cesta de pan.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 49,
+  "id": "49_vi",
+  "t": 74.63,
+  "dur": 0.9,
+  "line": "Entonces vi la",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up"
+ },
+ {
+  "n": 50,
+  "id": "50_pequena",
+  "t": 75.53,
+  "dur": 1.07,
+  "line": "cerradura pequeña.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 3 %"
+ },
+ {
+  "n": 51,
+  "id": "51_toque",
+  "t": 76.6,
+  "dur": 1.5,
+  "line": "Toqué la llavecita de mi cuello.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 3 %"
+ },
+ {
+  "n": 52,
+  "id": "52_eco",
+  "t": 78.1,
+  "dur": 1.97,
+  "line": "Lo grande se abre con lo pequeño.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 53,
+  "id": "53_nodemi",
+  "t": 80.07,
+  "dur": 1.37,
+  "line": "La abuela no hablaba de mí.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 3 %"
+ },
+ {
+  "n": 54,
+  "id": "54_delporton",
+  "t": 81.43,
+  "dur": 1.2,
+  "line": "Hablaba del portón.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 30 %"
+ },
+ {
+  "n": 55,
+  "id": "55_ellatambien",
+  "t": 82.63,
+  "dur": 2.6,
+  "line": "Ella también tuvo un sombrero del tamaño de una taza.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 56,
+  "id": "56_meti",
+  "t": 85.23,
+  "dur": 1.5,
+  "line": "Metí la mano entre los barrotes.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 57,
+  "id": "57_cabia",
+  "t": 86.73,
+  "dur": 1.63,
+  "line": "Solo cabía una mano pequeña.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 3 %"
+ },
+ {
+  "n": 58,
+  "id": "58_lamia",
+  "t": 88.37,
+  "dur": 0.43,
+  "line": "La mía.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 59,
+  "id": "59_entro",
+  "t": 88.8,
+  "dur": 1.03,
+  "line": "La llave entró.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up"
+ },
+ {
+  "n": 60,
+  "id": "60_nogiro",
+  "t": 89.83,
+  "dur": 0.8,
+  "line": "Pero no giró.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 61,
+  "id": "61_oxido",
+  "t": 90.63,
+  "dur": 1.3,
+  "line": "Estaba llena de óxido.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up"
+ },
+ {
+  "n": 62,
+  "id": "62_tornillo",
+  "t": 91.93,
+  "dur": 1.57,
+  "line": "Saqué un tornillo del bolsillo.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 63,
+  "id": "63_rasque1",
+  "t": 93.5,
+  "dur": 0.8,
+  "line": "Rasqué,",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up, shake"
+ },
+ {
+  "n": 64,
+  "id": "64_rasque2",
+  "t": 94.3,
+  "dur": 0.7,
+  "line": "rasqué,",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up, shake"
+ },
+ {
+  "n": 65,
+  "id": "65_rasque3",
+  "t": 95,
+  "dur": 0.67,
+  "line": "rasqué.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up, shake"
+ },
+ {
+  "n": 66,
+  "id": "66_probe",
+  "t": 95.67,
+  "dur": 0.7,
+  "line": "Probé otra vez.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 17 %"
+ },
+ {
+  "n": 67,
+  "id": "67_clic",
+  "t": 96.37,
+  "dur": 0.4,
+  "line": "Clic.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up, shake"
+ },
+ {
+  "n": 68,
+  "id": "68_rodo",
+  "t": 96.77,
+  "dur": 1.7,
+  "line": "Algo rodó por dentro del muro.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 16 %, shake"
+ },
+ {
+  "n": 69,
+  "id": "69_abrio",
+  "t": 98.47,
+  "dur": 2.1,
+  "line": "Y el portón enorme se abrió solo,",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 70,
+  "id": "70_fondo",
+  "t": 100.57,
+  "dur": 1.77,
+  "line": "despacio, hasta el fondo.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 26 %"
+ },
+ {
+  "n": 71,
+  "id": "71_nadiedijo",
+  "t": 102.33,
+  "dur": 1.03,
+  "line": "Nadie dijo nada.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 72,
+  "id": "72_mirandome",
+  "t": 103.37,
+  "dur": 2.8,
+  "line": "Todo el pueblo estaba ahí, empapado, mirándome.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 73,
+  "id": "73_quito",
+  "t": 106.17,
+  "dur": 2.2,
+  "line": "Entonces Bruno se quitó su casco gigante.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 74,
+  "id": "74_puso",
+  "t": 108.37,
+  "dur": 1.9,
+  "line": "Y me lo puso encima de mi sombrerito.",
+  "look": "RAIN_OVERCAST",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 75,
+  "id": "75_ahora",
+  "t": 110.27,
+  "dur": 2.97,
+  "line": "Ahora, en cada tormenta, el portón lo abro yo.",
+  "look": "DAY_SUN",
+  "set": "fireCourtyard",
+  "camera": "medium, whip-in, push-in 48 %"
+ },
+ {
+  "n": 76,
+  "id": "76_paraguas",
+  "t": 113.23,
+  "dur": 1.5,
+  "line": "Bruno me sostiene el paraguas.",
+  "look": "DAY_SUN",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 77,
+  "id": "77_todavia",
+  "t": 114.73,
+  "dur": 1.7,
+  "line": "Bruno todavía me llama Taza.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 78,
+  "id": "78_chocolate",
+  "t": 116.43,
+  "dur": 3,
+  "line": "Pero ahora me la llena de chocolate.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ }
+]

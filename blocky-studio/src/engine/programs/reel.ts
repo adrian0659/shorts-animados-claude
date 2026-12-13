@@ -80,7 +80,8 @@ const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST
     const built = vfx.get(v.type)(v as Record<string, any>, seed + k * 101);
     scene.add(built.object);
     const q = v as Record<string, any>;   // "follow": index of the actor this effect travels with, "lag": frames it trails behind
-    return { ...built, follow: typeof q.follow === "number" ? (q.follow as number) : -1, lag: (q.lag as number) ?? 0 };
+    // "from" / "until": local frames between which the effect is shown (any effect type)
+    return { ...built, follow: typeof q.follow === "number" ? (q.follow as number) : -1, lag: (q.lag as number) ?? 0, from: q.from as number | undefined, until: q.until as number | undefined };
   });
   const crowds = (spec.crowds ?? []).map((c, k) => {
     const built = buildCrowd({ ...c, seed: c.seed ?? seed + k });
@@ -114,6 +115,7 @@ const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST
         v.object.position.set(x - who.a.pos[0], 0, z - who.a.pos[1]);
       }
       v.update(local, camera);
+      if (v.from !== undefined || v.until !== undefined) v.object.visible = (v.from === undefined || local >= v.from) && (v.until === undefined || local < v.until);
     }
     for (const v of setFx) v.update(local, camera);
   };

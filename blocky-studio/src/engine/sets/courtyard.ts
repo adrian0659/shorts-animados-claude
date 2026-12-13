@@ -8,12 +8,12 @@ import { vfx, type Vfx } from "../vfx";
 export type CourtyardParams = {
   stone: string; stoneDark: string; mortar: string; floor: string; floorDark: string;
   carpet: string | null; carpetTrim: string; banner: string; emblem: string; roof: string;
-  wallZ: number; wallHeight: number; width: number; torches: boolean;
+  wallZ: number; wallHeight: number; width: number; torches: boolean; bars: boolean;
 };
 export const FIRE_COURTYARD: CourtyardParams = {
   stone: "#8a5a50", stoneDark: "#5a3430", mortar: "#2a1614", floor: "#9a7a6a", floorDark: "#6e5448",
   carpet: "#b01c1c", carpetTrim: "#e8b040", banner: "#b01c1c", emblem: "#f2e2c0", roof: "#6a2622",
-  wallZ: -22, wallHeight: 20, width: 70, torches: true,
+  wallZ: -22, wallHeight: 20, width: 70, torches: true, bars: true,
 };
 export const WATER_COURTYARD: CourtyardParams = {
   ...FIRE_COURTYARD, stone: "#d8d2cc", stoneDark: "#aaa49e", mortar: "#6e6a68", floor: "#d0ccc6", floorDark: "#a8a49e",
@@ -46,8 +46,8 @@ export const buildCourtyard = (scene: THREE.Scene, p: CourtyardParams, seed: num
   passage.position.set(0, gh / 2, z - 2.9);
   scene.add(passage);
   const bars = new THREE.MeshStandardMaterial({ color: "#1a1614", roughness: 0.5, metalness: 0.6 });
-  for (let k = -3; k <= 3; k++) { const b = new THREE.Mesh(new THREE.BoxGeometry(0.25, gh, 0.25), bars); b.position.set(k * 1.25, gh / 2, z - 1.2); scene.add(b); }
-  for (let k = 1; k <= 4; k++) { const b = new THREE.Mesh(new THREE.BoxGeometry(gw, 0.25, 0.25), bars); b.position.set(0, k * 2.4, z - 1.2); scene.add(b); }
+  if (p.bars) for (let k = -3; k <= 3; k++) { const b = new THREE.Mesh(new THREE.BoxGeometry(0.25, gh, 0.25), bars); b.position.set(k * 1.25, gh / 2, z - 1.2); scene.add(b); }
+  if (p.bars) for (let k = 1; k <= 4; k++) { const b = new THREE.Mesh(new THREE.BoxGeometry(gw, 0.25, 0.25), bars); b.position.set(0, k * 2.4, z - 1.2); scene.add(b); }
   // battlements
   const merlon = new THREE.BoxGeometry(2.4, 2.2, 3.4);
   for (let x = -W / 2 + 1.5; x < W / 2; x += 4.8) { const m = new THREE.Mesh(merlon, back); m.position.set(x, H + 1.1, z - 1.5); scene.add(shadow(m)); }
