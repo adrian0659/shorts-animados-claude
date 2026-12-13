@@ -304,7 +304,7 @@ S("mirandome", 341, "courtS", [A("lola", -3, -9, 160, "blank", talk=False), A("t
 S("quito", 348, "courtS", [A("brunoSin", 0, -14, 160, "dotSmile", faces=[(353, "happyArcs")], talk=False)], med(0, -14, side=-3, dist=11, h=4.8, ty=4.6, push=0.18),
   vfx=[*OPEN(), GIANT(0, -14, keys=[{"f": 0, "pos": [0, 0, 0]}, {"f": L(351), "pos": [0, 0, 0]}, {"f": L(354), "pos": [0, 1.4, 0], "ease": "out"}])], sfx=[P("whoosh_quick", 351)])
 S("puso", 355, "courtS", [A("nicoCasco", 0, -14, 10, "blank", faces=[(358, "bigHappy")], talk=False)], cam([0, 5.4, -14], [1.2, 5.6, -6], push=0.05), vfx=OPEN(),
-  crowds=[crowd([-12, -24, 12, -17], 40, "water", 0, 0.8, 26, mood="cheer")], sound="hit", sfx=[P("crowd_cheer", at=L(358), dur="shot", gain=0), P("pop_b", 358)])
+  crowds=[crowd([-12, -24, 12, -17], 40, "water", 0, 0.8, 26, mood="cheer")], sound="hit", sfx=[P("crowd_cheer", at=L(358), dur=3.5, gain=0), P("pop_b", 358)])
 
 # ================================================================ J. coda (363-388)
 UMB = lambda x, z: props(dict(shape="cyl", pos=[x, 4.2, z], size=[0.06, 5.6], color="#2a2420"), dict(shape="cyl", pos=[x, 7.2, z], size=[0.3, 0.75, 2.8], color="#1fa3a8"), dict(shape="cyl", pos=[x, 7.0, z], size=[2.8, 0.12], color="#e0a020"))
