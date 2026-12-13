@@ -90,3 +90,5 @@ Earlier:
 
 - **Scenes are too still / frames too empty** (first two tests): push-ins of 15-25 %, crowds and effects in every shot. Camera rose from 48 to 78 and detail from 50-56 to 75 on rain-liars. Now the default in the story helpers (`projects/rain-liars/make_story.py`).
 - **Pauses too long:** `scripts/tighten_pauses.py` shortens them in the recording.
+
+- Preferencia del canal (2026-12-13): los guiones deben durar 1 minuto, unas 185-200 palabras (la voz del usuario va a ~198 ppm) y abrir con «En este pueblo, …». El script_check marcará palabras y frases como CHECK porque compara con muestras de 2+ min; es esperado.
