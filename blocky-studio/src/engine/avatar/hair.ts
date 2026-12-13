@@ -82,7 +82,7 @@ export const buildHair = (style: HairStyle, color: string) => {
 };
 
 // Hats worn on top of the hair (cast.json "hat"): one or a list, each with an optional lift (studs) and sideways tilt.
-export type HatStyle = "tiny" | "chef" | "fireHelmet" | "giantHelmet";
+export type HatStyle = "tiny" | "top" | "chef" | "fireHelmet" | "giantHelmet";
 export const buildHat = (style: HatStyle, color: string, color2: string | undefined, lift: number, tilt: number) => {
   const grp = new THREE.Group();
   const mat = new THREE.MeshStandardMaterial({ color, roughness: 0.6 });
@@ -95,6 +95,13 @@ export const buildHat = (style: HatStyle, color: string, color2: string | undefi
       add(grp, cyl(0.24, 0.25, 0.38), mat, [0, 1.5, 0]);
       add(grp, cyl(0.258, 0.258, 0.1), mat2, [0, 1.38, 0]);
       break;
+    case "top": { // a tall, shiny full-size top hat (gold catches the light)
+      const shiny = new THREE.MeshStandardMaterial({ color, roughness: 0.22, metalness: 0.55, emissive: color, emissiveIntensity: 0.12 });
+      add(grp, cyl(0.92, 0.92, 0.08, 28), shiny, [0, 1.1, 0]);
+      add(grp, cyl(0.6, 0.62, 1.0, 24), shiny, [0, 1.62, 0]);
+      add(grp, cyl(0.625, 0.635, 0.2, 24), mat2, [0, 1.26, 0]);
+      break;
+    }
     case "chef": // a tall puffy baker's hat
       add(grp, cyl(0.68, 0.68, 0.3), mat, [0, 1.02, 0]);
       add(grp, new THREE.SphereGeometry(0.6, 16, 10), mat, [0, 1.5, 0], [0, 0, 0], [1.08, 0.72, 1.08]);

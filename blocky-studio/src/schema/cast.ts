@@ -12,7 +12,7 @@ const torso = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("coat"), color: hex, trim: hex }).strict(),
 ]);
 
-export const HAT_STYLES = ["tiny", "chef", "fireHelmet", "giantHelmet"] as const;
+export const HAT_STYLES = ["tiny", "top", "chef", "fireHelmet", "giantHelmet"] as const;
 const hatDef = z.object({ style: z.enum(HAT_STYLES), color: hex, color2: hex.optional(), lift: z.number().optional(), tilt: z.number().optional() }).strict();
 
 export const characterDef = z.object({
