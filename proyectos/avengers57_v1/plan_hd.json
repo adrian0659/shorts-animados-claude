@@ -1,0 +1,264 @@
+{
+ "salida": "salida/vision_martillo_hd.mp4",
+ "voz": "voz.mp3",
+ "tomas": [
+  {
+   "texto": "¿Sabías que Visión pudo levantar el martillo de Thor sin siquiera hacer un esfuerzo?",
+   "impacto": true,
+   "vinetas": [
+    {
+     "clip": "clips_hd/c_pelea_ultron_20.00_0.55.mp4",
+     "desde": 0,
+     "peso": 1.4
+    },
+    {
+     "clip": "clips_hd/c_pelea_ultron_23.40_0.42.mp4",
+     "desde": 0,
+     "peso": 1.8
+    },
+    {
+     "clip": "clips_hd/c_pelea_ultron_26.00_0.42.mp4",
+     "desde": 0,
+     "peso": 1.7
+    }
+   ]
+  },
+  {
+   "texto": "Esto ocurrió en Avengers era de Ultron, cuando los vengadores estaban intentando levantar el Mjolnir para demostrar quién era digno de utilizarlo.",
+   "vinetas": [
+    {
+     "clip": "clips_hd/c_fiesta_6.00_0.5.mp4",
+     "desde": 0,
+     "peso": 2.5
+    },
+    {
+     "clip": "clips_hd/c_fiesta_48.00_0.5.mp4",
+     "desde": 0,
+     "peso": 3
+    },
+    {
+     "clip": "clips_hd/c_fiesta_60.00_0.55.mp4",
+     "desde": 0,
+     "peso": 3
+    }
+   ]
+  },
+  {
+   "texto": "Pero cuando Visión tomó el martillo, ocurrió algo que dejó a todos sorprendidos.",
+   "vinetas": [
+    {
+     "clip": "clips_hd/c_vision_martillo_39.90_0.55.mp4",
+     "desde": 0,
+     "peso": 2.6
+    },
+    {
+     "clip": "clips_hd/c_vision_martillo_45.80_0.62.mp4",
+     "desde": 0,
+     "peso": 2.6
+    }
+   ]
+  },
+  {
+   "texto": "Lo levantó como si no pesara absolutamente nada.",
+   "vinetas": [
+    {
+     "clip": "clips_hd/c_vision_martillo_36.50_0.45.mp4",
+     "desde": 0,
+     "peso": 1.6
+    },
+    {
+     "clip": "clips_hd/c_vision_martillo_38.20_0.55.mp4",
+     "desde": 0,
+     "peso": 1.5
+    }
+   ]
+  },
+  {
+   "texto": "Y aquí viene lo interesante.",
+   "impacto": true,
+   "img": "paginas_hd/00.jpg",
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "En los cómics, Visión también tiene un origen bastante peculiar.",
+   "vinetas": [
+    {
+     "img": "paginas_hd/01.jpg",
+     "caja_rel": [
+      0.05,
+      0.3,
+      0.97,
+      0.88
+     ],
+     "peso": 1,
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Fue creado por Ultron para destruir a los vengadores,",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas_hd/11.jpg",
+     "caja_rel": [
+      0.0,
+      0.66,
+      0.6,
+      0.98
+     ],
+     "peso": 1,
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "pero terminó traicionando a su propio creador",
+   "vinetas": [
+    {
+     "img": "paginas_hd/16.jpg",
+     "caja_rel": [
+      0.05,
+      0.66,
+      0.95,
+      0.93
+     ],
+     "peso": 1,
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas_hd/18.jpg",
+     "caja_rel": [
+      0.04,
+      0.3,
+      0.33,
+      0.6
+     ],
+     "peso": 1,
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "y uniéndose al equipo.",
+   "vinetas": [
+    {
+     "img": "paginas_hd/18.jpg",
+     "caja_rel": [
+      0.04,
+      0.6,
+      0.54,
+      0.92
+     ],
+     "peso": 1,
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Su primera aparición fue en The Avengers número 57, publicado en 1968.",
+   "img": "paginas_hd/00.jpg",
+   "mov": "zoom_out",
+   "encaje": "ajustar"
+  },
+  {
+   "texto": "Pero ¿por qué pudo levantar el martillo?",
+   "vinetas": [
+    {
+     "clip": "clips_hd/c_fiesta_81.50_0.62.mp4",
+     "desde": 0,
+     "peso": 1
+    }
+   ]
+  },
+  {
+   "texto": "La película nunca explica completamente el mecanismo.",
+   "vinetas": [
+    {
+     "clip": "clips_hd/c_fiesta_101.00_0.45.mp4",
+     "desde": 0,
+     "peso": 1.75
+    },
+    {
+     "clip": "clips_hd/c_fiesta_103.35_0.42.mp4",
+     "desde": 0,
+     "peso": 1.67
+    }
+   ]
+  },
+  {
+   "texto": "Una teoría es que, al ser un ser sintético, Visión no estaba sujeto al encantamiento de la misma manera que los demás.",
+   "vinetas": [
+    {
+     "img": "paginas_hd/08bk.jpg",
+     "caja_rel": [
+      0.03,
+      0.5,
+      0.98,
+      0.77
+     ],
+     "peso": 1,
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas_hd/08bk.jpg",
+     "caja_rel": [
+      0.03,
+      0.77,
+      0.6,
+      0.98
+     ],
+     "peso": 1,
+     "mov": "zoom_in"
+    },
+    {
+     "clip": "clips_hd/c_vision_martillo_2.50_0.5.mp4",
+     "desde": 0,
+     "peso": 1.1
+    }
+   ]
+  },
+  {
+   "texto": "Sin embargo, el director Joss Whedon explicó que utilizó ese momento para demostrar rápidamente que Visión era alguien en quien los vengadores podían confiar.",
+   "vinetas": [
+    {
+     "clip": "clips_hd/c_vision_martillo_28.00_0.45.mp4",
+     "desde": 0,
+     "peso": 2
+    },
+    {
+     "clip": "clips_hd/c_vision_martillo_30.00_0.42.mp4",
+     "desde": 0,
+     "peso": 5.5
+    },
+    {
+     "img": "paginas_hd/16.jpg",
+     "caja_rel": [
+      0.52,
+      0.02,
+      0.97,
+      0.38
+     ],
+     "peso": 1.7,
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Y lo más curioso es que Thor ni siquiera se molestó cuando lo vio levantar su martillo.",
+   "vinetas": [
+    {
+     "clip": "clips_hd/c_vision_martillo_43.60_0.38.mp4",
+     "desde": 0,
+     "peso": 2.1
+    },
+    {
+     "clip": "clips_hd/c_vision_martillo_50.20_0.6.mp4",
+     "desde": 0,
+     "peso": 3.0
+    }
+   ]
+  }
+ ]
+}
