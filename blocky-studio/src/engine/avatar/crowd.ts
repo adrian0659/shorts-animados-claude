@@ -20,6 +20,7 @@ export const MOODS: Record<string, string[]> = {
   panic: ["scream", "worried", "hollowShock", "nervous", "scream"],
   cheer: ["bigHappy", "laugh", "happyArcs", "bigHappy"],
   stunned: ["blank", "hollowShock", "blank", "worried"],
+  angry: ["angryTalk", "grittedAngry", "angryFrown", "angryTalk"],
 };
 
 export type CrowdSpec = {

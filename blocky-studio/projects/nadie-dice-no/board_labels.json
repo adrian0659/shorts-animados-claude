@@ -1,0 +1,412 @@
+[
+ {
+  "n": 1,
+  "id": "01_pueblo",
+  "t": 0,
+  "dur": 0.93,
+  "line": "En este pueblo,",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, whip-in, push-in 33 %"
+ },
+ {
+  "n": 2,
+  "id": "02_nadie",
+  "t": 0.93,
+  "dur": 1.47,
+  "line": "nadie puede decir no.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 23 %"
+ },
+ {
+  "n": 3,
+  "id": "03_pide",
+  "t": 2.4,
+  "dur": 1.23,
+  "line": "Si alguien te pide algo,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 4,
+  "id": "04_boca",
+  "t": 3.63,
+  "dur": 1.17,
+  "line": "tu boca dice que sí.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 5,
+  "id": "05_hermana",
+  "t": 4.8,
+  "dur": 2.03,
+  "line": "Verás, si tu hermana te pide tu postre,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 6,
+  "id": "06_das",
+  "t": 6.83,
+  "dur": 0.63,
+  "line": "se lo das.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 7,
+  "id": "07_beto",
+  "t": 7.47,
+  "dur": 1.13,
+  "line": "Pero yo, Beto,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 42 %"
+ },
+ {
+  "n": 8,
+  "id": "08_unico",
+  "t": 8.6,
+  "dur": 2.17,
+  "line": "soy el único que no puede decir que sí.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 9,
+  "id": "09_pastel",
+  "t": 10.77,
+  "dur": 0.7,
+  "line": "Me ofrecen pastel",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 10,
+  "id": "10_digono",
+  "t": 11.47,
+  "dur": 1.03,
+  "line": "y digo que no.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 11,
+  "id": "11_roto",
+  "t": 12.5,
+  "dur": 1.93,
+  "line": "Mi hermana Ana dice que estoy roto.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 4 %"
+ },
+ {
+  "n": 12,
+  "id": "12_entrada",
+  "t": 14.43,
+  "dur": 0.97,
+  "line": "En la entrada del pueblo",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, whip-in, push-in 31 %"
+ },
+ {
+  "n": 13,
+  "id": "13_cartel",
+  "t": 15.4,
+  "dur": 2.33,
+  "line": "hay un cartel viejo con una palabra tachada.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 4 %"
+ },
+ {
+  "n": 14,
+  "id": "14_llego",
+  "t": 17.73,
+  "dur": 1.5,
+  "line": "Entonces llegó el señor Ramos,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, pan/whip"
+ },
+ {
+  "n": 15,
+  "id": "15_brillante",
+  "t": 19.23,
+  "dur": 1.63,
+  "line": "con un sombrero brillante.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 4 %"
+ },
+ {
+  "n": 16,
+  "id": "16_vacas",
+  "t": 20.87,
+  "dur": 0.93,
+  "line": "\"¿Me dan sus vacas?\"",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 42 %"
+ },
+ {
+  "n": 17,
+  "id": "17_todos",
+  "t": 21.8,
+  "dur": 1.2,
+  "line": "Todos dijeron que sí.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 18,
+  "id": "18_casas",
+  "t": 23,
+  "dur": 1.03,
+  "line": "\"¿Me dan sus casas?\"",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 19,
+  "id": "19_si1",
+  "t": 24.03,
+  "dur": 0.47,
+  "line": "Sí.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 20 %"
+ },
+ {
+  "n": 20,
+  "id": "20_castillo",
+  "t": 24.5,
+  "dur": 0.97,
+  "line": "\"¿Me dan el castillo?\"",
+  "look": "DAY_SUN",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 26 %"
+ },
+ {
+  "n": 21,
+  "id": "21_si2",
+  "t": 25.47,
+  "dur": 0.6,
+  "line": "Sí.",
+  "look": "DAY_SUN",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 4 %"
+ },
+ {
+  "n": 22,
+  "id": "22_mire",
+  "t": 26.07,
+  "dur": 1.4,
+  "line": "Entonces miré el cartel.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 23,
+  "id": "23_letras",
+  "t": 27.47,
+  "dur": 2.1,
+  "line": "La palabra tachada tenía solo dos letras.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 4 %"
+ },
+ {
+  "n": 24,
+  "id": "24_N",
+  "t": 29.57,
+  "dur": 0.5,
+  "line": "N.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 25,
+  "id": "25_O",
+  "t": 30.07,
+  "dur": 0.67,
+  "line": "O.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 26,
+  "id": "26_robo",
+  "t": 30.73,
+  "dur": 2.47,
+  "line": "Alguien le robó el no al pueblo hace mucho.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 27,
+  "id": "27_ultimo",
+  "t": 33.2,
+  "dur": 2.17,
+  "line": "Y yo era el último no que quedaba.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 28,
+  "id": "28_sonrio",
+  "t": 35.37,
+  "dur": 1.07,
+  "line": "Ramos me sonrió.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, whip-in, push-in 25 %"
+ },
+ {
+  "n": 29,
+  "id": "29_pregunta",
+  "t": 36.43,
+  "dur": 1.73,
+  "line": "\"¿Y tú, niño? ¿Me das el pueblo?\"",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 30,
+  "id": "30_miraba",
+  "t": 38.17,
+  "dur": 1.37,
+  "line": "Todo el pueblo me miraba.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 31,
+  "id": "31_boca",
+  "t": 39.53,
+  "dur": 1.5,
+  "line": "Abrí la boca.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 4 %, shake"
+ },
+ {
+  "n": 32,
+  "id": "32_NO",
+  "t": 41.03,
+  "dur": 0.7,
+  "line": "No.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, shake"
+ },
+ {
+  "n": 33,
+  "id": "33_raya",
+  "t": 41.73,
+  "dur": 1.8,
+  "line": "La raya del cartel cayó al suelo.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 4 %"
+ },
+ {
+  "n": 34,
+  "id": "34_ana",
+  "t": 43.53,
+  "dur": 1.03,
+  "line": "Ana gritó que no.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 35,
+  "id": "35_alcalde",
+  "t": 44.57,
+  "dur": 1.3,
+  "line": "El alcalde gritó que no.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 36,
+  "id": "36_vacas",
+  "t": 45.87,
+  "dur": 1.73,
+  "line": "Hasta las vacas mugieron que no.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 37,
+  "id": "37_corre",
+  "t": 47.6,
+  "dur": 1.27,
+  "line": "Ramos salió corriendo,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 38,
+  "id": "38_sombrero",
+  "t": 48.87,
+  "dur": 0.87,
+  "line": "sin su sombrero.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 9 %"
+ },
+ {
+  "n": 39,
+  "id": "39_ahora",
+  "t": 49.73,
+  "dur": 2.4,
+  "line": "Ahora todos pueden decir que sí y que no.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, whip-in, push-in 33 %"
+ },
+ {
+  "n": 40,
+  "id": "40_ofrecio",
+  "t": 52.13,
+  "dur": 1.73,
+  "line": "Ayer Ana me ofreció su postre,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 41,
+  "id": "41_dijesi",
+  "t": 53.87,
+  "dur": 3.1,
+  "line": "y por primera vez dije que sí.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 4 %"
+ }
+]
