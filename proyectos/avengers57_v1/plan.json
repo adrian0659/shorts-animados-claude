@@ -3,7 +3,7 @@
  "voz": "voz.mp3",
  "tomas": [
   {
-   "texto": "¿Cómo pudo Visión levantar el martillo de Thor sin siquiera hacer un esfuerzo?",
+   "texto": "¿Sabías que Visión pudo levantar el martillo de Thor sin siquiera hacer un esfuerzo?",
    "impacto": true,
    "vinetas": [
     {
@@ -11,24 +11,24 @@
      "desde": 20.0,
      "peso": 1.4,
      "cx": 0.55,
-     "gamma": 1.25,
-     "sat": 1.12
+     "gamma": 1.5,
+     "sat": 1.15
     },
     {
      "clip": "clips/c_pelea_ultron.mp4",
      "desde": 23.4,
      "peso": 1.8,
      "cx": 0.42,
-     "gamma": 1.25,
-     "sat": 1.12
+     "gamma": 1.5,
+     "sat": 1.15
     },
     {
      "clip": "clips/c_pelea_ultron.mp4",
      "desde": 26.0,
      "peso": 1.7,
      "cx": 0.42,
-     "gamma": 1.25,
-     "sat": 1.12
+     "gamma": 1.5,
+     "sat": 1.15
     }
    ]
   },
@@ -40,24 +40,24 @@
      "desde": 6.0,
      "peso": 2.5,
      "cx": 0.5,
-     "gamma": 1.25,
-     "sat": 1.12
+     "gamma": 1.5,
+     "sat": 1.15
     },
     {
      "clip": "clips/c_fiesta.mp4",
      "desde": 48.0,
      "peso": 3,
      "cx": 0.5,
-     "gamma": 1.25,
-     "sat": 1.12
+     "gamma": 1.5,
+     "sat": 1.15
     },
     {
      "clip": "clips/c_fiesta.mp4",
      "desde": 60.0,
      "peso": 3,
      "cx": 0.55,
-     "gamma": 1.25,
-     "sat": 1.12
+     "gamma": 1.5,
+     "sat": 1.15
     }
    ]
   },
@@ -69,16 +69,16 @@
      "desde": 39.9,
      "peso": 2.6,
      "cx": 0.55,
-     "gamma": 1.25,
-     "sat": 1.12
+     "gamma": 1.5,
+     "sat": 1.15
     },
     {
      "clip": "clips/c_vision_martillo.mp4",
      "desde": 45.8,
      "peso": 2.6,
      "cx": 0.62,
-     "gamma": 1.25,
-     "sat": 1.12
+     "gamma": 1.5,
+     "sat": 1.15
     }
    ]
   },
@@ -90,16 +90,16 @@
      "desde": 36.5,
      "peso": 1.6,
      "cx": 0.45,
-     "gamma": 1.25,
-     "sat": 1.12
+     "gamma": 1.5,
+     "sat": 1.15
     },
     {
      "clip": "clips/c_vision_martillo.mp4",
      "desde": 38.2,
      "peso": 1.5,
      "cx": 0.55,
-     "gamma": 1.25,
-     "sat": 1.12
+     "gamma": 1.5,
+     "sat": 1.15
     }
    ]
   },
@@ -200,8 +200,8 @@
      "desde": 81.5,
      "peso": 1,
      "cx": 0.62,
-     "gamma": 1.25,
-     "sat": 1.12
+     "gamma": 1.5,
+     "sat": 1.15
     }
    ]
   },
@@ -213,16 +213,16 @@
      "desde": 101.0,
      "peso": 1.75,
      "cx": 0.45,
-     "gamma": 1.25,
-     "sat": 1.12
+     "gamma": 1.5,
+     "sat": 1.15
     },
     {
      "clip": "clips/c_fiesta.mp4",
      "desde": 103.35,
      "peso": 1.67,
      "cx": 0.42,
-     "gamma": 1.25,
-     "sat": 1.12
+     "gamma": 1.5,
+     "sat": 1.15
     }
    ]
   },
@@ -256,29 +256,29 @@
      "desde": 2.5,
      "peso": 1.1,
      "cx": 0.5,
-     "gamma": 1.25,
-     "sat": 1.12
+     "gamma": 1.5,
+     "sat": 1.15
     }
    ]
   },
   {
-   "texto": "Sin embargo, el director Josh Whedon explicó que utilizó ese momento para demostrar rápidamente que Visión era alguien en quien los vengadores podían confiar.",
+   "texto": "Sin embargo, el director Joss Whedon explicó que utilizó ese momento para demostrar rápidamente que Visión era alguien en quien los vengadores podían confiar.",
    "vinetas": [
     {
      "clip": "clips/c_vision_martillo.mp4",
      "desde": 28.0,
      "peso": 2,
      "cx": 0.45,
-     "gamma": 1.25,
-     "sat": 1.12
+     "gamma": 1.5,
+     "sat": 1.15
     },
     {
      "clip": "clips/c_vision_martillo.mp4",
      "desde": 30.0,
      "peso": 5.5,
      "cx": 0.42,
-     "gamma": 1.25,
-     "sat": 1.12
+     "gamma": 1.5,
+     "sat": 1.15
     },
     {
      "img": "paginas_hd/16.jpg",
@@ -301,16 +301,16 @@
      "desde": 43.6,
      "peso": 2.1,
      "cx": 0.38,
-     "gamma": 1.25,
-     "sat": 1.12
+     "gamma": 1.5,
+     "sat": 1.15
     },
     {
      "clip": "clips/c_vision_martillo.mp4",
      "desde": 50.2,
      "peso": 3.0,
      "cx": 0.6,
-     "gamma": 1.25,
-     "sat": 1.12
+     "gamma": 1.5,
+     "sat": 1.15
     }
    ]
   }
