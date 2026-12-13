@@ -270,5 +270,23 @@
   "seconds": 0.77,
   "what": "transition sound",
   "where": "transitions and cuts to a new place or time"
+ },
+ "horn": {
+  "title": "Medieval alarm horn, one long loud brass blast, distant echo off stone walls",
+  "creator": "generated with ElevenLabs Sound Effects (eleven_text_to_sound_v3) on the user's account",
+  "license": "per the user's ElevenLabs plan terms",
+  "source": "ElevenLabs"
+ },
+ "anvil": {
+  "title": "Heavy hammer striking an iron lock, single sharp metallic clang, close-mic",
+  "creator": "generated with ElevenLabs Sound Effects (eleven_text_to_sound_v3) on the user's account",
+  "license": "per the user's ElevenLabs plan terms",
+  "source": "ElevenLabs"
+ },
+ "chains": {
+  "title": "Heavy iron portcullis slowly rising, rattling chains and creaking winch",
+  "creator": "generated with ElevenLabs Sound Effects (eleven_text_to_sound_v3) on the user's account",
+  "license": "per the user's ElevenLabs plan terms",
+  "source": "ElevenLabs"
  }
 }

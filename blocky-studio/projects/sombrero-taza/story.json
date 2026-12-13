@@ -4187,6 +4187,11 @@
    ],
    "sfx": [
     {
+     "type": "horn",
+     "gain": -2,
+     "at": 15
+    },
+    {
      "type": "riser",
      "at": 87,
      "lead": 1.84
@@ -13060,6 +13065,11 @@
      "at": 0
     },
     {
+     "type": "horn",
+     "gain": 2,
+     "at": 8
+    },
+    {
      "type": "rain_heavy",
      "at": 0,
      "dur": "shot",
@@ -16755,8 +16765,14 @@
    "sound": "hit",
    "sfx": [
     {
+     "type": "anvil",
+     "at": 0,
+     "gain": -1
+    },
+    {
      "type": "pop_c",
-     "at": 0
+     "at": 0,
+     "gain": -8
     },
     {
      "type": "rain_heavy",
@@ -17293,8 +17309,14 @@
    "sound": "hit",
    "sfx": [
     {
+     "type": "anvil",
+     "at": 0,
+     "gain": -1
+    },
+    {
      "type": "pop_b",
-     "at": 0
+     "at": 0,
+     "gain": -8
     },
     {
      "type": "rain_heavy",
@@ -17831,8 +17853,14 @@
    "sound": "hit",
    "sfx": [
     {
+     "type": "anvil",
+     "at": 0,
+     "gain": -1
+    },
+    {
      "type": "pop_c",
-     "at": 0
+     "at": 0,
+     "gain": -8
     },
     {
      "type": "rain_heavy",
@@ -33029,6 +33057,12 @@
      "lead": 2.31
     },
     {
+     "type": "chains",
+     "dur": 2.0,
+     "gain": 6,
+     "at": 30
+    },
+    {
      "type": "rain_heavy",
      "at": 0,
      "dur": "shot",
@@ -33637,6 +33671,12 @@
    ],
    "sound": "hit",
    "sfx": [
+    {
+     "type": "chains",
+     "at": 0,
+     "dur": 3.2,
+     "gain": 6
+    },
     {
      "type": "rain_heavy",
      "at": 0,
@@ -36634,6 +36674,12 @@
     },
     {
      "type": "click",
+     "at": 69
+    },
+    {
+     "type": "chains",
+     "dur": 2.0,
+     "gain": 2,
      "at": 69
     }
    ]

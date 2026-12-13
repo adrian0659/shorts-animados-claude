@@ -192,7 +192,7 @@ S("velas", 41, "kitchen", [A("tomas", -5.5, -3, 40, "angryTalk", faces=[(45, "sm
   sfx=[P("hiss", 45, gain=-3)])
 S("regla", 47, "plaza", [A("herrero", 0, 0, 0, "angryTalk", clips=[("pointUp", 50)])], med(0, 0, push=0.25, whip=-8), crowds=[crowd([-14, -20, 14, -6], 30, "fire", 0, 0, 5)], sound="whoosh", sfx=[P("click", 50)])
 S("cuerno", 52, "court", [], cam([0, 21, -22], [4, 4, 4], push=0.2), vfx=[*GATE(), HORN],
-  sfx=[P("riser", at=L(58), lead=1.84)])
+  sfx=[P("horn", 55, gain=-2), P("riser", at=L(58), lead=1.84)])
 S("corren", 58, "street", [A("nicoSin", 2, -2, None, "worried", clips=[("runLeaning", -900)], to=[2, -20], talk=False)], track([2, 4.2, -4], [4, 5, 9], [0, 0, -18]), crowds=RUNNERS(6, "worried"), sound="whoosh",
   sfx=[P("crowd_panic", at=0, dur="shot", gain=-6)])
 
@@ -231,7 +231,7 @@ S("nunca", 166, "memory", [A("nico", -4, -3, 15, "worried", faces=[(168, "nervou
 # ================================================================ E. the storm (170-194)
 S("tormenta", 170, "streetS", [], wide(0, -16, side=6, dist=34, h=11, ty=7, push=0.25, shake=RUMBLE(0, 40)), crowds=TOWN(11, "worried", 0.7),
   sfx=[P("riser_fear", at=0, lead=7.15), P("thunder", at=2, gain=3)], sound="hit", lookOverrides={"post": {"toneMapping": "none", "exposure": 1.1, "bloom": {"strength": 0.35, "radius": 0.8, "threshold": 0.85}, "ao": {"radius": 1.2, "intensity": 1.0}, "grade": {"saturation": 0.85, "contrast": 1.05, "lift": [0, 0, 0.02], "gain": [0.95, 1.0, 1.08], "gamma": 1, "vignette": 0.15}}})
-S("sono", 175, "courtS", [], cam([0, 21, -22], [5, 3, 2], push=0.2, shake=RUMBLE(L(177), 30)), vfx=[*GATE(), HORN], sfx=[P("transition", at=0)])
+S("sono", 175, "courtS", [], cam([0, 21, -22], [5, 3, 2], push=0.2, shake=RUMBLE(L(177), 30)), vfx=[*GATE(), HORN], sfx=[P("transition", at=0), P("horn", 176, gain=2)])
 S("corrio", 178, "streetS", [A("nico", 2, -2, None, "scream", clips=[("runLeaning", -900)], to=[2, -22], talk=False)], track([2, 4.2, -4], [4.5, 5, 9], [0, 0, -20]), crowds=RUNNERS(12),
   sfx=[P("crowd_panic", at=0, dur="shot", gain=-2), P("whoosh_air", at=0)])
 S("noAbrio", 184, "courtS", [], wide(0, -18, side=5, dist=24, h=8, ty=6, push=0.22), vfx=[*GATE(), WATER_S], crowds=GATHER(13, "panic", n=34), sound="hit", sfx=[P("crowd_panic", at=0, dur="shot", gain=-4)])
@@ -245,7 +245,7 @@ S("herrero", 202, "courtS", [A("herrero", -1.5, -19.6, 150, "grittedAngry", clip
   vfx=[*GATE(), props(dict(shape="cyl", pos=[-0.7, 5.6, -19.2], size=[0.12, 2.2], color="#6a4a30"), dict(shape="box", pos=[-0.7, 6.8, -19.2], size=[1.0, 0.5, 0.5], color="#4a4a52"))], crowds=GATHER(15, "worried"), sound="whoosh")
 for k, (w, sd, ty) in enumerate([(208, 2.5, 4.4), (209, -2.5, 4.0), (210, 0.5, 4.6)]):
     S(f"bum{k + 1}", w, "courtS", [], cam([0, ty, GATE_Z + 0.5], [sd, 4.6, -16.5], push=0.06, shake=IMPACT(0, 0.9)), vfx=[*GATE(), {"type": "embers", "count": 60, "box": [2, 2, 1], "centre": [0, 4.2, GATE_Z + 1], "size": 0.12, "gain": 3, "until": 12}],
-      sound="hit", sfx=[P("pop_b" if k % 2 else "pop_c", at=0)])
+      sound="hit", sfx=[P("anvil", at=0, gain=-1), P("pop_b" if k % 2 else "pop_c", at=0, gain=-8)])
 S("nada2", 211, "courtS", [A("herrero", 0, -17.5, 20, "hollowShock")], close(0, -17.5, push=0.05), vfx=GATE())
 LOG = lambda keys: props(dict(shape="cyl", pos=[0, 2.6, -14], size=[0.6, 8], color="#6a4a30", rotX=90), dict(shape="cyl", pos=[0, 2.6, -10], size=[0.62, 0.1], color="#c8a070", rotX=90), keys=keys)
 S("tronco", 212, "courtS", [A("tomas", -2.2, -8, 180, "grittedAngry", clips=[("reachForward", -990)], talk=False), A("herrero", 2.2, -9.5, 180, "grittedAngry", clips=[("reachForward", -990)], talk=False)],
@@ -292,9 +292,9 @@ S("rodo", 321, "courtS", [], wide(0, -20, side=4, dist=20, h=6, ty=7, push=0.15,
   crowds=GATHER(20, "stunned"), sfx=[P("loading_anim", at=0, gain=-4)])
 RISE = lambda f0, f1, y0, y1: [{"f": f0, "pos": [0, y0, 0]}, {"f": f1, "pos": [0, y1, 0], "ease": "linear"}]
 S("abrio", 327, "courtS", [A("nico", 2.5, -16, 160, "blank", look=[0, -0.05], talk=False)], cam([0, 6, -22], [-3, 2.2, -4], push=0.2, rise=1),
-  vfx=[PORTCULLIS(RISE(L(331), L(334), 0, 4.5)), TINYLOCK(), WATER_S], crowds=GATHER(21, "stunned"), sfx=[P("riser_burst", at=L(334), lead=2.31)])
+  vfx=[PORTCULLIS(RISE(L(331), L(334), 0, 4.5)), TINYLOCK(), WATER_S], crowds=GATHER(21, "stunned"), sfx=[P("riser_burst", at=L(334), lead=2.31), P("chains", 331, dur=2.0, gain=6)])
 S("fondo", 334, "courtS", [A("nico", 2.5, -16, 160, "bigHappy", look=[0, -0.05], talk=False)], wide(0, -18, side=-5, dist=22, h=5, ty=7, push=0.25),
-  vfx=[PORTCULLIS(RISE(0, L(337) + 10, 4.5, 11.8)), TINYLOCK(), WATER_S, STEAM((0, 2, -26), 12, 8, "#c8d4e0", 0.35)], crowds=GATHER(22, "stunned"), sound="hit")
+  vfx=[PORTCULLIS(RISE(0, L(337) + 10, 4.5, 11.8)), TINYLOCK(), WATER_S, STEAM((0, 2, -26), 12, 8, "#c8d4e0", 0.35)], crowds=GATHER(22, "stunned"), sound="hit", sfx=[P("chains", at=0, dur=3.2, gain=6)])
 
 # ================================================================ I. after (338-362)
 OPEN = lambda: [PORTCULLIS([{"f": 0, "pos": [0, 11.8, 0]}]), TINYLOCK(), WATER_S]
@@ -310,7 +310,7 @@ S("puso", 355, "courtS", [A("nicoCasco", 0, -14, 10, "blank", faces=[(358, "bigH
 UMB = lambda x, z: props(dict(shape="cyl", pos=[x, 4.2, z], size=[0.06, 5.6], color="#2a2420"), dict(shape="cyl", pos=[x, 7.2, z], size=[0.3, 0.75, 2.8], color="#1fa3a8"), dict(shape="cyl", pos=[x, 7.0, z], size=[2.8, 0.12], color="#e0a020"))
 S("ahora", 363, "courtL", [A("nico", 3.12, -21.7, 140, "dotSmile", clips=[HELD("reachForward")], talk=False)], cam([1.5, 4.2, -20], [9, 5.2, -11], push=0.2, whip=-9),
   vfx=[PORTCULLIS([{"f": 0, "pos": [0, 0, 0]}, {"f": L(369), "pos": [0, 0, 0]}, {"f": L(371) + 15, "pos": [0, 7, 0], "ease": "out"}]), TINYLOCK(), RAIN(700)],
-  sound="whoosh", sfx=[P("transition", at=0), P("rain_light", at=0, dur="shot", gain=-6), P("click", 370)])
+  sound="whoosh", sfx=[P("transition", at=0), P("rain_light", at=0, dur="shot", gain=-6), P("click", 370), P("chains", 370, dur=2.0, gain=2)])
 S("paraguas", 372, "courtL", [A("bruno", -1.6, -14, 20, "dotSmile", clips=[("presentPlate", -990)], talk=False), A("nico", 1.4, -14, -15, "smug", faces=[(375, "dotSmile")])],
   cam([0, 5.2, -14], [1.5, 5.6, -3], push=0.15), vfx=[UMB(0.2, -13.6), RAIN(700)], sfx=[P("rain_light", at=0, dur="shot", gain=-6), P("pop_soft_in", 375)])
 CUP = lambda x, y, z: [dict(shape="cyl", pos=[x, y, z], size=[0.48, 0.06], color="#1e1c26"), dict(shape="cyl", pos=[x, y - 0.22, z], size=[0.3, 0.42, 0.32], color="#1e1c26"),
