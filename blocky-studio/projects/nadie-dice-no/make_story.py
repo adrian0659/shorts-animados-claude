@@ -114,7 +114,7 @@ def SIGN(state="old", reveal=None, x=SX, z=SZ, y=5.2, barKeys=None):
           dict(shape="box", pos=[x, y, z], size=[4.6, 2.6, 0.25], color=wood), dict(shape="box", pos=[x, y + 1.38, z], size=[4.9, 0.18, 0.35], color="#6a4a30")]
     if state == "clean": it += LETTERS(x, y, z + 0.14, "#2f7a3a")
     else:
-        it += LETTERS(x, y, z + 0.14, "#b09a78")
+        it += LETTERS(x, y, z + 0.14, "#bd9f70")
         if reveal is not None: it += LETTERS(x, y, z + 0.16, INK, appear=reveal)
     out = [props(*it)]
     if state != "clean": out.append(props(dict(shape="box", pos=[x, y, z + 0.22], size=[4.2, 0.34, 0.06], color=RED, rotZ=-12), **({"keys": barKeys} if barKeys else {})))
@@ -214,16 +214,16 @@ S("entrada", 54, "street", [], wide(2, -22, side=-4, dist=26, h=8, ty=5, push=0.
 S("cartel", 59, "street", [], cam([SX, 5.0, SZ], [SX + 1.6, 4.6, SZ + 8.5], push=0.08), vfx=SIGN(), crowds=STREETFOLK(7), sfx=[P("riser", at=L(67), lead=1.84)])
 
 # ================================================================ D. Ramos (67-93)
-RP = [{"u": 0, "pos": [1.5, -40]}, {"u": 1, "pos": [1.5, -30]}]
-S("llego", 67, "street", [A("ramos", 1.5, -40, 0, "smug", clips=[("walk", -900)], path=RP, talk=False)],
-  track([2, 4.8, -36], [3.5, 5.4, -20], [0, 0, 9]), vfx=[*SIGN(), CART(-2.5, -46, LOOT(-2.5, -46), keys=MOVE(0, 60, [0, 0, 10])), COW(5, -47, 1, keys=MOVE(0, 60, [0, 0, 10]))],
-  crowds=[crowd([-9, -26, -4, -12], 16, "water", 160, 0, 8, mood="stunned"), crowd([8, -26, 13, -12], 14, "fire", 200, 0, 9, mood="stunned")], sound="hit", sfx=[P("whoosh_short", at=0)])
+RP = [{"u": 0, "pos": [-1.5, -40]}, {"u": 1, "pos": [-1.5, -30]}]
+S("llego", 67, "street", [A("ramos", -1.5, -40, 0, "smug", clips=[("walk", -900)], path=RP, talk=False)],
+  track([-1.5, 4.6, -36], [-3.0, 5.2, -21], [0, 0, 9]), vfx=[*SIGN(), CART(-6.5, -46, LOOT(-6.5, -46), keys=MOVE(0, 60, [0, 0, 10])), COW(2, -48, 1, keys=MOVE(0, 60, [0, 0, 10]))],
+  crowds=[crowd([-13, -30, -7, -14], 16, "water", 120, 0, 8, mood="stunned"), crowd([8, -26, 13, -12], 14, "fire", 200, 0, 9, mood="stunned")], sound="hit", sfx=[P("whoosh_short", at=0)])
 S("brillante", 72, "street", [A("ramos", 0, -10, 0, "smug", faces=[(75, "bigHappy")], clips=[("handUpQuick", 74)], talk=False)], close(0, -10, side=-1.2, push=0.06),
   vfx=[{"type": "embers", "count": 40, "box": [3, 2, 1.5], "centre": [0, 6.4, -9.8], "size": 0.12, "gain": 1.6, "rise": 0.6}], crowds=STREETFOLK(10, "stunned", 0.0), sfx=[P("bell_pop", 74), P("money", 74, gain=-6)])
 S("vacas", 76, "plaza", [A("ramos", 0, -4, 0, "smug", faces=[(78, "neutralTalk")], clips=[("castUpBoth", 77)], talk=True)], med(0, -4, push=0.22, whip=-8),
   vfx=[COW(-6, -10, 1), COW(6.5, -12, -1)], crowds=SIDES(11, "stunned", 0, 22), sound="whoosh")
-S("todos", 80, "plaza", [A("alcalde", -3, 2, 160, "bigHappy", talk=[81, 83]), A("vecino1", 2.5, 2.4, 200, "bigHappy", clips=[("armsUp", 82)])],
-  cam([0, 4.4, 2], [1.0, 5.0, -8], push=0.18), vfx=[CART(0, 7, keys=MOVE(0, 40, [0, 0, 0])), COW(-4, 9, 1, keys=MOVE(0, 50, [3, 0, 0]))],
+S("todos", 80, "plaza", [A("alcalde", -2.2, 0, 15, "bigHappy", talk=[81, 83]), A("vecino1", 2.2, 0.4, -15, "bigHappy", clips=[("armsUp", 82)])],
+  med(0, 0, side=1.5, dist=12.5, push=0.18), vfx=[COW(-8, -8, 1, keys=MOVE(0, 50, [3, 0, 0]))],
   crowds=[crowd([-14, -16, 14, -4], 44, "water", 0, 0.8, 12, mood="cheer"), crowd([-14, -16, 14, -4], 26, "fire", 0, 0.8, 13, mood="cheer")], sfx=[P("crowd_cheer", at=L(82), dur=1.0, gain=-4)])
 S("casas", 84, "plaza", [A("ramos", 0, -4, 10, "smug", faces=[(86, "bigHappy")], clips=[("pointUp", 85)], talk=True)], close(0, -4, push=0.06), sfx=[P("pop_c", 85)])
 S("si1", 88, "street", [A("vecino3", -1.6, -6, 25, "bigHappy", talk=True), A("vecina2", 1.8, -6.4, -25, "bigHappy", clips=[("armsUp", 88)], talk=False)],
@@ -240,14 +240,14 @@ S("N", 105, "street", [], cam([SX - 0.95, 5.2, SZ], [SX - 0.95, 5.2, SZ + 3.4], 
 S("O", 106, "street", [], cam([SX + 0.95, 5.2, SZ], [SX + 0.95, 5.2, SZ + 3.4], push=0.04), vfx=SIGN(reveal=-5), sound="hit", sfx=[P("bell_pop", at=0)])
 S("robo", 107, "streetM", [], wide(SX, SZ, side=-3, dist=16, h=6, ty=5, push=0.2), vfx=[*SIGN(reveal=-5), props(dict(shape="box", pos=[SX, 0.02, SZ + 3], size=[7, 0.04, 4], color="#3a2e28"))],
   crowds=[crowd([-8, -40, 12, -8], 20, "water", 0, 0, 18, mood="stunned")], sfx=[P("transition", at=0), P("riser_fear", at=L(116), lead=2.0)])
-S("ultimo", 116, "street", [A("beto", SX - 1.5, SZ + 7, 180, "hollowShock", faces=[(120, "angryFrown")], look=[0, 0.02])], close(SX - 1.5, SZ + 7, side=0.8, dist=-8.0, h=4.8, push=0.06),
+S("ultimo", 116, "street", [A("beto", SX - 1.5, SZ + 7, 180, "hollowShock", faces=[(120, "angryFrown")], look=[0, 0.02])], cam([SX - 1.5, 4.7, SZ + 7], [SX - 0.6, 4.9, SZ + 1.6], push=0.04),
   vfx=SIGN(reveal=-5), sfx=[P("pop_soft_in", 120)])
 
 # ================================================================ F. the question (124-142)
 S("sonrio", 124, "plaza", [A("ramos", 0, -4, 10, "smug", faces=[(126, "bigHappy")], talk=False)], close(0, -4, side=-1.0, push=0.06, whip=-7), crowds=SIDES(19, "stunned", 0, 20), sound="whoosh")
 S("pregunta", 127, "plaza", [A("ramos", -1.8, -4, 30, "smug", clips=[("reachForward", 130)], talk=True), A("beto", 1.8, -3, -40, "worried", talk=False)],
   med(0, -3.5, side=1.5, dist=12, push=0.18), crowds=SIDES(20, "stunned", 0, 22), vfx=[CART(-8, -12, LOOT(-8, -12))])
-S("miraba", 134, "plaza", [], cam([0, 3.5, -8], [0.5, 5.5, 9], push=0.2), crowds=[crowd([-14, -16, 14, -4], 46, "water", 0, 0, 21, mood="stunned"), crowd([-14, -16, 14, -4], 30, "fire", 0, 0, 22, mood="stunned")],
+S("miraba", 134, "plaza", [], cam([0, 3.0, -10], [0.5, 8.5, 9], push=0.2), crowds=[crowd([-14, -16, 14, -4], 46, "water", 0, 0, 21, mood="stunned"), crowd([-14, -16, 14, -4], 30, "fire", 0, 0, 22, mood="stunned")],
   vfx=[COW(-9, -18, 1), COW(9, -18, -1)])
 S("boca", 139, "plaza", [A("beto", 0, -3, 0, "nervous", faces=[(141, "blank")], talk=False)], close(0, -3, side=0.6, push=0.05, shake=RUMBLE(0, 40)), crowds=SIDES(23, "stunned", 0, 14), sfx=[P("clock_tick", at=0, gain=-6)])
 S("NO", 142, "plaza", [A("beto", 0, -3, 0, "angryTalk", faces=[(142, "grittedAngry")], clips=[("castForward", 142)], talk=[142, 142])], close(0, -3, side=0.6, push=0.0, shake=IMPACT(0, 0.9)),
@@ -260,9 +260,9 @@ S("alcalde", 154, "plaza", [A("alcalde", 0, -3, 0, "angryTalk", talk=[156, 158],
 S("vacas", 159, "plaza", [], cam([0, 2.4, -4], [2.5, 3.0, 5], push=0.1), vfx=[COW(-1.5, -4, 1, keys=[{"f": 0, "pos": [0, 0, 0]}, {"f": L(162), "pos": [0, 0, 0]}, {"f": L(162) + 4, "pos": [0, 0.35, 0], "ease": "out"}, {"f": L(162) + 9, "pos": [0, 0, 0], "ease": "in"}]),
   COW(2.5, -6, -1, keys=[{"f": 0, "pos": [0, 0, 0]}, {"f": L(163), "pos": [0, 0, 0]}, {"f": L(163) + 4, "pos": [0, 0.35, 0], "ease": "out"}, {"f": L(163) + 9, "pos": [0, 0, 0], "ease": "in"}])],
   crowds=SIDES(27, "angry", 0, 16, -18, -8), sfx=[P("pop_soft", 163)])
-RUN = [{"u": 0, "pos": [0, -4]}, {"u": 1, "pos": [0, -26]}]
-S("corre", 165, "street", [A("ramosSin", 0, -4, 180, "scream", clips=[("runLeaning", -900)], path=RUN, talk=False)], track([0, 4.4, -6], [2.5, 5.2, 6], [0, 0, -14]),
-  vfx=[TOPHAT(0, -4, keys=[{"f": 0, "pos": [0, 0, 0]}, {"f": 6, "pos": [0.6, 1.8, -1.5], "rot": [30, 0, 20], "ease": "out"}, {"f": 16, "pos": [1.2, -4.6, 1.0], "rot": [90, 0, 30], "ease": "in"}])],
+RUN = [{"u": 0, "pos": [0, -28]}, {"u": 1, "pos": [0, -8]}]
+S("corre", 165, "street", [A("ramosSin", 0, -28, 0, "scream", clips=[("runLeaning", -900)], path=RUN, talk=False)], track([0, 4.4, -26], [2.0, 5.2, -12], [0, 0, 18]),
+  vfx=[TOPHAT(0, -28, keys=[{"f": 0, "pos": [0, 0, 0]}, {"f": 6, "pos": [0.6, 1.8, -1.5], "rot": [30, 0, 20], "ease": "out"}, {"f": 16, "pos": [1.2, -4.6, -3.0], "rot": [90, 0, 30], "ease": "in"}])],
   crowds=[crowd([-9, -30, -3, -6], 18, "water", 90, 0.6, 28, mood="cheer"), crowd([4, -30, 10, -6], 16, "fire", -90, 0.6, 29, mood="cheer")], sound="whoosh", sfx=[P("crowd_cheer", at=0, dur="shot", gain=-6)])
 S("sombrero", 168, "street", [], cam([1.2, 0.6, -3], [3.0, 2.2, 2.5], push=0.1), vfx=[TOPHAT(1.2, -3, y=0.05, keys=[{"f": 0, "pos": [0, 0, 0], "rot": [90, 0, 30]}])],
   crowds=STREETFOLK(30, "cheer"), sfx=[P("pop_soft", at=4)])

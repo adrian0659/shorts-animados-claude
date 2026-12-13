@@ -137,7 +137,7 @@
   "line": "Entonces llegó el señor Ramos,",
   "look": "DAY_SUN",
   "set": "fireStreet",
-  "camera": "wide, pan/whip"
+  "camera": "medium, pan/whip"
  },
  {
   "n": 15,
@@ -267,7 +267,7 @@
   "line": "Y yo era el último no que quedaba.",
   "look": "DAY_SUN",
   "set": "fireStreet",
-  "camera": "close-up, push-in 5 %"
+  "camera": "close-up"
  },
  {
   "n": 28,
