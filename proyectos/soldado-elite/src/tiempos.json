@@ -1,0 +1,15 @@
+{
+  "fuente": "estimado (sin voz todavía)",
+  "escenas": [
+    { "id": "gancho", "inicio": 0.0, "fin": 4.6 },
+    { "id": "edad0", "inicio": 4.6, "fin": 12.0 },
+    { "id": "edad7", "inicio": 12.0, "fin": 19.8 },
+    { "id": "edad15", "inicio": 19.8, "fin": 26.2 },
+    { "id": "edad18", "inicio": 26.2, "fin": 33.4 },
+    { "id": "edad24", "inicio": 33.4, "fin": 40.0 },
+    { "id": "edad27", "inicio": 40.0, "fin": 48.4 },
+    { "id": "edad30", "inicio": 48.4, "fin": 54.8 },
+    { "id": "final", "inicio": 54.8, "fin": 60.0 }
+  ],
+  "frases": null
+}
