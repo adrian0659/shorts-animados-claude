@@ -80,3 +80,42 @@ export const buildHair = (style: HairStyle, color: string) => {
   }
   return grp;
 };
+
+// Hats worn on top of the hair (cast.json "hat"): one or a list, each with an optional lift (studs) and sideways tilt.
+export type HatStyle = "tiny" | "chef" | "fireHelmet" | "giantHelmet";
+export const buildHat = (style: HatStyle, color: string, color2: string | undefined, lift: number, tilt: number) => {
+  const grp = new THREE.Group();
+  const mat = new THREE.MeshStandardMaterial({ color, roughness: 0.6 });
+  const mat2 = new THREE.MeshStandardMaterial({ color: color2 ?? color, roughness: 0.5 });
+  const R = 0.66;
+  const cyl = (rt: number, rb: number, h: number, seg = 20) => new THREE.CylinderGeometry(rt, rb, h, seg);
+  switch (style) {
+    case "tiny": // a top hat the size of a teacup, perched on the crown
+      add(grp, cyl(0.38, 0.38, 0.06), mat, [0, 1.3, 0]);
+      add(grp, cyl(0.24, 0.25, 0.38), mat, [0, 1.5, 0]);
+      add(grp, cyl(0.258, 0.258, 0.1), mat2, [0, 1.38, 0]);
+      break;
+    case "chef": // a tall puffy baker's hat
+      add(grp, cyl(0.68, 0.68, 0.3), mat, [0, 1.02, 0]);
+      add(grp, new THREE.SphereGeometry(0.6, 16, 10), mat, [0, 1.5, 0], [0, 0, 0], [1.08, 0.72, 1.08]);
+      for (let i = 0; i < 3; i++) add(grp, new THREE.SphereGeometry(0.34, 12, 8), mat, [Math.cos(i * 2.1) * 0.32, 1.72, Math.sin(i * 2.1) * 0.32]);
+      break;
+    case "fireHelmet": { // dome with a long back brim and a front shield
+      add(grp, cap(R + 0.06, 0.62, 20), mat, [0, 0.82, 0]);
+      add(grp, cyl(R + 0.3, R + 0.36, 0.08, 24), mat, [0, 0.84, -0.12], [-0.16, 0, 0], [1, 1, 1.25]);
+      add(grp, new THREE.BoxGeometry(0.1, 0.2, 1.1), mat, [0, 1.42, -0.05]);
+      add(grp, new THREE.BoxGeometry(0.42, 0.46, 0.06), mat2, [0, 1.22, 0.66], [-0.3, 0, 0]);
+      break;
+    }
+    case "giantHelmet": { // a huge guard helmet, far too big for anyone
+      add(grp, cap(1.15, 1.05, 24), mat, [0, 0.82, 0]);
+      add(grp, cyl(1.45, 1.5, 0.12, 28), mat, [0, 0.84, 0]);
+      add(grp, cyl(1.17, 1.17, 0.22, 28), mat2, [0, 0.98, 0]);
+      add(grp, new THREE.BoxGeometry(0.22, 0.5, 1.6), mat2, [0, 1.85, 0]);
+      break;
+    }
+  }
+  grp.position.y = lift;
+  grp.rotation.z = tilt;
+  return grp;
+};

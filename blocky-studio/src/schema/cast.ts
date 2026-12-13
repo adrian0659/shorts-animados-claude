@@ -12,9 +12,13 @@ const torso = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("coat"), color: hex, trim: hex }).strict(),
 ]);
 
+export const HAT_STYLES = ["tiny", "chef", "fireHelmet", "giantHelmet"] as const;
+const hatDef = z.object({ style: z.enum(HAT_STYLES), color: hex, color2: hex.optional(), lift: z.number().optional(), tilt: z.number().optional() }).strict();
+
 export const characterDef = z.object({
   skin: hex,
   hair: z.object({ style: z.enum(HAIR_STYLES), color: hex }).strict(),
+  hat: z.union([hatDef, z.array(hatDef)]).optional(),
   outfit: z.object({
     torso,
     sleeves: z.object({ color: hex, length: z.number().min(0).max(1).optional(), cuff: hex.optional() }).strict().optional(),
@@ -23,5 +27,6 @@ export const characterDef = z.object({
 }).strict();
 
 export const castFile = z.record(z.string().regex(/^[a-z][a-zA-Z0-9_]*$/), characterDef);
+export type HatDef = z.infer<typeof hatDef>;
 export type CharacterDef = z.infer<typeof characterDef>;
 export type CastFile = z.infer<typeof castFile>;
