@@ -7,6 +7,16 @@ Remove a lesson that turned out to be wrong, and say so in the report.
 
 ## Open
 
+From "nadie-dice-no" (2026-12-13, final 68.6: measured 70.2, visual 65; first 1-minute video):
+- **Close-ups must move** (camera 53, change 2.26 vs 9.62): give every close-up a 1-1.5 stud sideways drift or arc
+  as well as the push; static board close-ups (signs) need a slow push of 10 %+.
+- **A day-only story still needs the arc** (arc 65, warmth x1.04): grade warmer from the turn on (golden afternoon
+  `LATE`), end at dusk.
+- **Per-item `appear` in a props group did not show** (the sign's dark letters never appeared): put late-appearing
+  pieces in their own props effect with `from`.
+- **No `pointUp`/`armsUp` in close-ups**: the arm crosses the face. Use `shrugOut` or `castUpBoth`.
+- **1-minute scripts: about 180 words.** The user's voice runs ~210 wpm; fewer words leave room for pauses.
+
 From "sombrero-taza" (2026-12-13, final 73.6: measured 76.0, visual 68):
 - **Storm/rain acts run cold and dark** (colour 66, arc warmth x1.05 vs x1.69). Light storm scenes warm: keep
   torches lit, warm key (`#ffd8b0`) from the camera side, hemi intensity 2.2+, exposure 1.1.
