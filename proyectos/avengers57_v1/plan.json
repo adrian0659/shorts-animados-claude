@@ -1,0 +1,318 @@
+{
+ "salida": "salida/vision_martillo.mp4",
+ "voz": "voz.mp3",
+ "tomas": [
+  {
+   "texto": "¿Cómo pudo Visión levantar el martillo de Thor sin siquiera hacer un esfuerzo?",
+   "impacto": true,
+   "vinetas": [
+    {
+     "clip": "clips/c_pelea_ultron.mp4",
+     "desde": 20.0,
+     "peso": 1.4,
+     "cx": 0.55,
+     "gamma": 1.25,
+     "sat": 1.12
+    },
+    {
+     "clip": "clips/c_pelea_ultron.mp4",
+     "desde": 23.4,
+     "peso": 1.8,
+     "cx": 0.42,
+     "gamma": 1.25,
+     "sat": 1.12
+    },
+    {
+     "clip": "clips/c_pelea_ultron.mp4",
+     "desde": 26.0,
+     "peso": 1.7,
+     "cx": 0.42,
+     "gamma": 1.25,
+     "sat": 1.12
+    }
+   ]
+  },
+  {
+   "texto": "Esto ocurrió en Avengers era de Ultron, cuando los vengadores estaban intentando levantar el Mjolnir para demostrar quién era digno de utilizarlo.",
+   "vinetas": [
+    {
+     "clip": "clips/c_fiesta.mp4",
+     "desde": 6.0,
+     "peso": 2.5,
+     "cx": 0.5,
+     "gamma": 1.25,
+     "sat": 1.12
+    },
+    {
+     "clip": "clips/c_fiesta.mp4",
+     "desde": 48.0,
+     "peso": 3,
+     "cx": 0.5,
+     "gamma": 1.25,
+     "sat": 1.12
+    },
+    {
+     "clip": "clips/c_fiesta.mp4",
+     "desde": 60.0,
+     "peso": 3,
+     "cx": 0.55,
+     "gamma": 1.25,
+     "sat": 1.12
+    }
+   ]
+  },
+  {
+   "texto": "Pero cuando Visión tomó el martillo, ocurrió algo que dejó a todos sorprendidos.",
+   "vinetas": [
+    {
+     "clip": "clips/c_vision_martillo.mp4",
+     "desde": 39.9,
+     "peso": 2.6,
+     "cx": 0.55,
+     "gamma": 1.25,
+     "sat": 1.12
+    },
+    {
+     "clip": "clips/c_vision_martillo.mp4",
+     "desde": 45.8,
+     "peso": 2.6,
+     "cx": 0.62,
+     "gamma": 1.25,
+     "sat": 1.12
+    }
+   ]
+  },
+  {
+   "texto": "Lo levantó como si no pesara absolutamente nada.",
+   "vinetas": [
+    {
+     "clip": "clips/c_vision_martillo.mp4",
+     "desde": 36.5,
+     "peso": 1.6,
+     "cx": 0.45,
+     "gamma": 1.25,
+     "sat": 1.12
+    },
+    {
+     "clip": "clips/c_vision_martillo.mp4",
+     "desde": 38.2,
+     "peso": 1.5,
+     "cx": 0.55,
+     "gamma": 1.25,
+     "sat": 1.12
+    }
+   ]
+  },
+  {
+   "texto": "Y aquí viene lo interesante.",
+   "impacto": true,
+   "img": "paginas_hd/00.jpg",
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "En los cómics, Visión también tiene un origen bastante peculiar.",
+   "vinetas": [
+    {
+     "img": "paginas_hd/01.jpg",
+     "caja_rel": [
+      0.05,
+      0.3,
+      0.97,
+      0.88
+     ],
+     "peso": 1,
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Fue creado por Ultron para destruir a los vengadores,",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas_hd/11.jpg",
+     "caja_rel": [
+      0.0,
+      0.66,
+      0.6,
+      0.98
+     ],
+     "peso": 1,
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "pero terminó traicionando a su propio creador",
+   "vinetas": [
+    {
+     "img": "paginas_hd/16.jpg",
+     "caja_rel": [
+      0.05,
+      0.66,
+      0.95,
+      0.93
+     ],
+     "peso": 1,
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas_hd/18.jpg",
+     "caja_rel": [
+      0.04,
+      0.3,
+      0.33,
+      0.6
+     ],
+     "peso": 1,
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "y uniéndose al equipo.",
+   "vinetas": [
+    {
+     "img": "paginas_hd/18.jpg",
+     "caja_rel": [
+      0.04,
+      0.6,
+      0.54,
+      0.92
+     ],
+     "peso": 1,
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Su primera aparición fue en The Avengers número 57, publicado en 1968.",
+   "img": "paginas_hd/00.jpg",
+   "mov": "zoom_out",
+   "encaje": "ajustar"
+  },
+  {
+   "texto": "Pero ¿por qué pudo levantar el martillo?",
+   "vinetas": [
+    {
+     "clip": "clips/c_fiesta.mp4",
+     "desde": 81.5,
+     "peso": 1,
+     "cx": 0.62,
+     "gamma": 1.25,
+     "sat": 1.12
+    }
+   ]
+  },
+  {
+   "texto": "La película nunca explica completamente el mecanismo.",
+   "vinetas": [
+    {
+     "clip": "clips/c_fiesta.mp4",
+     "desde": 101.0,
+     "peso": 1.75,
+     "cx": 0.45,
+     "gamma": 1.25,
+     "sat": 1.12
+    },
+    {
+     "clip": "clips/c_fiesta.mp4",
+     "desde": 103.35,
+     "peso": 1.67,
+     "cx": 0.42,
+     "gamma": 1.25,
+     "sat": 1.12
+    }
+   ]
+  },
+  {
+   "texto": "Una teoría es que, al ser un ser sintético, Visión no estaba sujeto al encantamiento de la misma manera que los demás.",
+   "vinetas": [
+    {
+     "img": "paginas_hd/08bk.jpg",
+     "caja_rel": [
+      0.03,
+      0.5,
+      0.98,
+      0.77
+     ],
+     "peso": 1,
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas_hd/08bk.jpg",
+     "caja_rel": [
+      0.03,
+      0.77,
+      0.6,
+      0.98
+     ],
+     "peso": 1,
+     "mov": "zoom_in"
+    },
+    {
+     "clip": "clips/c_vision_martillo.mp4",
+     "desde": 2.5,
+     "peso": 1.1,
+     "cx": 0.5,
+     "gamma": 1.25,
+     "sat": 1.12
+    }
+   ]
+  },
+  {
+   "texto": "Sin embargo, el director Josh Whedon explicó que utilizó ese momento para demostrar rápidamente que Visión era alguien en quien los vengadores podían confiar.",
+   "vinetas": [
+    {
+     "clip": "clips/c_vision_martillo.mp4",
+     "desde": 28.0,
+     "peso": 2,
+     "cx": 0.45,
+     "gamma": 1.25,
+     "sat": 1.12
+    },
+    {
+     "clip": "clips/c_vision_martillo.mp4",
+     "desde": 30.0,
+     "peso": 5.5,
+     "cx": 0.42,
+     "gamma": 1.25,
+     "sat": 1.12
+    },
+    {
+     "img": "paginas_hd/16.jpg",
+     "caja_rel": [
+      0.52,
+      0.02,
+      0.97,
+      0.38
+     ],
+     "peso": 1.7,
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Y lo más curioso es que Thor ni siquiera se molestó cuando lo vio levantar su martillo.",
+   "vinetas": [
+    {
+     "clip": "clips/c_vision_martillo.mp4",
+     "desde": 43.6,
+     "peso": 2.1,
+     "cx": 0.38,
+     "gamma": 1.25,
+     "sat": 1.12
+    },
+    {
+     "clip": "clips/c_vision_martillo.mp4",
+     "desde": 50.2,
+     "peso": 3.0,
+     "cx": 0.6,
+     "gamma": 1.25,
+     "sat": 1.12
+    }
+   ]
+  }
+ ]
+}

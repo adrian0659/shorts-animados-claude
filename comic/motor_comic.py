@@ -27,6 +27,10 @@ Plan (ver ejemplos/plan_ejemplo.json):
 - "mov": auto, zoom_in, zoom_out, pan_der, pan_izq, pan_abajo, pan_arriba, quieto.
 - "dur": segundos fijos (solo si no hay voz).
 - "peso" en una viñeta: cuánto tiempo recibe dentro de su frase (por defecto 1).
+- Clips de video en lugar de viñetas: {"clip": "clips/escena.mp4", "desde": 36.5}. Se reproduce desde ese
+  segundo durante lo que dure su parte de la frase, sin su audio. "cx" (0..1) elige qué parte del cuadro
+  horizontal se ve al recortarlo en vertical (0.5 = centro); "encaje": "ajustar" lo muestra entero sobre
+  un fondo desenfocado (también sirve para viñetas o páginas, p. ej. una portada). "vel" cambia la velocidad (0.8 = más lento); "gamma" (1.2 = más claro) y "sat" aclaran escenas oscuras.
 """
 import difflib
 import json
@@ -246,9 +250,81 @@ def cuadro_completo(img, caja, mov, u, t_local, impacto):
     return bg
 
 
-def cuadro(v, base, u, t_local):
+# ---------------------------------------------------------------- clips de video
+_lectores = {}
+
+
+_barras = {}
+
+
+def zona_activa(ruta):
+    """Detecta las franjas negras de cine (letterbox) del clip: devuelve 'crop=w:h:x:y' o ''."""
+    if ruta not in _barras:
+        out = subprocess.run(["ffmpeg", "-v", "info", "-ss", str(min(10.0, duracion(ruta) / 3)), "-t", "8", "-i", ruta,
+                              "-vf", "cropdetect=24:2:0", "-f", "null", "-"], capture_output=True, text=True).stderr
+        cs = re.findall(r"crop=\d+:\d+:\d+:\d+", out)
+        _barras[ruta] = (max(set(cs), key=cs.count) + ",") if cs else ""
+    return _barras[ruta]
+
+
+def _filtro_clip(v, ruta):
+    vel = v.get("vel", 1.0)
+    pre = zona_activa(ruta) + (f"setpts=PTS/{vel}," if vel != 1.0 else "")
+    if v.get("encaje") == "ajustar":
+        return (f"{pre}fps={FPS},split[a][b];[a]scale={ANCHO//8}:{ALTO//8}:force_original_aspect_ratio=increase,"
+                f"crop={ANCHO//8}:{ALTO//8},gblur=sigma=4,scale={ANCHO}:{ALTO},eq=brightness=-0.25[f];"
+                f"[b]scale={ANCHO}:{ALTO}:force_original_aspect_ratio=decrease[c];[f][c]overlay=(W-w)/2:(H-h)/2")
+    cx = v.get("cx", 0.5)
+    return (f"{pre}fps={FPS},crop='min(iw,ih*{ANCHO}/{ALTO})':ih:'(iw-ow)*{cx}':0,"
+            f"scale={ANCHO}:{ALTO}:flags=lanczos,unsharp=5:5:0.6,eq=gamma={v.get('gamma', 1.0)}:saturation={v.get('sat', 1.0)}")
+
+
+def cuadro_clip(v, base, t_local, clave):
+    """Devuelve el cuadro del clip en t_local segundos desde su inicio (lectura secuencial con ffmpeg)."""
+    ruta = os.path.join(base, v["clip"])
+    n = int(t_local * FPS + 1e-6)
+    lec = _lectores.get(clave)
+    if lec is None or lec["n"] > n:
+        if lec:
+            lec["p"].kill()
+        cmd = ["ffmpeg", "-v", "error", "-ss", f"{v.get('desde', 0) + n / FPS * v.get('vel', 1.0):.3f}", "-i", ruta,
+               "-an", "-filter_complex", _filtro_clip(v, ruta), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"]
+        lec = _lectores[clave] = {"p": subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL), "n": n, "ult": None}
+    tam = ANCHO * ALTO * 3
+    while lec["n"] <= n:
+        b = lec["p"].stdout.read(tam)
+        if len(b) < tam:  # el clip se acabó: se queda congelado en el último cuadro
+            break
+        lec["ult"] = b
+        lec["n"] += 1
+    if lec["ult"] is None:
+        return Image.new("RGB", (ANCHO, ALTO))
+    return Image.frombytes("RGB", (ANCHO, ALTO), lec["ult"])
+
+
+def cuadro_ajustado(img, caja, mov, u, t_local, impacto):
+    """La viñeta o página entera cabe en pantalla, sobre ella misma desenfocada de fondo."""
+    x0, y0, x1, y1 = caja
+    bw, bh = x1 - x0, y1 - y0
+    e = suave(u)
+    z = {"zoom_in": 1 + 0.08 * e, "zoom_out": 1.08 - 0.08 * e}.get(mov, 1.0)
+    if impacto and t_local < 0.35:
+        z *= 1 + 0.06 * (1 - t_local / 0.35)
+    k = min(ANCHO / bw, ALTO / bh) * 0.96 * z
+    fg = img.resize((int(bw * k), int(bh * k)), Image.LANCZOS, box=(x0, y0, x1, y1))
+    bg = img.resize((ANCHO // 8, ALTO // 8), Image.BILINEAR, box=(x0, y0, x1, y1))
+    bg = ImageEnhance.Brightness(bg.filter(ImageFilter.GaussianBlur(3)).resize((ANCHO, ALTO), Image.BILINEAR)).enhance(0.4)
+    bg.paste(fg, ((ANCHO - fg.width) // 2, (ALTO - fg.height) // 2))
+    return bg
+
+
+def cuadro(v, base, u, t_local, clave=None):
+    if "clip" in v:
+        return cuadro_clip(v, base, t_local, clave if clave is not None else id(v))
     ruta, caja = caja_de(v, base)
     img = pagina(ruta)
+    if v.get("encaje") == "ajustar":
+        return cuadro_ajustado(img, caja, v.get("mov", "zoom_in"), u, t_local, v.get("impacto"))
     if COMPLETO:
         bw, bh = caja[2] - caja[0], caja[3] - caja[1]
         if bw / bh > (ANCHO / ALTO) * 1.15:
@@ -287,7 +363,7 @@ def hoja_fotos(vistas, base, salida):
     fotos = []
     for v, t0, t1 in vistas:
         tw, th = (216, 384) if ALTO > ANCHO else (384, 216)
-        im = cuadro(v, base, 0.5, 1.0).resize((tw, th))
+        im = cuadro(v, base, 0.5, (t1 - t0) / 2 if "clip" in v else 1.0).resize((tw, th))
         ImageDraw.Draw(im).text((6, 6), f"{t0:.1f}s", fill="yellow")
         fotos.append(im)
     cols = 8
@@ -312,7 +388,7 @@ def render(plan, base, vistas, total, salida):
             k += 1
         v, t0, t1 = vistas[k]
         u = (t - t0) / max(0.01, t1 - t0)
-        ff.stdin.write(cuadro(v, base, u, t - t0).tobytes())
+        ff.stdin.write(cuadro(v, base, u, t - t0, k).tobytes())
         if f % (FPS * 5) == 0:
             print(f"  {t:5.1f}/{total:.1f} s")
     ff.stdin.close()
