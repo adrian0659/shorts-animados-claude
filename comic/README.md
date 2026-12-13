@@ -12,6 +12,9 @@ Además `ffmpeg`.
 
 ## Pasos
 1. **Páginas**: pon las páginas del cómic en `mi_short/paginas/` (jpg o png, lo más grandes posible).
+1b. **Restaurar (opcional)**: para escaneos viejos (papel amarillo, trama de puntos), `python3 herramientas/restaurar_comic.py MODELO paginas paginas_hd`
+   blanquea el papel, limpia y define las líneas con Real-ESRGAN Anime y deja la página al doble de tamaño (~80 s por página en CPU).
+   Requiere `pip install spandrel safetensors huggingface_hub` y el modelo `hlky/RealESRGAN_x4plus_anime_6B` de Hugging Face.
 2. **Viñetas**: `python3 comic/paneles.py mi_short/paginas/*.jpg` → fotos numeradas en `salida/paneles/`.
 3. **Guion** (40-60 s, ~150 palabras): gancho con «¿Sabías que...?» en la primera frase, la historia en
    frases cortas y un cierre fuerte. Una frase = una toma (o varias viñetas con `"vinetas"`).
