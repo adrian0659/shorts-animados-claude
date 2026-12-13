@@ -7,6 +7,18 @@ Remove a lesson that turned out to be wrong, and say so in the report.
 
 ## Open
 
+From "sombrero-taza" (2026-12-13, final 73.6: measured 76.0, visual 68):
+- **Storm/rain acts run cold and dark** (colour 66, arc warmth x1.05 vs x1.69). Light storm scenes warm: keep
+  torches lit, warm key (`#ffd8b0`) from the camera side, hemi intensity 2.2+, exposure 1.1.
+- **Rain must never be around the camera.** Place the `rain` box in front of the camera (from 0.55 to 1.6 times the
+  camera-target distance), count 600-1000, width 0.018, opacity 0.32. See `RAIN_FOR` in `projects/sombrero-taza/make_story.py`.
+- **Gate/wall shots:** put the camera between the actor and the wall so faces show, or use a profile from 7+ studs;
+  never behind the actor, never inside a crowd rectangle.
+- **Rendering on a machine without a GPU:** one browser renders on one core whatever `--concurrency` says. Render
+  in 4 parallel processes with `--frames` ranges and `--sequence` (resumable), then join with ffmpeg. Heavy rain
+  shots render about 4 times slower than day shots: give them smaller ranges.
+- **Layers that start mid-shot** need a number for `dur`, not "shot" (mix_audio crashes on a negative length).
+
 From the user's sound pack (2026-11-21):
 - **Use the user's 18 labelled sounds in every video**, as `sfx/usage.md` says: pops and clicks on appearances and changes,
   whooshes on whips, risers ending on reveals (`lead` = the riser's length), `transition` on changes of place or time,
