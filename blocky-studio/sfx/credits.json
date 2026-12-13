@@ -288,5 +288,11 @@
   "creator": "generated with ElevenLabs Sound Effects (eleven_text_to_sound_v3) on the user's account",
   "license": "per the user's ElevenLabs plan terms",
   "source": "ElevenLabs"
+ },
+ "moo": {
+  "title": "A single cow mooing loudly and firmly, short clear moo",
+  "creator": "generated with ElevenLabs Sound Effects (eleven_text_to_sound_v3) on the user's account",
+  "license": "per the user's ElevenLabs plan terms",
+  "source": "ElevenLabs"
  }
 }

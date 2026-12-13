@@ -187,7 +187,7 @@ def S(id, cue, scene, actors, camera, vfx=(), crowds=(), sound=None, sfx=(), dre
 P = lambda t, w=None, at=None, **k: {"type": t, **({"word": w} if w is not None else {}), **({"at": at} if at is not None else {}), **k}
 # ================================================================ A. the town (0-27)
 S("pueblo", 0, "plaza", [A("vecino1", -3, -2, 20, "bigHappy", look=[0, -0.05]), A("vecina2", 3, -3, -20, "happyArcs", look=[0, -0.05])],
-  wide(0, -4, side=8, dist=26, h=10, whip=-9, push=0.25), vfx=[COW(-9, -8, 1), COW(9, -10, -1)], crowds=SIDES(1, "calm", 0.2, 30, -20, -6, 20), sound="whoosh", sfx=[P("whoosh_air", at=0)])
+  wide(0, -4, side=8, dist=26, h=10, whip=-9, push=0.25), vfx=[COW(-9, -8, 1), COW(9, -10, -1)], crowds=SIDES(1, "calm", 0.2, 30, -20, -6, 20), sound="whoosh", sfx=[P("whoosh_air", at=0), P("moo", at=8, gain=-12)])
 S("nadie", 3, "street", [A("vecino3", 0, -6, 15, "neutralTalk", faces=[(6, "angryTalk")], clips=[("shrugOut", 6)], talk=True)], med(0, -6, push=0.22),
   crowds=STREETFOLK(2), sfx=[P("pop_soft_in", 6)])
 S("pide", 7, "street", [A("vecina2", -1.6, -8, 30, "neutralTalk", clips=[("reachForward", 10)], talk=True), A("panadera", 1.8, -8.4, -30, "blank", look=[-0.1, 0])],
@@ -224,7 +224,7 @@ S("vacas", 76, "plaza", [A("ramos", 0, -4, 0, "smug", faces=[(78, "neutralTalk")
   vfx=[COW(-6, -10, 1), COW(6.5, -12, -1)], crowds=SIDES(11, "stunned", 0, 22), sound="whoosh")
 S("todos", 80, "plaza", [A("alcalde", -2.2, 0, 15, "bigHappy", talk=[81, 83]), A("vecino1", 2.2, 0.4, -15, "bigHappy", clips=[("armsUp", 82)])],
   med(0, 0, side=1.5, dist=12.5, push=0.18), vfx=[COW(-8, -8, 1, keys=MOVE(0, 50, [3, 0, 0]))],
-  crowds=[crowd([-14, -16, 14, -4], 44, "water", 0, 0.8, 12, mood="cheer"), crowd([-14, -16, 14, -4], 26, "fire", 0, 0.8, 13, mood="cheer")], sfx=[P("crowd_cheer", at=L(82), dur=1.0, gain=-4)])
+  crowds=[crowd([-14, -16, 14, -4], 44, "water", 0, 0.8, 12, mood="cheer"), crowd([-14, -16, 14, -4], 26, "fire", 0, 0.8, 13, mood="cheer")], sfx=[P("crowd_cheer", at=L(82), dur=1.0, gain=-4), P("moo", at=12, gain=-10)])
 S("casas", 84, "plaza", [A("ramos", 0, -4, 10, "smug", faces=[(86, "bigHappy")], clips=[("pointUp", 85)], talk=True)], close(0, -4, push=0.06), sfx=[P("pop_c", 85)])
 S("si1", 88, "street", [A("vecino3", -1.6, -6, 25, "bigHappy", talk=True), A("vecina2", 1.8, -6.4, -25, "bigHappy", clips=[("armsUp", 88)], talk=False)],
   med(0, -6, push=0.2, whip=7), vfx=[CART(6, -14, LOOT(6, -14))], crowds=STREETFOLK(14, "cheer"), sound="whoosh", sfx=[P("pop_b", at=0)])
@@ -259,7 +259,7 @@ S("ana", 150, "plaza", [A("ana", 0, -3, 0, "angryTalk", talk=[151, 153], clips=[
 S("alcalde", 154, "plaza", [A("alcalde", 0, -3, 0, "angryTalk", talk=[156, 158], clips=[("armsUp", 156)])], close(0, -3, side=1.0, push=0.06), crowds=SIDES(26, "angry", 0, 14), sfx=[P("pop_c", at=0)])
 S("vacas", 159, "plaza", [], cam([0, 2.4, -4], [2.5, 3.0, 5], push=0.1), vfx=[COW(-1.5, -4, 1, keys=[{"f": 0, "pos": [0, 0, 0]}, {"f": L(162), "pos": [0, 0, 0]}, {"f": L(162) + 4, "pos": [0, 0.35, 0], "ease": "out"}, {"f": L(162) + 9, "pos": [0, 0, 0], "ease": "in"}]),
   COW(2.5, -6, -1, keys=[{"f": 0, "pos": [0, 0, 0]}, {"f": L(163), "pos": [0, 0, 0]}, {"f": L(163) + 4, "pos": [0, 0.35, 0], "ease": "out"}, {"f": L(163) + 9, "pos": [0, 0, 0], "ease": "in"}])],
-  crowds=SIDES(27, "angry", 0, 16, -18, -8), sfx=[P("pop_soft", 163)])
+  crowds=SIDES(27, "angry", 0, 16, -18, -8), sfx=[P("moo", 161, gain=0), P("moo", 163, gain=-4), P("pop_soft", 163)])
 RUN = [{"u": 0, "pos": [0, -28]}, {"u": 1, "pos": [0, -8]}]
 S("corre", 165, "street", [A("ramosSin", 0, -28, 0, "scream", clips=[("runLeaning", -900)], path=RUN, talk=False)], track([0, 4.4, -26], [2.0, 5.2, -12], [0, 0, 18]),
   vfx=[TOPHAT(0, -28, keys=[{"f": 0, "pos": [0, 0, 0]}, {"f": 6, "pos": [0.6, 1.8, -1.5], "rot": [30, 0, 20], "ease": "out"}, {"f": 16, "pos": [1.2, -4.6, -3.0], "rot": [90, 0, 30], "ease": "in"}])],
