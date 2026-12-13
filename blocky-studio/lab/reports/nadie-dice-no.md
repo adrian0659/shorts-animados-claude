@@ -28,3 +28,8 @@ First 1-minute video: 41 shots, 56.97 s, 193 words.
 3. Per-item `appear` inside a `props` group did not work in the reveal shot: use a separate props effect with `from`.
 4. In close-ups use `shrugOut`/`castUpBoth`, never `pointUp`/`armsUp` (the arm crosses the face).
 5. 1-minute scripts: aim for ~180 words so the user's fast voice lands nearer 188 wpm with room for pauses.
+
+## Fixed after delivery (user request)
+- The reveal letters: the real cause was `L()` being evaluated with the previous shot's cue (generator bug, also in
+  sombrero-taza). Fixed; letras, raya and vacas shots re-rendered; sounds re-mixed.
+- Ana and the mayor no longer cover their faces (`shrugOut` / `castUpBoth`).

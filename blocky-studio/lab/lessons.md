@@ -12,8 +12,10 @@ From "nadie-dice-no" (2026-12-13, final 68.6: measured 70.2, visual 65; first 1-
   as well as the push; static board close-ups (signs) need a slow push of 10 %+.
 - **A day-only story still needs the arc** (arc 65, warmth x1.04): grade warmer from the turn on (golden afternoon
   `LATE`), end at dusk.
-- **Per-item `appear` in a props group did not show** (the sign's dark letters never appeared): put late-appearing
-  pieces in their own props effect with `from`.
+- **`L(word)` inside a shot's arguments used the PREVIOUS shot's cue** (make_story helpers): Python evaluates the
+  arguments before `S()` sets `CUE`, so every word-timed effect, fall and riser landed off by one shot (the sign's
+  letters never darkened). Fixed in `projects/nadie-dice-no/make_story.py` by writing `CUE[0] = <cue>` before each
+  `S(...)`. Copy that file, not sombrero-taza's, as the starting point (sombrero-taza had the same bug).
 - **No `pointUp`/`armsUp` in close-ups**: the arm crosses the face. Use `shrugOut` or `castUpBoth`.
 - **1-minute scripts: about 180 words.** The user's voice runs ~210 wpm; fewer words leave room for pauses.
 
