@@ -1,0 +1,22 @@
+{
+  "name": "leonidas",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Leonidas out/leonidas.mp4"
+  },
+  "dependencies": {
+    "@fontsource/lilita-one": "^5.1.0",
+    "@remotion/bundler": "4.0.522",
+    "@remotion/cli": "4.0.522",
+    "@remotion/renderer": "4.0.522",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "remotion": "4.0.522",
+    "typescript": "^5.6.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "fuente": "estimado (sin voz todavía)",
+  "escenas": [
+    {
+      "id": "gancho",
+      "inicio": 0,
+      "fin": 7.1
+    },
+    {
+      "id": "edad0",
+      "inicio": 7.1,
+      "fin": 16.2
+    },
+    {
+      "id": "edad7",
+      "inicio": 16.2,
+      "fin": 29.0
+    },
+    {
+      "id": "edad20",
+      "inicio": 29.0,
+      "fin": 37.8
+    },
+    {
+      "id": "edad50",
+      "inicio": 37.8,
+      "fin": 44.9
+    },
+    {
+      "id": "edad60",
+      "inicio": 44.9,
+      "fin": 55.4
+    },
+    {
+      "id": "termopilas",
+      "inicio": 55.4,
+      "fin": 61.9
+    },
+    {
+      "id": "traicion",
+      "inicio": 61.9,
+      "fin": 71.7
+    },
+    {
+      "id": "legado",
+      "inicio": 71.7,
+      "fin": 79.5
+    },
+    {
+      "id": "final",
+      "inicio": 79.5,
+      "fin": 85.3
+    }
+  ],
+  "frases": null
+}
