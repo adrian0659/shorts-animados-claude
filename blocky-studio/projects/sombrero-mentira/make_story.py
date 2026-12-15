@@ -169,7 +169,7 @@ S("nadie", C(129), "shade", [A("tavo", -1.2, -2, 160, "worried", talk=False), A(
 BALLK = lambda f0, f1: [{"f": f0, "pos": [0, 0, 0]}, {"f": f1, "pos": [-6.5 - 0.0, 10.0, HALL_Z - 0.4 - 2], "ease": "linear"}]
 S("tarde", C(132), "late", [A("mila", 0, -2, 0, "bigHappy", clips=[("castUpBoth", 136)]), A("tavo", -2.6, -1.4, 30, "happyArcs")], med(-0.8, -2, side=3, push=0.25, whip=-8),
   vfx=[props(BALL(0.9, 0.4, -1.2))], crowds=SIDES(20, n=14), sound="whoosh", sfx=[P("transition", at=0)])
-S("pateo", C(138), "late", [A("mila", 0, -2, 180, "angryFrown", clips=[("reachForward", 138)])], cam([0, 3, -4], [7, 3.4, -1], push=0.12),
+S("pateo", C(138), "late", [A("mila", 0, -2, 180, "angryFrown", clips=[("reachForward", 138)])], cam([0, 2.8, -4], [6, 3.4, -11], push=0.12),
   vfx=[props(BALL(0, 0.4, -3.2), keys=[{"f": 0, "pos": [0, 0, 0]}, {"f": L(139), "pos": [0, 0, 0]}, {"f": L(141) + 6, "pos": [-6.5, 9.6, HALL_Z + 3.4], "ease": "linear"}])], sfx=[P("click", 139), P("whoosh_quick", 139)])
 S("ventana", C(141), "late", [], cam([-6.5, 10.6, -33.9], [-3, 8, -19], push=0.1, shake=IMPACT(L(142) + 2, 0.5)), vfx=[props(GLASS(-6.5, 10.6, -33.82), **{"until": L(142) + 2}),
   props(BALL(0, 0, 0), keys=[{"f": 0, "pos": [-3.2, 7.6, -24]}, {"f": L(142) + 2, "pos": [-6.5, 10.4, -33.6], "ease": "linear"}, {"f": L(142) + 20, "pos": [-5.5, 0.4, -29], "ease": "in"}])] + SHARDS(-6.5, 10.6, -33.82, L(142) + 2),
@@ -198,13 +198,13 @@ S("pequenos", C(234), "night", [A("tavo", -1.2, -2, 15, "worried", faces=[(240, 
 S("vela", C(243), "night", [A("alcalde", 0, -10, 70, "nervous", faces=[(247, "hollowShock")], hatBlocks=HB((0, 13)))], cam([0, 6.5, -10], [-6, 5, 2], push=0.15, shake=RUMBLE(L(247), 40, 0.4)), vfx=[WIND((0, 8, -10), 260, 60, 0.45, 2.0)],
   sfx=[P("whoosh_air", 247)])
 S("suelo", C(251), "night", [A("alcalde", 0, -10, 70, "scream", clips=[("armsUp", 251)], hatBlocks=HB((0, 13)), lift=[{"f": 0, "y": 0}, {"f": L(252), "y": 0}, {"f": L(254) + 8, "y": 5.5}], talk=False)],
-  cam([0, 3.5, -10], [-5, 2.5, 3], push=0.1), vfx=[WIND((0, 6, -10), 260, 60, 0.45, 2.0)], sfx=[P("whoosh_air", 252), P("riser", at=L(255), lead=1.84, gain=-6)])
+  cam([0, 6.5, -10], [-5, 4.5, 4], push=0.1), vfx=[WIND((0, 6, -10), 260, 60, 0.45, 2.0)], sfx=[P("whoosh_air", 252), P("riser", at=L(255), lead=1.84, gain=-6)])
 FLY = [{"u": 0, "pos": [-12, -14]}, {"u": 1, "pos": [24, -30]}]
 S("tejados", C(255), "night", [A("alcalde", 0, -14, 70, "scream", clips=[("armsUp", -990)], hatBlocks=HB((0, 13)), path=FLY, lift=[{"f": 0, "y": 12}, {"f": L(263), "y": 20, "ease": "linear"}])],
   cam([4, 16, -24], [-6, 6, 26], push=0.12), vfx=[WIND((0, 14, -16), 300, 90, 0.45, 2.0)], crowds=[crowd([-16, -14, 16, 4], 50, 180, 30, "panic")], sound="whoosh", sfx=[P("crowd_panic", at=0, dur="shot", gain=-10)])
 S("bajaramos", C(264), "night", [A("alcalde", 0, -14, 20, "scream", clips=[("armsUp", -990)], hatBlocks=HB((0, 13)), lift=[{"f": 0, "y": 16}, {"f": 60, "y": 16.8}], talk=[264, 268])],
   cam([0, 20.5, -14], [2, 21.5, -5.5], push=0.06), vfx=[WIND((0, 20, -14), 200, 40, 0.4, 2.0)])
-S("nadiecomo", C(268), "night", [], cam([0, 14, -16], [2, 3, 6], push=0.15), crowds=[crowd([-14, -8, 14, 4], 50, 180, 31, "worried")], vfx=[WIND((0, 8, -4), 200, 40, 0.35)])
+S("nadiecomo", C(268), "night", [], cam([0, 14, -16], [2, 3, 12], push=0.15), crowds=[crowd([-14, -10, 14, 0], 50, 180, 31, "worried")], vfx=[WIND((0, 8, -4), 200, 40, 0.35)])
 S("yosi", C(272), "night", [A("tavo", 0, -2, 180, "angryFrown", faces=[(274, "angryTalk")], clips=[("castUpBoth", 275)])], cam([0, 4.9, -2], [1.2, 4.4, -10], push=0.06), vfx=[WIND((0, 6, -4), 140, 30, 0.35)], sound="hit", sfx=[P("pop_b", 276)])
 # ================================================================ I. the confessions (277-310)
 AIR = lambda f0, y0, y1: [{"f": 0, "y": y0}, {"f": f0, "y": y0}, {"f": f0 + 14, "y": y1}]
@@ -220,12 +220,12 @@ S("otro", C(293), "night", [A("alcalde", 0, -14, 10, "nervous", clips=[("armsUp"
   crowds=[crowd([-14, -10, 14, 2], 40, 180, 33, "stunned")], sfx=[P("pop_c", 294)])
 S("ustedes", C(295), "night", [A("alcalde", 0, -14, 10, "scream", faces=[(298, "nervous")], clips=[("armsUp", -990)], hatBlocks=HB((0, 11)), lift=[{"f": 0, "y": 10.5}, {"f": 60, "y": 10}], talk=[295, 300])],
   cam([0, 15, -14], [1.4, 15.2, -5.5], push=0.06), sfx=[P("pop_soft", 299)])
-S("cayo", C(300), "night", [A("alcalde", -9, -16, 0, "hollowShock", faces=[(305, "eyesClosedTalk")], hatBlocks=[{"f": 0, "n": 11}] + [{"f": L(300) + 4 * k, "n": 10 - k} for k in range(9)], lift=[{"f": 0, "y": 10}, {"f": L(307), "y": 2.5}], talk=False)],
-  cam([-9, 6, -16], [-4, 4, 2], push=0.1), crowds=SIDES(34, "stunned", 16, z0=-18, z1=-4), sfx=[P("pop_soft", 301), P("pop_b", 302), P("pop_c", 303)])
-S("fuente", C(307), "night", [A("alcalde", -9, -16, 0, "hollowShock", hatBlocks=HB((0, 2)), lift=[{"f": 0, "y": 3}, {"f": L(310), "y": -0.3}])], cam([-9, 2.5, -16], [-5, 4.2, -5], push=0.1, shake=IMPACT(L(310), 0.6)),
-  vfx=[STEAM([-9, 1.8, -16], 14, 2.2, "#b8c8e0", 0.32, **{"from": L(310)})], sound="hit", sfx=[P("splash", 310), P("crowd_cheer", 310, dur=1.4, gain=-10)])
+S("cayo", C(300), "night", [A("alcalde", -6.2, -14.5, 0, "hollowShock", faces=[(305, "eyesClosedTalk")], hatBlocks=[{"f": 0, "n": 11}] + [{"f": L(300) + 4 * k, "n": 10 - k} for k in range(9)], lift=[{"f": 0, "y": 10}, {"f": L(307), "y": 2.5}], talk=False)],
+  cam([-6.2, 6, -14.5], [-1, 4.5, 2], push=0.1), crowds=[crowd([2, -26, 12, -18], 20, -60, 34, "stunned")], sfx=[P("pop_soft", 301), P("pop_b", 302), P("pop_c", 303)])
+S("fuente", C(307), "night", [A("alcalde", -6.2, -14.5, 0, "hollowShock", hatBlocks=HB((0, 2)), lift=[{"f": 0, "y": 3}, {"f": L(310), "y": -0.3}])], cam([-6.2, 3.2, -14.5], [-1.5, 5.2, -4], push=0.1, shake=IMPACT(L(310), 0.6)),
+  vfx=[STEAM([-6.2, 1.8, -14.5], 14, 2.2, "#b8c8e0", 0.32, **{"from": L(310)})], sound="hit", sfx=[P("splash", 310), P("crowd_cheer", 310, dur=1.4, gain=-10)])
 # ================================================================ J. after (311-344), the next morning
-S("empapado", C(311), "day", [A("alcaldeTaza", -9, -10.4, 0, "deadpan", faces=[(313, "worried")])], med(-9, -10.4, side=3, dist=12, push=0.2, whip=-8), vfx=[STEAM([-9, 3, -10.4], 6, 2, "#ffffff", 0.3)], crowds=SIDES(35, "cheer", 16), sound="whoosh", sfx=[P("drip", 312), P("drip", 313, gain=-4)])
+S("empapado", C(311), "day", [A("alcaldeTaza", -9, -10.4, 0, "deadpan", faces=[(313, "worried")])], med(-9, -10.4, side=3, dist=12, push=0.2, whip=-8), vfx=[STEAM([-9, 3, -10.4], 6, 2, "#ffffff", 0.3)], crowds=[crowd([-22, -28, 2, -22], 22, 0, 35, "cheer")], sound="whoosh", sfx=[P("drip", 312), P("drip", 313, gain=-4)])
 S("taza", C(313), "day", [A("alcaldeTaza", -9, -10.4, 0, "worried", look=[0, -0.05])], cam([-9, 5.4, -10.4], [-7.8, 5.6, -3.8], push=0.06), sfx=[P("pop_soft", 319), P("bell_pop", 320, gain=-4)])
 S("mio", C(321), "day", [A("tavo", -10.3, -10, 20, "smug", faces=[(326, "laugh")]), A("alcaldeTaza", -7.7, -10.4, -20, "worried")], med(-9, -10, side=2, dist=10.5, push=0.2), crowds=SIDES(36, "cheer", 14), sfx=[P("pop_c", 326)])
 S("construimos", C(331), "build", [A("tavo", -3, 12, 160, "bigHappy", clips=[("presentPlate", -990)]), A("mila", 3, 11.5, 200, "bigHappy", clips=[("presentPlate", -990)]), A("papa", 6, 13, 220, "happyArcs")],
