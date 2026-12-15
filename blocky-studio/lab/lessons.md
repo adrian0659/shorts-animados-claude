@@ -17,7 +17,7 @@ From "nadie-dice-no" (2026-12-13, final 68.6: measured 70.2, visual 65; first 1-
   letters never darkened). Fixed in `projects/nadie-dice-no/make_story.py` by writing `CUE[0] = <cue>` before each
   `S(...)`. Copy that file, not sombrero-taza's, as the starting point (sombrero-taza had the same bug).
 - **No `pointUp`/`armsUp` in close-ups**: the arm crosses the face. Use `shrugOut` or `castUpBoth`.
-- **1-minute scripts: about 180 words.** The user's voice runs ~210 wpm; fewer words leave room for pauses.
+- **The user's voice runs ~210 wpm** (target 188): ask for a slightly slower read, or keep scripts near the low end of the word range.
 
 From "sombrero-taza" (2026-12-13, final 73.6: measured 76.0, visual 68):
 - **Storm/rain acts run cold and dark** (colour 66, arc warmth x1.05 vs x1.69). Light storm scenes warm: keep
@@ -103,4 +103,4 @@ Earlier:
 - **Scenes are too still / frames too empty** (first two tests): push-ins of 15-25 %, crowds and effects in every shot. Camera rose from 48 to 78 and detail from 50-56 to 75 on rain-liars. Now the default in the story helpers (`projects/rain-liars/make_story.py`).
 - **Pauses too long:** `scripts/tighten_pauses.py` shortens them in the recording.
 
-- Preferencia del canal (2026-12-13): los guiones deben durar 1 minuto, unas 185-200 palabras (la voz del usuario va a ~198 ppm) y abrir con «En este pueblo, …». El script_check marcará palabras y frases como CHECK porque compara con muestras de 2+ min; es esperado.
+- Preferencia del canal: guiones que empiezan con «En este pueblo, …». (2026-12-15) El usuario quitó la restricción de 1 minuto: volver a la duración de las muestras, 370-435 palabras (unos 2 min).
