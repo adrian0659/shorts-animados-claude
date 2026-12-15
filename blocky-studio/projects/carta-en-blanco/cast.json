@@ -1,14 +1,198 @@
 {
-  "pip":    { "skin": "#d9a27a", "hair": { "style": "bun", "color": "#2a6f6a" },
-              "outfit": { "torso": { "kind": "plain", "color": "#f2c230" },
-                          "sleeves": { "color": "#f2c230", "cuff": "#2b3a67" }, "legs": { "color": "#2b3a67", "shoes": "#141826" } } },
-  "nana":   { "skin": "#b98562", "hair": { "style": "tufts", "color": "#e6e2da" },
-              "outfit": { "torso": { "kind": "stripes", "color": "#7a4a9a", "color2": "#e8d8f0", "bands": 6 },
-                          "sleeves": { "color": "#7a4a9a" }, "legs": { "color": "#4a3a50", "shoes": "#f2f0ee" } } },
-  "baker":  { "skin": "#f0d0b0", "hair": { "style": "beanie", "color": "#f4f2ee" },
-              "outfit": { "torso": { "kind": "plain", "color": "#f4f2ee" },
-                          "sleeves": { "color": "#f4f2ee", "length": 0.4 }, "legs": { "color": "#6a5a4a" } } },
-  "guard":  { "skin": "#8a5a3a", "hair": { "style": "spikyTop", "color": "#1c1a1a" },
-              "outfit": { "torso": { "kind": "plaid", "color": "#2a6f6a", "color2": "#143a38" },
-                          "sleeves": { "color": "#2a6f6a" }, "legs": { "color": "#2b2726" } } }
+ "ivan": {
+  "skin": "#e2b08a",
+  "hair": {
+   "style": "sidePart",
+   "color": "#2a1c14"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#3a9ee0"
+   },
+   "sleeves": {
+    "color": "#3a9ee0",
+    "cuff": "#f2efe6"
+   },
+   "legs": {
+    "color": "#2b2f40",
+    "shoes": "#f2f0ee"
+   }
+  }
+ },
+ "sofi": {
+  "skin": "#c89070",
+  "hair": {
+   "style": "bob",
+   "color": "#1c1414"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "varsity",
+    "color": "#e0508a",
+    "strip": "#f6eef2",
+    "trim": "#f6eef2"
+   },
+   "sleeves": {
+    "color": "#e0508a"
+   },
+   "legs": {
+    "color": "#3a3050",
+    "shoes": "#f2f0ee"
+   }
+  }
+ },
+ "raul": {
+  "skin": "#e2b08a",
+  "hair": {
+   "style": "spikyTop",
+   "color": "#2a1c14"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "varsity",
+    "color": "#2f6a44",
+    "strip": "#e8e2d0",
+    "trim": "#e8e2d0"
+   },
+   "sleeves": {
+    "color": "#2f6a44"
+   },
+   "legs": {
+    "color": "#3a3634",
+    "shoes": "#1a1614"
+   }
+  }
+ },
+ "paola": {
+  "skin": "#f0c8a8",
+  "hair": {
+   "style": "ponytail",
+   "color": "#8a4a1e"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "stripes",
+    "color": "#a88ae0",
+    "color2": "#f3eefb",
+    "bands": 6
+   },
+   "sleeves": {
+    "color": "#a88ae0",
+    "length": 0.4
+   },
+   "legs": {
+    "color": "#3e3550",
+    "shoes": "#f2f0ee"
+   }
+  }
+ },
+ "rita": {
+  "skin": "#d8a888",
+  "hair": {
+   "style": "bun",
+   "color": "#c8c4bc"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#4a5a7a",
+    "trim": "#e8c23a"
+   },
+   "sleeves": {
+    "color": "#4a5a7a"
+   },
+   "legs": {
+    "color": "#3a3a48",
+    "shoes": "#1a1a22"
+   }
+  }
+ },
+ "panadera": {
+  "skin": "#a8724e",
+  "hair": {
+   "style": "bun",
+   "color": "#1c1a1a"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#f2ede2"
+   },
+   "sleeves": {
+    "color": "#f2ede2"
+   },
+   "legs": {
+    "color": "#7a5a3e",
+    "shoes": "#3a2a1c"
+   }
+  },
+  "hat": {
+   "style": "chef",
+   "color": "#f6f4ef"
+  }
+ },
+ "herrero": {
+  "skin": "#8a5a3a",
+  "hair": {
+   "style": "bald",
+   "color": "#1c1a1a"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#6a4a30"
+   },
+   "sleeves": {
+    "color": "#6a4a30"
+   },
+   "legs": {
+    "color": "#3a3634",
+    "shoes": "#1a1614"
+   }
+  }
+ },
+ "vecino1": {
+  "skin": "#c08a62",
+  "hair": {
+   "style": "tufts",
+   "color": "#3a2a1c"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plaid",
+    "color": "#c86a2a",
+    "color2": "#5a2a14"
+   },
+   "sleeves": {
+    "color": "#c86a2a"
+   },
+   "legs": {
+    "color": "#4a3a2a",
+    "shoes": "#2a2420"
+   }
+  }
+ },
+ "vecina2": {
+  "skin": "#f0c8a8",
+  "hair": {
+   "style": "long",
+   "color": "#d8b060"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "stripes",
+    "color": "#3aa0a0",
+    "color2": "#e8f4f2",
+    "bands": 5
+   },
+   "sleeves": {
+    "color": "#3aa0a0"
+   },
+   "legs": {
+    "color": "#2b2f40",
+    "shoes": "#1a1a22"
+   }
+  }
+ }
 }
