@@ -50,3 +50,5 @@ sets.add("volcano", (scene, p, seed) => {
   const q = p as Partial<VolcanoParams>;
   return buildVolcano(scene, { ...VOLCANO_DEFAULTS, ...q, houses: q.houses === null ? null : { ...VOLCANO_DEFAULTS.houses!, ...q.houses } }, seed);
 });
+import { buildVillagePlaza, VILLAGE_PLAZA, type VillagePlazaParams } from "./villagePlaza";
+sets.add("villagePlaza", (scene, p) => buildVillagePlaza(scene, { ...VILLAGE_PLAZA, ...(p as Partial<VillagePlazaParams>), ground: { ...VILLAGE_PLAZA.ground, ...((p as Partial<VillagePlazaParams>).ground ?? {}) } }));

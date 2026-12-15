@@ -19,6 +19,8 @@ export const characterDef = z.object({
   skin: hex,
   hair: z.object({ style: z.enum(HAIR_STYLES), color: hex }).strict(),
   hat: z.union([hatDef, z.array(hatDef)]).optional(),
+  /** body width factor (1 = reference build; 0.75 = slim); the head keeps its size */
+  build: z.number().min(0.5).max(1.3).optional(),
   outfit: z.object({
     torso,
     sleeves: z.object({ color: hex, length: z.number().min(0).max(1).optional(), cuff: hex.optional() }).strict().optional(),

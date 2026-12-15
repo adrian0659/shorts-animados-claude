@@ -43,7 +43,7 @@ export const WATER_STREET: TownStreetParams = {
 };
 
 /** rows of rounded setts with dark joints; also used as the bump map */
-const cobbleCanvas = (g: TownStreetParams["ground"], seed: number) => {
+export const cobbleCanvas = (g: TownStreetParams["ground"], seed: number) => {
   const S = 1024, { canvas, ctx } = makeCanvas(S), r = rng(seed), n = g.sett, h = S / n;
   ctx.fillStyle = g.gap; ctx.fillRect(0, 0, S, S);
   const a = new THREE.Color(g.stoneDark), b = new THREE.Color(g.stone), c = new THREE.Color();
@@ -64,7 +64,7 @@ const cobbleCanvas = (g: TownStreetParams["ground"], seed: number) => {
 };
 
 /** Gable-roof prism with unit footprint and unit height, ridge along Z */
-const gable = (() => {
+export const gable = (() => {
   let g: THREE.BufferGeometry | null = null;
   return () => {
     if (g) return g;

@@ -45,6 +45,8 @@ export type CrowdSpec = {
   run?: boolean;
   /** every member wears a brim and a stack of 1-4 blocks (the lying-hats town) */
   hats?: boolean;
+  /** body width factor, as cast.json "build" */
+  slim?: number;
 };
 
 export const buildCrowd = (spec: CrowdSpec) => {
@@ -57,9 +59,10 @@ export const buildCrowd = (spec: CrowdSpec) => {
     g.add(im);
     return im;
   };
-  const leg = () => new THREE.BoxGeometry(0.975, 2, 1).translate(0, -1, 0); // pivot at the hip
-  const legL = mk(leg()), legR = mk(leg()), torso = mk(new THREE.BoxGeometry(2, 2, 1));
-  const armL = mk(new THREE.BoxGeometry(1, 2, 1).translate(0.5, -1, 0)), armR = mk(new THREE.BoxGeometry(1, 2, 1).translate(-0.5, -1, 0));
+  const bw = spec.slim ?? 1, bd = 0.8 + 0.2 * bw;
+  const leg = () => new THREE.BoxGeometry(0.975 * bw, 2, bd).translate(0, -1, 0); // pivot at the hip
+  const legL = mk(leg()), legR = mk(leg()), torso = mk(new THREE.BoxGeometry(2 * bw, 2, bd));
+  const armL = mk(new THREE.BoxGeometry(bw, 2, bd).translate(0.5 * bw, -1, 0)), armR = mk(new THREE.BoxGeometry(bw, 2, bd).translate(-0.5 * bw, -1, 0));
   const hair = mk(new THREE.SphereGeometry(0.68, 10, 5, 0, Math.PI * 2, 0, Math.PI / 2).scale(1, 0.75, 1));
   const HAT_COLS = ["#c8a070", "#4a3a5a", "#2e6a5a", "#d8d0c0", "#8a3a3a", "#3a4a7a"];
   const hatBrim = spec.hats ? mk(new THREE.CylinderGeometry(0.88, 0.88, 0.08, 16)) : null;
@@ -136,10 +139,10 @@ export const buildCrowd = (spec: CrowdSpec) => {
       } else if (hash01(w.i, seed) < 0.25) up = upR = 0.1; // a few hold their arms slightly forward
       base.makeRotationY(yaw).setPosition(x, bob, z);
       if (w.walking && spec.run) base.multiply(tilt.makeRotationX(0.42)); // lean into the run
-      put(legL, w.i, 0.5, 2, 0, -swing); put(legR, w.i, -0.5, 2, 0, swing);
+      put(legL, w.i, 0.5 * bw, 2, 0, -swing); put(legR, w.i, -0.5 * bw, 2, 0, swing);
       put(torso, w.i, 0, 3, 0); put(hair, w.i, 0, 4.72, 0);
       if (hatBrim && hatBox) { put(hatBrim, w.i, 0, 5.12, 0); local.makeTranslation(0, 5.16, 0).multiply(rot.makeScale(1, w.hatN * 0.5, 1)); hatBox.setMatrixAt(w.i, out.multiplyMatrices(base, local)); }
-      put(armL, w.i, 1, 4, 0, -up); put(armR, w.i, -1, 4, 0, -upR);
+      put(armL, w.i, bw, 4, 0, -up); put(armR, w.i, -bw, 4, 0, -upR);
       const grp = groups.get(w.skin + ":" + w.face)!;
       put(grp.im, w.slot, 0, 3.96, 0);
     }

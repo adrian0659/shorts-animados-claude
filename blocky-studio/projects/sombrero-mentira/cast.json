@@ -25,7 +25,8 @@
    "color": "#c8a070",
    "color2": "#8a6a44",
    "blocks": 1
-  }
+  },
+  "build": 0.72
  },
  "tavo2": {
   "skin": "#e2b08a",
@@ -53,12 +54,13 @@
    "color": "#c8a070",
    "color2": "#8a6a44",
    "blocks": 2
-  }
+  },
+  "build": 0.72
  },
  "mila": {
   "skin": "#c89070",
   "hair": {
-   "style": "ponytail",
+   "style": "long",
    "color": "#1c1414"
   },
   "outfit": {
@@ -82,7 +84,8 @@
    "color": "#6a4a9a",
    "color2": "#a88ae0",
    "blocks": 1
-  }
+  },
+  "build": 0.72
  },
  "alcalde": {
   "skin": "#f0d0b4",
@@ -109,7 +112,8 @@
    "color": "#f0c63a",
    "color2": "#7a1e3a",
    "blocks": 10
-  }
+  },
+  "build": 0.72
  },
  "alcaldeAlto": {
   "skin": "#f0d0b4",
@@ -136,7 +140,8 @@
    "color": "#f0c63a",
    "color2": "#7a1e3a",
    "blocks": 13
-  }
+  },
+  "build": 0.72
  },
  "alcalde12": {
   "skin": "#f0d0b4",
@@ -163,7 +168,8 @@
    "color": "#f0c63a",
    "color2": "#7a1e3a",
    "blocks": 12
-  }
+  },
+  "build": 0.72
  },
  "alcalde11": {
   "skin": "#f0d0b4",
@@ -190,7 +196,8 @@
    "color": "#f0c63a",
    "color2": "#7a1e3a",
    "blocks": 11
-  }
+  },
+  "build": 0.72
  },
  "alcalde6": {
   "skin": "#f0d0b4",
@@ -217,7 +224,8 @@
    "color": "#f0c63a",
    "color2": "#7a1e3a",
    "blocks": 6
-  }
+  },
+  "build": 0.72
  },
  "alcaldeTaza": {
   "skin": "#f0d0b4",
@@ -243,7 +251,8 @@
    "style": "tiny",
    "color": "#f0c63a",
    "color2": "#7a1e3a"
-  }
+  },
+  "build": 0.72
  },
  "panadero": {
   "skin": "#d8a888",
@@ -269,7 +278,8 @@
    "color": "#f6f2ea",
    "color2": "#d8c8a8",
    "blocks": 6
-  }
+  },
+  "build": 0.72
  },
  "panaderoNubes": {
   "skin": "#d8a888",
@@ -295,7 +305,8 @@
    "color": "#f6f2ea",
    "color2": "#d8c8a8",
    "blocks": 34
-  }
+  },
+  "build": 0.72
  },
  "papa": {
   "skin": "#e2b08a",
@@ -322,7 +333,8 @@
    "color": "#8a6a44",
    "color2": "#5a4630",
    "blocks": 2
-  }
+  },
+  "build": 0.72
  },
  "vecina": {
   "skin": "#a8704a",
@@ -349,7 +361,8 @@
    "color": "#2e6a5a",
    "color2": "#1e4a3e",
    "blocks": 2
-  }
+  },
+  "build": 0.72
  },
  "vecino": {
   "skin": "#f0c8a8",
@@ -377,6 +390,7 @@
    "color": "#d8d0c0",
    "color2": "#a8a090",
    "blocks": 3
-  }
+  },
+  "build": 0.72
  }
 }

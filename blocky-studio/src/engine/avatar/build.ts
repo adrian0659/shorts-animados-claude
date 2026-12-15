@@ -35,16 +35,19 @@ export class Avatar {
   private hip: Record<"L" | "R", THREE.Group> = { L: new THREE.Group(), R: new THREE.Group() };
   private headMat: THREE.MeshStandardMaterial;
   private expression = "";
+  private bw = 1;
 
   constructor(readonly def: CharacterDef, expression = "neutralTalk") {
     const { skin, outfit } = def;
+    const bw = def.build ?? 1, bd = 0.8 + 0.2 * bw; // width and depth factors
+    this.bw = bw;
     this.root.add(this.lean);
     const shadow = (m: THREE.Mesh) => { m.castShadow = true; m.receiveShadow = true; return m; };
 
     // torso material order: +x, -x, +y, -y, +z (front), -z
     const side = mat({ map: torsoSide(outfit.torso) }), top = mat({ color: outfit.torso.color });
     const torso = shadow(new THREE.Mesh(TORSO, [side, side, top, top, mat({ map: torsoFront(outfit.torso) }), side]));
-    torso.position.y = 3;
+    torso.position.y = 3; torso.scale.set(bw, 1, bd);
     this.lean.add(torso);
 
     const armM = mat({ map: armSide(outfit, skin) }), armTop = mat({ color: outfit.sleeves?.color ?? outfit.torso.color }), hand = mat({ color: skin });
@@ -52,15 +55,15 @@ export class Avatar {
     for (const s of ["L", "R"] as const) {
       const sx = s === "L" ? 1 : -1;
       // shoulder pivot at the top corner of the torso; the arm box hangs outside it
-      this.shoulder[s].position.set(sx * 1, 4, 0);
+      this.shoulder[s].position.set(sx * bw, 4, 0);
       this.shoulder[s].rotation.order = "ZXY";
       const arm = shadow(new THREE.Mesh(LIMB, [armM, armM, armTop, hand, armM, armM]));
-      arm.position.set(sx * 0.5, -1, 0);
+      arm.position.set(sx * 0.5 * bw, -1, 0); arm.scale.set(bw, 1, bd);
       this.shoulder[s].add(arm);
       this.lean.add(this.shoulder[s]);
-      this.hip[s].position.set(sx * 0.5, 2, 0);
+      this.hip[s].position.set(sx * 0.5 * bw, 2, 0);
       const leg = shadow(new THREE.Mesh(LEG, [legM, legM, legTop, sole, legM, legM]));
-      leg.position.y = -1;
+      leg.position.y = -1; leg.scale.set(bw, 1, bd);
       this.hip[s].add(leg);
       this.lean.add(this.hip[s]);
     }
@@ -106,7 +109,7 @@ export class Avatar {
   /** attachment point at the end of an arm (for held props and hand VFX) */
   handAnchor(s: "L" | "R") {
     const a = new THREE.Object3D();
-    a.position.set((s === "L" ? 1 : -1) * 0.5, -2, 0);
+    a.position.set((s === "L" ? 1 : -1) * 0.5 * this.bw, -2, 0);
     this.shoulder[s].add(a);
     return a;
   }
