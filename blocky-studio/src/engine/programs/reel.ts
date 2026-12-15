@@ -37,7 +37,10 @@ const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST
     if (!def) throw new Error(`shot ${spec.id}: unknown character "${a.character}". Known: ${Object.keys(CAST).join(", ")}`);
     for (const c of a.clips ?? []) clips.get(c.clip); // fail early on unknown clips
     for (const f of a.faces ?? []) if (!EXPRESSIONS[f.v]) throw new Error(`shot ${spec.id}: unknown expression "${f.v}"`);
-    const av = new Avatar(def, a.faces?.[0]?.v ?? "neutralTalk");
+    const hatN = a.hatBlocks?.length ? Math.max(...a.hatBlocks.map((h) => h.n)) : 0;
+    const hats = def.hat ? (Array.isArray(def.hat) ? def.hat : [def.hat]) : [];
+    const def2 = hatN ? { ...def, hat: hats.map((h) => (h.style === "blocks" ? { ...h, blocks: Math.max(h.blocks ?? 1, hatN) } : h)) } : def;
+    const av = new Avatar(def2, a.faces?.[0]?.v ?? "neutralTalk");
     av.root.position.set(a.pos[0], 0, a.pos[1]);
     av.root.rotation.y = THREE.MathUtils.degToRad(a.yaw ?? 0);
     scene.add(av.root);
@@ -91,7 +94,20 @@ const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST
   const update = (local: number) => {
     actors.forEach(({ av, a, at, blob, path }, ai) => {
       const [x, z, dist, heading] = at(local);
-      av.root.position.set(x, 0, z); av.root.rotation.y = heading; blob.position.set(x, 0.02, z);
+      let y = 0;
+      if (a.lift?.length) {
+        const L = a.lift; y = L[0].y;
+        for (let i = 1; i < L.length; i++) if (local >= L[i - 1].f) {
+          const u = Math.min(1, (local - L[i - 1].f) / Math.max(1e-6, L[i].f - L[i - 1].f)), e = L[i].ease === "linear" ? u : u < 0.5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2;
+          y = L[i - 1].y + (L[i].y - L[i - 1].y) * e;
+        }
+      }
+      av.root.position.set(x, y, z); av.root.rotation.y = heading; blob.position.set(x, 0.02, z); blob.visible = y < 1.5;
+      if (a.hatBlocks?.length) {
+        let n = a.hatBlocks[0].n, f0 = -99;
+        for (const h of a.hatBlocks) if (local >= h.f) { n = h.n; f0 = h.f; }
+        av.setHatBlocks(n, Math.min(1, (local - f0) / 7));
+      }
       const pose: Pose = {};
       for (const c of [...(a.clips ?? [])].sort((p, q) => p.at - q.at)) if (local >= c.at) {
         // a walker's steps follow the ground: the loop advances with the distance covered, not with time

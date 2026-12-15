@@ -36,6 +36,7 @@ export class Avatar {
   private headMat: THREE.MeshStandardMaterial;
   private expression = "";
   private bw = 1;
+  private hatBlocks: THREE.Object3D[] = [];
 
   constructor(readonly def: CharacterDef, expression = "neutralTalk") {
     const { skin, outfit } = def;
@@ -72,9 +73,20 @@ export class Avatar {
     this.headMat = mat({ roughness: 0.7 });
     this.head.add(shadow(new THREE.Mesh(headGeometry(), this.headMat)));
     this.head.add(buildHair(def.hair.style, def.hair.color));
-    if (def.hat) for (const h of Array.isArray(def.hat) ? def.hat : [def.hat]) this.head.add(buildHat(h.style, h.color, h.color2, h.lift ?? 0, h.tilt ?? 0, h.blocks ?? 1));
+    if (def.hat) for (const h of Array.isArray(def.hat) ? def.hat : [def.hat]) {
+      const hat = buildHat(h.style, h.color, h.color2, h.lift ?? 0, h.tilt ?? 0, h.blocks ?? 1);
+      if (hat.userData.blocks) this.hatBlocks = hat.userData.blocks;
+      this.head.add(hat);
+    }
     this.lean.add(this.head);
     this.setExpression(expression);
+  }
+
+  /** a "blocks" hat shows only its first n blocks; the newest one pops in (pop 0..1 = time since it appeared) */
+  setHatBlocks(n: number, pop = 1) {
+    this.hatBlocks.forEach((b, i) => { b.visible = i < n; b.scale.setScalar(1); });
+    const top = this.hatBlocks[Math.min(n, this.hatBlocks.length) - 1];
+    if (top && pop < 1) top.scale.setScalar(1 + 0.6 * Math.sin(Math.PI * pop) * (1 - pop) + 0.0);
   }
 
   /** hide everything but the head (used by the expression sheet) */

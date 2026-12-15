@@ -31,6 +31,10 @@ export const actorSpec = z.object({
   contactShadow: z.number().min(0).max(1).optional(),
   /** item carried in the right hand */
   prop: z.enum(["spear"]).optional(),
+  /** a "blocks" hat: how many blocks show from local frame f on (the newest pops in) */
+  hatBlocks: z.array(z.object({ f: z.number(), n: z.number().int().min(0).max(60) }).strict()).optional(),
+  /** height above the ground at local frames (linear in between): flying, being lifted */
+  lift: z.array(z.object({ f: z.number(), y: z.number(), ease: z.string().optional() }).strict()).optional(),
   propColor: z.string().optional(),
 }).strict();
 

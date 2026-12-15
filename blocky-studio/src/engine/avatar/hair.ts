@@ -119,7 +119,8 @@ export const buildHat = (style: HatStyle, color: string, color2: string | undefi
       const n = Math.max(1, Math.round(blocks));
       for (let i = 0; i < n; i++) {
         const j = Math.sin(i * 12.9898) * 43758.5453, w = j - Math.floor(j);
-        add(grp, new THREE.BoxGeometry(0.86, 0.5, 0.86), i % 2 ? mat2 : mat, [(w - 0.5) * 0.12 * Math.min(1, i / 4), 1.39 + i * 0.5, ((w * 7) % 1 - 0.5) * 0.1 * Math.min(1, i / 4)], [0, (w - 0.5) * 0.5, 0]);
+        const b = add(grp, new THREE.BoxGeometry(0.86, 0.5, 0.86), i % 2 ? mat2 : mat, [(w - 0.5) * 0.12 * Math.min(1, i / 4), 1.39 + i * 0.5, ((w * 7) % 1 - 0.5) * 0.1 * Math.min(1, i / 4)], [0, (w - 0.5) * 0.5, 0]);
+        (grp.userData.blocks ??= []).push(b);
       }
       break;
     }

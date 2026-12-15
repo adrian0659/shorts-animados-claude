@@ -466,3 +466,53 @@ vfx.add("props", (p) => {
     if (groupKeys) { const q = lerp(groupKeys, f, "pos", [0, 0, 0]); g.position.set(q[0], q[1], q[2]); }
   } };
 });
+
+// ---------------------------------------------------------------- wind: pale horizontal streaks and tumbling leaves
+// Stateless like rain: every streak and leaf position is a function of the frame. dir: degrees around Y (0 = +X).
+vfx.add("wind", (p, seed) => {
+  const n = p.count ?? 260, box: [number, number, number] = p.box ?? [60, 18, 40], centre: [number, number, number] = p.centre ?? [0, 8, 0];
+  const speed = p.speed ?? 1.6, len = p.length ?? 6, w = p.width ?? 0.05, dir = ((p.dir ?? 0) * Math.PI) / 180, dx = Math.cos(dir), dz = -Math.sin(dir);
+  const g = new THREE.Group();
+  const pos = new Float32Array(n * 12), alpha = new Float32Array(n * 4), idx = new Uint32Array(n * 6), geo = new THREE.BufferGeometry();
+  for (let i = 0; i < n; i++) idx.set([i * 4, i * 4 + 1, i * 4 + 2, i * 4 + 2, i * 4 + 1, i * 4 + 3], i * 6);
+  geo.setAttribute("position", new THREE.BufferAttribute(pos, 3)); geo.setAttribute("aA", new THREE.BufferAttribute(alpha, 1)); geo.setIndex(new THREE.BufferAttribute(idx, 1));
+  const mat = new THREE.ShaderMaterial({
+    transparent: true, depthWrite: false, fog: false, side: THREE.DoubleSide,
+    uniforms: { uColor: { value: new THREE.Color(p.color ?? "#f4f8ff") }, uOpacity: { value: p.opacity ?? 0.45 } },
+    vertexShader: /* glsl */ `attribute float aA; varying float vA; void main() { vA = aA; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
+    fragmentShader: /* glsl */ `uniform vec3 uColor; uniform float uOpacity; varying float vA; void main() { gl_FragColor = vec4(uColor, uOpacity * vA); }`,
+  });
+  const mesh = new THREE.Mesh(geo, mat); mesh.frustumCulled = false; g.add(mesh);
+  const nl = p.leaves ?? 60, leafCols = ["#5a9a3a", "#8ab83a", "#d8a030", "#c86a2a"];
+  const leaves = new THREE.InstancedMesh(new THREE.BoxGeometry(0.42, 0.06, 0.3), new THREE.MeshStandardMaterial({ roughness: 0.8, side: THREE.DoubleSide }), Math.max(1, nl));
+  leaves.frustumCulled = false; leaves.castShadow = true; leaves.count = nl;
+  const c = new THREE.Color();
+  for (let i = 0; i < nl; i++) leaves.setColorAt(i, c.set(leafCols[Math.floor(hash01(i + 77, seed) * 4)]));
+  g.add(leaves);
+  const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), E = new THREE.Euler(), V = new THREE.Vector3(), S = new THREE.Vector3(1, 1, 1);
+  const up = new THREE.Vector3();
+  const wrap = (v: number, span: number) => ((((v + span / 2) % span) + span) % span) - span / 2;
+  return { object: g, update: (f, cam) => {
+    up.setFromMatrixColumn(cam.matrixWorld, 1);
+    for (let i = 0; i < n; i++) {
+      const h = (a: number) => hash01(i * 5 + a, seed);
+      const along = wrap(h(0) * box[0] + f * speed * (0.7 + h(4) * 0.6), box[0]), side = (h(1) - 0.5) * box[2], y = centre[1] + (h(2) - 0.5) * box[1];
+      const x = centre[0] + dx * along - dz * side, z = centre[2] + dz * along + dx * side, l = len * (0.5 + h(3));
+      const ux = up.x * w, uy = up.y * w, uz = up.z * w, wob = Math.sin(f * 0.15 + i) * 0.3;
+      pos.set([x - ux, y - uy, z - uz, x + ux, y + uy, z + uz, x - dx * l - ux, y + wob - uy, z - dz * l - uz, x - dx * l + ux, y + wob + uy, z - dz * l + uz], i * 12);
+      const fade = Math.min(1, (box[0] / 2 - Math.abs(along)) / (box[0] * 0.15));
+      const a = (0.3 + 0.7 * h(5)) * Math.max(0, fade);
+      alpha.set([a, a, 0, 0], i * 4);
+    }
+    geo.attributes.position.needsUpdate = true; geo.attributes.aA.needsUpdate = true;
+    for (let i = 0; i < nl; i++) {
+      const h = (a: number) => hash01(i * 7 + a + 900, seed);
+      const along = wrap(h(0) * box[0] + f * speed * 0.8 * (0.6 + h(4) * 0.6), box[0]), side = (h(1) - 0.5) * box[2];
+      const y = Math.max(0.2, centre[1] + (h(2) - 0.5) * box[1] + Math.sin(f * 0.12 + i) * 1.2);
+      V.set(centre[0] + dx * along - dz * side, y, centre[2] + dz * along + dx * side);
+      E.set(f * 0.3 * (h(3) + 0.5), f * 0.2 * h(5), f * 0.25 * (h(6) + 0.3)); Q.setFromEuler(E);
+      leaves.setMatrixAt(i, M.compose(V, Q, S));
+    }
+    leaves.instanceMatrix.needsUpdate = true;
+  } };
+});
