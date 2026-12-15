@@ -82,8 +82,8 @@ export const buildHair = (style: HairStyle, color: string) => {
 };
 
 // Hats worn on top of the hair (cast.json "hat"): one or a list, each with an optional lift (studs) and sideways tilt.
-export type HatStyle = "tiny" | "top" | "chef" | "fireHelmet" | "giantHelmet";
-export const buildHat = (style: HatStyle, color: string, color2: string | undefined, lift: number, tilt: number) => {
+export type HatStyle = "tiny" | "top" | "chef" | "fireHelmet" | "giantHelmet" | "blocks";
+export const buildHat = (style: HatStyle, color: string, color2: string | undefined, lift: number, tilt: number, blocks = 1) => {
   const grp = new THREE.Group();
   const mat = new THREE.MeshStandardMaterial({ color, roughness: 0.6 });
   const mat2 = new THREE.MeshStandardMaterial({ color: color2 ?? color, roughness: 0.5 });
@@ -112,6 +112,15 @@ export const buildHat = (style: HatStyle, color: string, color2: string | undefi
       add(grp, cyl(R + 0.3, R + 0.36, 0.08, 24), mat, [0, 0.84, -0.12], [-0.16, 0, 0], [1, 1, 1.25]);
       add(grp, new THREE.BoxGeometry(0.1, 0.2, 1.1), mat, [0, 1.42, -0.05]);
       add(grp, new THREE.BoxGeometry(0.42, 0.46, 0.06), mat2, [0, 1.22, 0.66], [-0.3, 0, 0]);
+      break;
+    }
+    case "blocks": { // a brim and a wobbly tower of stacked blocks, one per lie (cast.json "blocks")
+      add(grp, cyl(0.9, 0.9, 0.08, 24), mat, [0, 1.1, 0]);
+      const n = Math.max(1, Math.round(blocks));
+      for (let i = 0; i < n; i++) {
+        const j = Math.sin(i * 12.9898) * 43758.5453, w = j - Math.floor(j);
+        add(grp, new THREE.BoxGeometry(0.86, 0.5, 0.86), i % 2 ? mat2 : mat, [(w - 0.5) * 0.12 * Math.min(1, i / 4), 1.39 + i * 0.5, ((w * 7) % 1 - 0.5) * 0.1 * Math.min(1, i / 4)], [0, (w - 0.5) * 0.5, 0]);
+      }
       break;
     }
     case "giantHelmet": { // a huge guard helmet, far too big for anyone

@@ -69,7 +69,7 @@ export class Avatar {
     this.headMat = mat({ roughness: 0.7 });
     this.head.add(shadow(new THREE.Mesh(headGeometry(), this.headMat)));
     this.head.add(buildHair(def.hair.style, def.hair.color));
-    if (def.hat) for (const h of Array.isArray(def.hat) ? def.hat : [def.hat]) this.head.add(buildHat(h.style, h.color, h.color2, h.lift ?? 0, h.tilt ?? 0));
+    if (def.hat) for (const h of Array.isArray(def.hat) ? def.hat : [def.hat]) this.head.add(buildHat(h.style, h.color, h.color2, h.lift ?? 0, h.tilt ?? 0, h.blocks ?? 1));
     this.lean.add(this.head);
     this.setExpression(expression);
   }

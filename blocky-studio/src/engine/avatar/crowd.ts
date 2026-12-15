@@ -43,6 +43,8 @@ export type CrowdSpec = {
   /** studs per frame (walk 0.2, run 0.42) and running pose */
   speed?: number;
   run?: boolean;
+  /** every member wears a brim and a stack of 1-4 blocks (the lying-hats town) */
+  hats?: boolean;
 };
 
 export const buildCrowd = (spec: CrowdSpec) => {
@@ -59,6 +61,9 @@ export const buildCrowd = (spec: CrowdSpec) => {
   const legL = mk(leg()), legR = mk(leg()), torso = mk(new THREE.BoxGeometry(2, 2, 1));
   const armL = mk(new THREE.BoxGeometry(1, 2, 1).translate(0.5, -1, 0)), armR = mk(new THREE.BoxGeometry(1, 2, 1).translate(-0.5, -1, 0));
   const hair = mk(new THREE.SphereGeometry(0.68, 10, 5, 0, Math.PI * 2, 0, Math.PI / 2).scale(1, 0.75, 1));
+  const HAT_COLS = ["#c8a070", "#4a3a5a", "#2e6a5a", "#d8d0c0", "#8a3a3a", "#3a4a7a"];
+  const hatBrim = spec.hats ? mk(new THREE.CylinderGeometry(0.88, 0.88, 0.08, 16)) : null;
+  const hatBox = spec.hats ? mk(new THREE.BoxGeometry(0.84, 1, 0.84).translate(0, 0.5, 0)) : null;
   const [x0, z0, x1, z1] = spec.area, W = Math.max(0.01, x1 - x0), D = Math.max(0.01, z1 - z0);
   const faces = MOODS[spec.mood ?? ((spec.cheer ?? 0) > 0.4 ? "cheer" : "calm")] ?? MOODS.calm;
   const baseYaw = ((spec.facing ?? 0) * Math.PI) / 180, walkYaw = ((spec.walkDir ?? spec.facing ?? 0) * Math.PI) / 180;
@@ -68,7 +73,7 @@ export const buildCrowd = (spec: CrowdSpec) => {
     return {
       x: x0 + r() * W, z: z0 + r() * D, yaw: baseYaw + (r() - 0.5) * 0.5, walking, travel: walkYaw + (back ? Math.PI : 0),
       cheer: !walking && r() < (spec.cheer ?? 0.15), spear: r() < (spec.spears ?? 0), phase: r() * 12, rate: 0.8 + r() * 0.45, i,
-      skin: Math.floor(r() * SKINS.length), face: Math.floor(r() * faces.length), slot: 0,
+      skin: Math.floor(r() * SKINS.length), face: Math.floor(r() * faces.length), slot: 0, hatN: spec.hats ? 1 + Math.floor(Math.pow(r(), 1.6) * 4) : 0,
     };
   });
   const c = new THREE.Color();
@@ -77,6 +82,7 @@ export const buildCrowd = (spec: CrowdSpec) => {
     torso.setColorAt(i, c.set(shirt)); armL.setColorAt(i, c.set(shirt)); armR.setColorAt(i, c.set(shirt));
     legL.setColorAt(i, c.set(legc)); legR.setColorAt(i, c.set(legc));
     hair.setColorAt(i, c.set(HAIRS[Math.floor(r() * HAIRS.length)]));
+    if (hatBrim && hatBox) { const hc = HAT_COLS[Math.floor(r() * HAT_COLS.length)]; hatBrim.setColorAt(i, c.set(hc)); hatBox.setColorAt(i, c.set(hc)); }
   });
   // heads: one instanced mesh per (skin, face), so every member has a drawn face and the group can blink
   const groups = new Map<string, { im: THREE.InstancedMesh; mat: THREE.MeshStandardMaterial; skin: string; face: string; k: number }>();
@@ -132,11 +138,13 @@ export const buildCrowd = (spec: CrowdSpec) => {
       if (w.walking && spec.run) base.multiply(tilt.makeRotationX(0.42)); // lean into the run
       put(legL, w.i, 0.5, 2, 0, -swing); put(legR, w.i, -0.5, 2, 0, swing);
       put(torso, w.i, 0, 3, 0); put(hair, w.i, 0, 4.72, 0);
+      if (hatBrim && hatBox) { put(hatBrim, w.i, 0, 5.12, 0); local.makeTranslation(0, 5.16, 0).multiply(rot.makeScale(1, w.hatN * 0.5, 1)); hatBox.setMatrixAt(w.i, out.multiplyMatrices(base, local)); }
       put(armL, w.i, 1, 4, 0, -up); put(armR, w.i, -1, 4, 0, -upR);
       const grp = groups.get(w.skin + ":" + w.face)!;
       put(grp.im, w.slot, 0, 3.96, 0);
     }
     for (const im of [legL, legR, torso, armL, armR, hair]) im.instanceMatrix.needsUpdate = true;
+    if (hatBrim && hatBox) { hatBrim.instanceMatrix.needsUpdate = true; hatBox.instanceMatrix.needsUpdate = true; }
     const k = Math.ceil(f);
     for (const grp of groups.values()) {
       grp.im.instanceMatrix.needsUpdate = true;

@@ -1,0 +1,382 @@
+{
+ "tavo": {
+  "skin": "#e2b08a",
+  "hair": {
+   "style": "tufts",
+   "color": "#3a2414"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "varsity",
+    "color": "#2fa8a0",
+    "strip": "#f2efe6",
+    "trim": "#f2efe6"
+   },
+   "sleeves": {
+    "color": "#2fa8a0"
+   },
+   "legs": {
+    "color": "#2b3040",
+    "shoes": "#f2f0ee"
+   }
+  },
+  "hat": {
+   "style": "blocks",
+   "color": "#c8a070",
+   "color2": "#8a6a44",
+   "blocks": 1
+  }
+ },
+ "tavo2": {
+  "skin": "#e2b08a",
+  "hair": {
+   "style": "tufts",
+   "color": "#3a2414"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "varsity",
+    "color": "#2fa8a0",
+    "strip": "#f2efe6",
+    "trim": "#f2efe6"
+   },
+   "sleeves": {
+    "color": "#2fa8a0"
+   },
+   "legs": {
+    "color": "#2b3040",
+    "shoes": "#f2f0ee"
+   }
+  },
+  "hat": {
+   "style": "blocks",
+   "color": "#c8a070",
+   "color2": "#8a6a44",
+   "blocks": 2
+  }
+ },
+ "mila": {
+  "skin": "#c89070",
+  "hair": {
+   "style": "ponytail",
+   "color": "#1c1414"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "stripes",
+    "color": "#f07a5a",
+    "color2": "#fbefe6",
+    "bands": 6
+   },
+   "sleeves": {
+    "color": "#f07a5a",
+    "length": 0.4
+   },
+   "legs": {
+    "color": "#34405a",
+    "shoes": "#f2f0ee"
+   }
+  },
+  "hat": {
+   "style": "blocks",
+   "color": "#6a4a9a",
+   "color2": "#a88ae0",
+   "blocks": 1
+  }
+ },
+ "alcalde": {
+  "skin": "#f0d0b4",
+  "hair": {
+   "style": "sidePart",
+   "color": "#9a9690"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#3a2a5a",
+    "trim": "#f0c63a"
+   },
+   "sleeves": {
+    "color": "#3a2a5a"
+   },
+   "legs": {
+    "color": "#2a2234",
+    "shoes": "#0e0e12"
+   }
+  },
+  "hat": {
+   "style": "blocks",
+   "color": "#f0c63a",
+   "color2": "#7a1e3a",
+   "blocks": 10
+  }
+ },
+ "alcaldeAlto": {
+  "skin": "#f0d0b4",
+  "hair": {
+   "style": "sidePart",
+   "color": "#9a9690"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#3a2a5a",
+    "trim": "#f0c63a"
+   },
+   "sleeves": {
+    "color": "#3a2a5a"
+   },
+   "legs": {
+    "color": "#2a2234",
+    "shoes": "#0e0e12"
+   }
+  },
+  "hat": {
+   "style": "blocks",
+   "color": "#f0c63a",
+   "color2": "#7a1e3a",
+   "blocks": 13
+  }
+ },
+ "alcalde12": {
+  "skin": "#f0d0b4",
+  "hair": {
+   "style": "sidePart",
+   "color": "#9a9690"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#3a2a5a",
+    "trim": "#f0c63a"
+   },
+   "sleeves": {
+    "color": "#3a2a5a"
+   },
+   "legs": {
+    "color": "#2a2234",
+    "shoes": "#0e0e12"
+   }
+  },
+  "hat": {
+   "style": "blocks",
+   "color": "#f0c63a",
+   "color2": "#7a1e3a",
+   "blocks": 12
+  }
+ },
+ "alcalde11": {
+  "skin": "#f0d0b4",
+  "hair": {
+   "style": "sidePart",
+   "color": "#9a9690"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#3a2a5a",
+    "trim": "#f0c63a"
+   },
+   "sleeves": {
+    "color": "#3a2a5a"
+   },
+   "legs": {
+    "color": "#2a2234",
+    "shoes": "#0e0e12"
+   }
+  },
+  "hat": {
+   "style": "blocks",
+   "color": "#f0c63a",
+   "color2": "#7a1e3a",
+   "blocks": 11
+  }
+ },
+ "alcalde6": {
+  "skin": "#f0d0b4",
+  "hair": {
+   "style": "sidePart",
+   "color": "#9a9690"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#3a2a5a",
+    "trim": "#f0c63a"
+   },
+   "sleeves": {
+    "color": "#3a2a5a"
+   },
+   "legs": {
+    "color": "#2a2234",
+    "shoes": "#0e0e12"
+   }
+  },
+  "hat": {
+   "style": "blocks",
+   "color": "#f0c63a",
+   "color2": "#7a1e3a",
+   "blocks": 6
+  }
+ },
+ "alcaldeTaza": {
+  "skin": "#f0d0b4",
+  "hair": {
+   "style": "sidePart",
+   "color": "#9a9690"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#3a2a5a",
+    "trim": "#f0c63a"
+   },
+   "sleeves": {
+    "color": "#3a2a5a"
+   },
+   "legs": {
+    "color": "#2a2234",
+    "shoes": "#0e0e12"
+   }
+  },
+  "hat": {
+   "style": "tiny",
+   "color": "#f0c63a",
+   "color2": "#7a1e3a"
+  }
+ },
+ "panadero": {
+  "skin": "#d8a888",
+  "hair": {
+   "style": "curly",
+   "color": "#4a2a18"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#f2ece0"
+   },
+   "sleeves": {
+    "color": "#f2ece0"
+   },
+   "legs": {
+    "color": "#6a5040",
+    "shoes": "#2a1a14"
+   }
+  },
+  "hat": {
+   "style": "blocks",
+   "color": "#f6f2ea",
+   "color2": "#d8c8a8",
+   "blocks": 6
+  }
+ },
+ "panaderoNubes": {
+  "skin": "#d8a888",
+  "hair": {
+   "style": "curly",
+   "color": "#4a2a18"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#f2ece0"
+   },
+   "sleeves": {
+    "color": "#f2ece0"
+   },
+   "legs": {
+    "color": "#6a5040",
+    "shoes": "#2a1a14"
+   }
+  },
+  "hat": {
+   "style": "blocks",
+   "color": "#f6f2ea",
+   "color2": "#d8c8a8",
+   "blocks": 34
+  }
+ },
+ "papa": {
+  "skin": "#e2b08a",
+  "hair": {
+   "style": "sidePart",
+   "color": "#3a2414"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plaid",
+    "color": "#3e6a3a",
+    "color2": "#22301e"
+   },
+   "sleeves": {
+    "color": "#3e6a3a"
+   },
+   "legs": {
+    "color": "#4a4038",
+    "shoes": "#1a1614"
+   }
+  },
+  "hat": {
+   "style": "blocks",
+   "color": "#8a6a44",
+   "color2": "#5a4630",
+   "blocks": 2
+  }
+ },
+ "vecina": {
+  "skin": "#a8704a",
+  "hair": {
+   "style": "bun",
+   "color": "#2a1c14"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#a03a6a"
+   },
+   "sleeves": {
+    "color": "#a03a6a",
+    "length": 0.4
+   },
+   "legs": {
+    "color": "#3a3634",
+    "shoes": "#1a1614"
+   }
+  },
+  "hat": {
+   "style": "blocks",
+   "color": "#2e6a5a",
+   "color2": "#1e4a3e",
+   "blocks": 2
+  }
+ },
+ "vecino": {
+  "skin": "#f0c8a8",
+  "hair": {
+   "style": "spikyTop",
+   "color": "#c88a3a"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "stripes",
+    "color": "#3a5aa8",
+    "color2": "#e8ecf6",
+    "bands": 5
+   },
+   "sleeves": {
+    "color": "#3a5aa8"
+   },
+   "legs": {
+    "color": "#2e2e36",
+    "shoes": "#f2f0ee"
+   }
+  },
+  "hat": {
+   "style": "blocks",
+   "color": "#d8d0c0",
+   "color2": "#a8a090",
+   "blocks": 3
+  }
+ }
+}
