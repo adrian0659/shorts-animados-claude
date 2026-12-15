@@ -395,6 +395,6 @@ for i, s in enumerate(shots):
         if "word" in x: x["at"] = fr(x.pop("word")) - fr(s["cue"])
         x["at"] = max(0, x.get("at", 0)) if x.get("lead") is None else x.get("at", 0)
 
-story = {"audio": "audio/carta-en-blanco.wav", "names": ["Iván", "Raúl", "Paola", "Doña", "Rita", "Sofi"], "sfx": [], "endHoldFrames": 40, "cast": json.load(open(os.path.join(HERE, "cast.json"))), "shots": shots}
+story = {"audio": "audio/carta-en-blanco.wav", "names": ["Iván", "Raúl", "Paola", "Doña", "Rita", "Sofi"], "sfx": [], "endHoldFrames": 32, "cast": json.load(open(os.path.join(HERE, "cast.json"))), "shots": shots}
 json.dump(story, open(os.path.join(HERE, "story.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 print(f"{len(shots)} shots")
