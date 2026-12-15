@@ -88,6 +88,7 @@ Poses snap into place in 2 to 4 frames and then hold. Start one on a word.
 | `aerialKingdoms` | bird's-eye map: a canal between a blue-roofed town (left) and a red-roofed town (right), plains, landmarks, smoke | the opening establishing shot | `DAY_SUN` |
 | `fireCourtyard` | castle courtyard in dark red stone: high wall with a barred gate and battlements, corner towers, red carpet, red banners, torches | ceremonies, crowds, announcements | seen under `FIRE_WARM` only; not scored |
 | `waterCourtyard` | the same courtyard in pale stone with teal carpet and banners, no torches | the rival town's ceremonies | seen under `PEACH_HIGHKEY` only; not scored |
+| `villagePlaza` | cobbled village square closed by colourful plaster houses (shutters, flower boxes, doors, shop awnings), a town hall with columns, a balcony and a clock tower at the back, a round fountain, blocky trees, lamp posts, market stalls, benches and barrels | the default "En este pueblo" set: rules, crowds, announcements, day and night | `DAY_COOL` |
 | `volcano` | a huge ridged cone with glowing cracks over a plain, small houses at its foot; can erupt | the looming threat, the final image | seen under `DAY_SUN` and `NIGHT_EMBER`; not scored |
 
 Useful `setParams`:
@@ -97,6 +98,8 @@ Useful `setParams`:
 - `tabletPlaza`: the wall is at z = -29; stand actors near the origin and put the camera on +Z.
 - `fireCourtyard` / `waterCourtyard`: the wall is at z = -22 (`wallZ`), 20 high, 70 wide; the carpet runs along x = 0 toward the camera. Stand actors near the origin, crowds either side of the carpet. `"carpet": null` removes it; `"torches": false`; colours: `stone`, `stoneDark`, `floor`, `banner`, `emblem`, `roof`. Use `"shadow": { "focus": [0, 0, -8], "extent": 50 }`.
 - `volcano`: the cone's base centre is 260 studs away (`distance`), 170 high. `"erupt": true` adds a fire column, flying embers, lava bombs and dark smoke; `"lavaGlow"` (1.6; use 3 at night) brightens the cracks; `"houses": null` removes the houses or `{ "lit": 0 to 1 }` lights their windows. Put the camera near the origin looking up at about [0, 60, -240]; an actor at the origin with `yaw: 180` is seen from behind, looking at it. Use `"shadow": { "focus": [0, 0, -200], "extent": 260 }` by day.
+- `villagePlaza`: plaza centre at the origin; town hall facade at z = -34 (balcony at y = 8, x 0), side rows at x = ±32, front row at z = +66. `fountain`: [x, z] or null (default [0, -12]), `water`, `trees` and `lamps`: lists of [x, z], `stalls`: list of {x, z, yaw, color}, `lit` (fraction of lit windows; 0.6 at night), `walls`, `roofs`, `shutters`, `hall`: false.
+- Characters: cast.json `"build": 0.72` makes a slimmer body (head keeps its size); crowds take `"slim": 0.72` and `"hats": true` (block hats of 1-4 blocks). Hat style `blocks` with `"blocks": N` is a tower of N stacked blocks.
 - `aerialKingdoms`: camera about 180 studs up looking down the canal (-Z); use `"shadow": { "focus": [0, 0, -600], "extent": 700 }`. No actors (they would be invisible at that height).
 
 ## 5. Looks
