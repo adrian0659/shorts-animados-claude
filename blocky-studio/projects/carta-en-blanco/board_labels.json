@@ -1,0 +1,722 @@
+[
+ {
+  "n": 1,
+  "id": "01_pueblo",
+  "t": 0,
+  "dur": 0.9,
+  "line": "En este pueblo,",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, whip-in, push-in 34 %"
+ },
+ {
+  "n": 2,
+  "id": "02_novia",
+  "t": 0.9,
+  "dur": 1.17,
+  "line": "todos tienen novia.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 23 %"
+ },
+ {
+  "n": 3,
+  "id": "03_doce",
+  "t": 2.07,
+  "dur": 1.17,
+  "line": "El día que cumples doce,",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 4,
+  "id": "04_cae",
+  "t": 3.23,
+  "dur": 1.13,
+  "line": "te cae del cielo una carta",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 5,
+  "id": "05_nombre",
+  "t": 4.37,
+  "dur": 1.33,
+  "line": "con el nombre de tu pareja.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 6,
+  "id": "06_raul",
+  "t": 5.7,
+  "dur": 1.77,
+  "line": "Verás, a mi hermano Raúl le cayó",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 44 %"
+ },
+ {
+  "n": 7,
+  "id": "07_paola",
+  "t": 7.47,
+  "dur": 0.77,
+  "line": "\"Paola\".",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 8,
+  "id": "08_mano",
+  "t": 8.23,
+  "dur": 2.03,
+  "line": "Al día siguiente ya caminaban de la mano.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 9,
+  "id": "09_regla",
+  "t": 10.27,
+  "dur": 1.47,
+  "line": "Y solo hay una regla.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 42 %"
+ },
+ {
+  "n": 10,
+  "id": "10_una",
+  "t": 11.73,
+  "dur": 2.87,
+  "line": "Cada uno recibe una sola carta, para siempre.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 11,
+  "id": "11_bolsillo",
+  "t": 14.6,
+  "dur": 0.97,
+  "line": "La guardas en el bolsillo",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 12,
+  "id": "12_nadie",
+  "t": 15.57,
+  "dur": 1.37,
+  "line": "y no se la enseñas a nadie",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 13,
+  "id": "13_baile1",
+  "t": 16.93,
+  "dur": 1.33,
+  "line": "hasta la noche del baile.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 14,
+  "id": "14_ivan",
+  "t": 18.27,
+  "dur": 0.8,
+  "line": "Yo soy Iván.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 44 %"
+ },
+ {
+  "n": 15,
+  "id": "15_cielo",
+  "t": 19.07,
+  "dur": 2.5,
+  "line": "Salí a la plaza con todo el pueblo mirando al cielo.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 20 %"
+ },
+ {
+  "n": 16,
+  "id": "16_cayo",
+  "t": 21.57,
+  "dur": 0.9,
+  "line": "Y mi carta cayó",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 17,
+  "id": "17_charco",
+  "t": 22.47,
+  "dur": 0.77,
+  "line": "en un charco.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 18,
+  "id": "18_abri",
+  "t": 23.23,
+  "dur": 0.57,
+  "line": "La abrí.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 19,
+  "id": "19_blanco",
+  "t": 23.8,
+  "dur": 0.93,
+  "line": "Estaba en blanco.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 20,
+  "id": "20_rio",
+  "t": 24.73,
+  "dur": 1.23,
+  "line": "Todo el pueblo se rió.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 23 %"
+ },
+ {
+  "n": 21,
+  "id": "21_quiere",
+  "t": 25.97,
+  "dur": 1.2,
+  "line": "\"Ni el cielo te quiere\",",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 22,
+  "id": "22_dijo",
+  "t": 27.17,
+  "dur": 0.83,
+  "line": "dijo mi hermano.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 23,
+  "id": "23_palomas",
+  "t": 28,
+  "dur": 1.33,
+  "line": "Hasta las palomas se rieron.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 24,
+  "id": "24_probe",
+  "t": 29.33,
+  "dur": 1.1,
+  "line": "Probé de todo.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 23 %"
+ },
+ {
+  "n": 25,
+  "id": "25_sol",
+  "t": 30.43,
+  "dur": 0.93,
+  "line": "La puse al sol.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 26,
+  "id": "26_limon",
+  "t": 31.37,
+  "dur": 1,
+  "line": "La mojé con limón.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 27,
+  "id": "27_nada",
+  "t": 32.37,
+  "dur": 0.63,
+  "line": "Nada.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 28,
+  "id": "28_letra",
+  "t": 33,
+  "dur": 0.93,
+  "line": "Ni una letra.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 29,
+  "id": "29_raro",
+  "t": 33.93,
+  "dur": 0.8,
+  "line": "Lo raro es esto.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 27 %"
+ },
+ {
+  "n": 30,
+  "id": "30_rita",
+  "t": 34.73,
+  "dur": 1.5,
+  "line": "Doña Rita, la cartera,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 31,
+  "id": "31_tejados",
+  "t": 36.23,
+  "dur": 2.33,
+  "line": "recoge todas las cartas que caen en los tejados.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 32,
+  "id": "32_oficina",
+  "t": 38.57,
+  "dur": 2.9,
+  "line": "Y la suya lleva cuarenta años colgada en su oficina.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 17 %"
+ },
+ {
+  "n": 33,
+  "id": "33_enblanco",
+  "t": 41.47,
+  "dur": 0.83,
+  "line": "En blanco.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 34,
+  "id": "34_noche",
+  "t": 42.3,
+  "dur": 1.87,
+  "line": "Entonces llegó la noche del baile.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "wide, whip-in, push-in 34 %"
+ },
+ {
+  "n": 35,
+  "id": "35_faroles",
+  "t": 44.17,
+  "dur": 1.6,
+  "line": "La plaza se llenó de faroles.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 36,
+  "id": "36_leyeron",
+  "t": 45.77,
+  "dur": 2.2,
+  "line": "Todas las parejas leyeron sus cartas en voz alta",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 37,
+  "id": "37_bailar",
+  "t": 47.97,
+  "dur": 1.37,
+  "line": "y se pusieron a bailar.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 38,
+  "id": "38_esquina",
+  "t": 49.33,
+  "dur": 1.13,
+  "line": "Yo estaba en una esquina,",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 39,
+  "id": "39_vacia",
+  "t": 50.47,
+  "dur": 1.1,
+  "line": "con mi carta vacía.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium"
+ },
+ {
+  "n": 40,
+  "id": "40_otra",
+  "t": 51.57,
+  "dur": 1.9,
+  "line": "Y en la otra esquina vi a una niña.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, whip-in, push-in 13 %"
+ },
+ {
+  "n": 41,
+  "id": "41_sofi",
+  "t": 53.47,
+  "dur": 1.6,
+  "line": "Sofi, la nueva del pueblo.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium"
+ },
+ {
+  "n": 42,
+  "id": "42_mano2",
+  "t": 55.07,
+  "dur": 1.27,
+  "line": "Tenía una carta en la mano.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 43,
+  "id": "43_tambien",
+  "t": 56.33,
+  "dur": 1.07,
+  "line": "También en blanco.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "close-up"
+ },
+ {
+  "n": 44,
+  "id": "44_mirando",
+  "t": 57.4,
+  "dur": 0.83,
+  "line": "Nos quedamos mirando.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 45,
+  "id": "45_levanto",
+  "t": 58.23,
+  "dur": 1.5,
+  "line": "Ella levantó su carta.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium"
+ },
+ {
+  "n": 46,
+  "id": "46_mia",
+  "t": 59.73,
+  "dur": 1,
+  "line": "Yo levanté la mía.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 47,
+  "id": "47_vio",
+  "t": 60.73,
+  "dur": 1.5,
+  "line": "Mi hermano nos vio y gritó:",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, whip-in, push-in 27 %"
+ },
+ {
+  "n": 48,
+  "id": "48_miren",
+  "t": 62.23,
+  "dur": 1.77,
+  "line": "\"¡Miren, los dos sin nadie!\"",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 49,
+  "id": "49_paro",
+  "t": 64,
+  "dur": 1.03,
+  "line": "Y la música se paró.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "wide, push-in 19 %"
+ },
+ {
+  "n": 50,
+  "id": "50_lapices",
+  "t": 65.03,
+  "dur": 2.2,
+  "line": "Doña Rita se acercó con dos lápices.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 51,
+  "id": "51_hora",
+  "t": 67.23,
+  "dur": 1.33,
+  "line": "\"Ya era hora\", dijo.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium"
+ },
+ {
+  "n": 52,
+  "id": "52_error",
+  "t": 68.57,
+  "dur": 1.93,
+  "line": "\"Las cartas en blanco no son un error.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 53,
+  "id": "53_cielo2",
+  "t": 70.5,
+  "dur": 2.03,
+  "line": "Son las únicas que el cielo no escribe.\"",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium"
+ },
+ {
+  "n": 54,
+  "id": "54_quien",
+  "t": 72.53,
+  "dur": 1.83,
+  "line": "\"¿Y quién las escribe?\", pregunté.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 55,
+  "id": "55_ustedes",
+  "t": 74.37,
+  "dur": 0.63,
+  "line": "\"Ustedes.\"",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "close-up"
+ },
+ {
+  "n": 56,
+  "id": "56_tomo",
+  "t": 75,
+  "dur": 1.33,
+  "line": "Sofi tomó un lápiz.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 57,
+  "id": "57_otro",
+  "t": 76.33,
+  "dur": 0.97,
+  "line": "Yo tomé el otro.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium"
+ },
+ {
+  "n": 58,
+  "id": "58_espalda",
+  "t": 77.3,
+  "dur": 0.93,
+  "line": "Nos dimos la espalda",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 59,
+  "id": "59_escribimos",
+  "t": 78.23,
+  "dur": 1.63,
+  "line": "y escribimos al mismo tiempo.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "close-up"
+ },
+ {
+  "n": 60,
+  "id": "60_vuelta",
+  "t": 79.87,
+  "dur": 1.23,
+  "line": "Cuando nos dimos la vuelta,",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, whip-in, push-in 27 %"
+ },
+ {
+  "n": 61,
+  "id": "61_decia",
+  "t": 81.1,
+  "dur": 1.6,
+  "line": "su carta decía \"Iván\".",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium"
+ },
+ {
+  "n": 62,
+  "id": "62_sofi2",
+  "t": 82.7,
+  "dur": 1.53,
+  "line": "La mía decía \"Sofi\".",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 63,
+  "id": "63_sonrio",
+  "t": 84.23,
+  "dur": 2.9,
+  "line": "Doña Rita sonrió por primera vez en cuarenta años.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "close-up"
+ },
+ {
+  "n": 64,
+  "id": "64_banda",
+  "t": 87.13,
+  "dur": 1.67,
+  "line": "La banda volvió a tocar.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "wide, whip-in, push-in 34 %"
+ },
+ {
+  "n": 65,
+  "id": "65_nadie2",
+  "t": 88.8,
+  "dur": 1.7,
+  "line": "Esta vez, nadie se rió.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 66,
+  "id": "66_aplaudio",
+  "t": 90.5,
+  "dur": 1.33,
+  "line": "Hasta mi hermano aplaudió.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 67,
+  "id": "67_ahora",
+  "t": 91.83,
+  "dur": 2.5,
+  "line": "Ahora todo el pueblo mira al cielo con miedo de que le",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 30 %"
+ },
+ {
+  "n": 68,
+  "id": "68_caiga",
+  "t": 94.33,
+  "dur": 1.4,
+  "line": "caiga una carta con nombre.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 69,
+  "id": "69_todos",
+  "t": 95.73,
+  "dur": 1.43,
+  "line": "Todos quieren una en blanco.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 70,
+  "id": "70_descolgo",
+  "t": 97.17,
+  "dur": 2.3,
+  "line": "Y Doña Rita por fin descolgó la suya.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 71,
+  "id": "71_escribio",
+  "t": 99.47,
+  "dur": 2.73,
+  "line": "Tomó un lápiz y escribió una sola palabra:",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 72,
+  "id": "72_vacaciones",
+  "t": 102.2,
+  "dur": 2.13,
+  "line": "\"Vacaciones.\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 21 %"
+ }
+]
