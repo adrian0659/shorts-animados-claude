@@ -237,7 +237,7 @@
   "line": "Nadie dijo nada.",
   "look": "DAY_COOL",
   "set": "villagePlaza",
-  "camera": "medium, push-in 21 %"
+  "camera": "medium, push-in 9 %"
  },
  {
   "n": 25,
@@ -257,7 +257,7 @@
   "line": "pateó la pelota",
   "look": "DAY_COOL",
   "set": "villagePlaza",
-  "camera": "medium, push-in 13 %"
+  "camera": "close-up, push-in 23 %"
  },
  {
   "n": 27,
@@ -267,7 +267,7 @@
   "line": "y rompió la ventana del alcalde.",
   "look": "DAY_COOL",
   "set": "villagePlaza",
-  "camera": "medium, push-in 8 %, shake"
+  "camera": "medium, push-in 9 %, shake"
  },
  {
   "n": 28,
@@ -397,7 +397,7 @@
   "line": "La gente empezó a mirar al alcalde.",
   "look": "DAY_COOL",
   "set": "villagePlaza",
-  "camera": "medium, push-in 21 %"
+  "camera": "wide, push-in 20 %"
  },
  {
   "n": 41,

@@ -18,6 +18,8 @@ export type VillagePlazaParams = {
   /** fraction of lit windows (night) and how bright they glow */
   lit: number; windowGlow: number;
   stalls: { x: number; z: number; yaw: number; color: string }[];
+  /** strings of little flags across the square: z of each string (empty = none) */
+  bunting: number[];
 };
 export const VILLAGE_PLAZA: VillagePlazaParams = {
   seed: 7,
@@ -30,6 +32,7 @@ export const VILLAGE_PLAZA: VillagePlazaParams = {
   trees: [[-17, -22], [17, -22], [-19, 10], [19, 12]], lamps: [[-10, -4], [10, -4], [-12, 18], [12, 18]],
   lit: 0.15, windowGlow: 1.0,
   stalls: [{ x: -18, z: -6, yaw: 90, color: "#d84a4a" }, { x: 18, z: -2, yaw: -90, color: "#3a8ad8" }],
+  bunting: [-26, -14, -2, 10, 22],
 };
 
 const plaster = (col: string, seed: number) => noiseCanvas({ size: 256, seed, dark: "#" + new THREE.Color(col).multiplyScalar(0.84).getHexString(), light: col, baseCells: 10, octaves: 4, contrast: 1.0, grain: 0.25 });
@@ -86,6 +89,7 @@ const facadeCanvas = (p: VillagePlazaParams, w: number, h: number, wall: string,
   return canvas;
 };
 
+const hash = (a: number, b: number) => { const s = Math.sin(a * 12.9898 + b * 78.233) * 43758.5453; return s - Math.floor(s); };
 const mat = (color: string, o: THREE.MeshStandardMaterialParameters = {}) => new THREE.MeshStandardMaterial({ color, roughness: 0.85, ...o });
 const box = (g: THREE.Object3D, w: number, h: number, d: number, m: THREE.Material, x: number, y: number, z: number, ry = 0) => {
   const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); b.position.set(x, y, z); b.rotation.y = ry; b.castShadow = true; b.receiveShadow = true; g.add(b); return b;
@@ -173,6 +177,19 @@ export const buildVillagePlaza = (scene: THREE.Scene, p: VillagePlazaParams) => 
     for (let k = 0; k < 3; k++) { box(g, 1.3, 0.6, 1.3, wood, -1.6 + k * 1.6, 2.9, 0.2); for (let q = 0; q < 4; q++) { const f = new THREE.Mesh(new THREE.SphereGeometry(0.28, 8, 6), mat(["#e84a3a", "#f0a030", "#9ac83a"][k])); f.position.set(-1.6 + k * 1.6 + (q % 2 - 0.5) * 0.5, 3.35, 0.2 + (Math.floor(q / 2) - 0.5) * 0.5); g.add(f); } }
     g.rotation.y = (s.yaw * Math.PI) / 180; g.position.set(s.x, 0, s.z); scene.add(g);
   }
+  // bunting: a sagging cord across the square with triangular flags
+  const flagCols = ["#e84a4a", "#f0c040", "#3a9ad8", "#4ab86a", "#f4efe4", "#c84ac8"];
+  const tri = new THREE.BufferGeometry(); tri.setAttribute("position", new THREE.Float32BufferAttribute([-0.4, 0, 0, 0.4, 0, 0, 0, -0.85, 0], 3)); tri.computeVertexNormals();
+  p.bunting.forEach((bz, j) => {
+    const x0 = -W - 6, x1 = W + 6, y = 12.5 + (j % 2) * 1.2, sag = 2.4, n = Math.floor((x1 - x0) / 1.1);
+    const cord = new THREE.Mesh(new THREE.BoxGeometry(x1 - x0, 0.05, 0.05), mat("#3a3028")); 
+    for (let k = 0; k < n; k++) {
+      const u = (k + 0.5) / n, x = x0 + (x1 - x0) * u, yy = y - sag * 4 * u * (1 - u);
+      const f = new THREE.Mesh(tri, new THREE.MeshStandardMaterial({ color: flagCols[(k + j) % flagCols.length], roughness: 0.8, side: THREE.DoubleSide }));
+      f.position.set(x, yy, bz + (hash(k, j) - 0.5) * 0.2); f.rotation.y = (hash(j, k) - 0.5) * 0.6; f.castShadow = true; scene.add(f);
+      if (k % 3 === 0) { const c2 = new THREE.Mesh(new THREE.BoxGeometry((x1 - x0) / n * 3 + 0.1, 0.05, 0.05), cord.material); c2.position.set(x + (x1 - x0) / n, yy + 0.02 - sag * 0.02, bz); scene.add(c2); }
+    }
+  });
   // benches and barrels for clutter along the side rows
   for (const s of [-1, 1]) for (let z = -24; z < 40; z += 13 + r() * 6) {
     const g = new THREE.Group();
