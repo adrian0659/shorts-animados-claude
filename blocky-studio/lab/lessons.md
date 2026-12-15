@@ -104,3 +104,9 @@ Earlier:
 - **Pauses too long:** `scripts/tighten_pauses.py` shortens them in the recording.
 
 - Preferencia del canal: guiones que empiezan con «En este pueblo, …». (2026-12-15) El usuario quitó la restricción de 1 minuto: volver a la duración de las muestras, 370-435 palabras (unos 2 min).
+
+## carta-en-blanco (2026-12-15, final 70.7)
+- ElevenLabs v4 «Roblox» lee a ~223 ppm: pedir velocidad 0.85–0.9 o más pausas en el texto.
+- La escena nocturna con fuegos/faroles dispara la calidez (x2.58 vs 1.69): bajar NIGHT_EMBER o enfriar el relleno.
+- Revisar en el storyboard que ningún gesto con brazo arriba tape la cara en planos medios, no solo en primeros planos.
+- La cámara sigue lenta (cambio mediano 2.8 vs 9.6): más deriva/empuje en planos generales también.
