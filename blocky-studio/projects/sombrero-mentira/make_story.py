@@ -120,7 +120,9 @@ def S(id, cue, scene, actors, camera, vfx=(), crowds=(), sound=None, sfx=(), **o
     if vfx: s["vfx"] = list(vfx)
     if crowds: s["crowds"] = list(crowds)
     if sound: s["sound"] = sound
-    if sfx: s["sfx"] = list(sfx)
+    sx = list(sfx)
+    if scene == "night": sx.append({"type": "wind", "at": 0, "dur": "shot", "gain": -3})
+    if sx: s["sfx"] = sx
     for k, v in over.items():
         if isinstance(v, dict) and isinstance(s.get(k), dict): s[k] = {**s[k], **v}
         else: s[k] = v

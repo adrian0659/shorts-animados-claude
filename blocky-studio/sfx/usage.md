@@ -48,3 +48,4 @@ How to place them:
 | `crowd_cheer` | 5.13 s | background layer (give it `dur`) | Short Crowd Cheer 2.flac |
 | `hiss` | 3.0 s | single event | Steam.wav |
 | `moo` | 2.46 s | single event | cow moo (generated with ElevenLabs) |
+| `wind` | 8.0 s | background layer (give it `dur`; loops) | howling night wind gusts (generated with ElevenLabs) |
