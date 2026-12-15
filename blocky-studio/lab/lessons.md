@@ -110,3 +110,10 @@ Earlier:
 - La escena nocturna con fuegos/faroles dispara la calidez (x2.58 vs 1.69): bajar NIGHT_EMBER o enfriar el relleno.
 - Revisar en el storyboard que ningún gesto con brazo arriba tape la cara en planos medios, no solo en primeros planos.
 - La cámara sigue lenta (cambio mediano 2.8 vs 9.6): más deriva/empuje en planos generales también.
+
+## sombrero-mentira (72.3)
+- villagePlaza + bunting raised detail to 58 (from ~48); keep dense sets.
+- Camera still too slow (median change 3.4 vs 9.6): stronger push-ins and orbits.
+- Warmth still low (1.19 vs 1.71): warm the dusk/night looks with lamp light and orange fog.
+- Frame mayor/balcony shots tighter; columns must not fill the frame.
+- Split the slowest render batch with a helper process when the others finish.
