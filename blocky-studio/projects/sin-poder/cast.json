@@ -1,0 +1,161 @@
+{
+ "beto": {
+  "skin": "#d8a07a",
+  "hair": {
+   "style": "tufts",
+   "color": "#2a1a10"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "varsity",
+    "color": "#5a6478",
+    "strip": "#e8c24a",
+    "trim": "#e8c24a"
+   },
+   "sleeves": {
+    "color": "#5a6478"
+   },
+   "legs": {
+    "color": "#2a2e3a",
+    "shoes": "#e8e4dc"
+   }
+  },
+  "build": 0.72
+ },
+ "lupe": {
+  "skin": "#c48a66",
+  "hair": {
+   "style": "ponytail",
+   "color": "#1a1010"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "stripes",
+    "color": "#f4f2f8",
+    "color2": "#8fc4f0",
+    "bands": 5
+   },
+   "sleeves": {
+    "color": "#f4f2f8",
+    "length": 0.4
+   },
+   "legs": {
+    "color": "#4a5e8a",
+    "shoes": "#f4f2f8"
+   }
+  },
+  "build": 0.72
+ },
+ "rodri": {
+  "skin": "#d8a07a",
+  "hair": {
+   "style": "spikyTop",
+   "color": "#2a1a10"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plaid",
+    "color": "#3a9a4a",
+    "color2": "#1e5a2a"
+   },
+   "sleeves": {
+    "color": "#3a9a4a",
+    "length": 0.4
+   },
+   "legs": {
+    "color": "#3a3a44",
+    "shoes": "#141418"
+   }
+  },
+  "build": 0.85
+ },
+ "abuela": {
+  "skin": "#ecc4a4",
+  "hair": {
+   "style": "bun",
+   "color": "#d8d4d0"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#8a3a4a",
+    "trim": "#e8c24a"
+   },
+   "sleeves": {
+    "color": "#8a3a4a"
+   },
+   "legs": {
+    "color": "#4a3a44",
+    "shoes": "#2a1a1a"
+   }
+  },
+  "build": 0.72
+ },
+ "alcalde": {
+  "skin": "#f0d0b4",
+  "hair": {
+   "style": "sidePart",
+   "color": "#9a9690"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#2a3a6a",
+    "trim": "#f0c63a"
+   },
+   "sleeves": {
+    "color": "#2a3a6a"
+   },
+   "legs": {
+    "color": "#22263a",
+    "shoes": "#0e0e12"
+   }
+  },
+  "build": 0.72
+ },
+ "panadero": {
+  "skin": "#c89070",
+  "hair": {
+   "style": "curly",
+   "color": "#3a2414"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#f2eee6"
+   },
+   "sleeves": {
+    "color": "#f2eee6",
+    "length": 0.4
+   },
+   "legs": {
+    "color": "#c84a2a",
+    "shoes": "#3a2a20"
+   }
+  },
+  "build": 0.72
+ },
+ "maestra": {
+  "skin": "#e8bc98",
+  "hair": {
+   "style": "bob",
+   "color": "#5a3420"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "stripes",
+    "color": "#3a7ac8",
+    "color2": "#dfeaf8",
+    "bands": 4
+   },
+   "sleeves": {
+    "color": "#3a7ac8"
+   },
+   "legs": {
+    "color": "#2a3a5a",
+    "shoes": "#1a1a22"
+   }
+  },
+  "build": 0.72
+ }
+}
