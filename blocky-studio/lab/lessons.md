@@ -117,3 +117,11 @@ Earlier:
 - Warmth still low (1.19 vs 1.71): warm the dusk/night looks with lamp light and orange fog.
 - Frame mayor/balcony shots tighter; columns must not fill the frame.
 - Split the slowest render batch with a helper process when the others finish.
+
+## sin-poder
+- Camera push 0.3 with side drift lifted camera from 63 to 83: keep it.
+- Warm orange key light at night lifted warmth (1.69 vs 1.71) and arc (90): keep it.
+- Glowing props above glow 0.6 bloom into white blobs: keep them low.
+- Actor + object: actor beside the object, camera front-side; never the object between them.
+- Rain streaks confuse the caption check and clutter close-ups: thin the rain near the camera.
+- Python edit scripts: write the file only after all replacements succeed, then check the result.
