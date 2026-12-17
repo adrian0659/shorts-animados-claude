@@ -1,0 +1,19 @@
+{
+ "salida": "salida/battlebeast_vs_thragg.mp4",
+ "voz": "voz.mp3",
+ "musica": "musica.mp3",
+ "vol_musica": 0.15,
+ "tomas": [
+  {"texto": "¿Quién ganaría en una pelea: Battle Beast o Thragg?", "img": "tarjetas/vs.png", "mov": "zoom_in", "impacto": true},
+  {"texto": "Battle Beast es un guerrero que ha recorrido la galaxia buscando un solo rival que esté a su altura.", "img": "tarjetas/ficha_a.png", "mov": "zoom_out"},
+  {"texto": "Su fuerza y su hacha lo han convertido en una leyenda.", "vinetas": [
+     {"img": "paginas/p02.jpg", "panel": 1},
+     {"img": "paginas/p02.jpg", "panel": 3, "mov": "pan_der"}]},
+  {"texto": "Thragg es el gran regente del Imperio Viltrumita, criado desde niño solo para pelear.", "img": "tarjetas/ficha_b.png", "mov": "zoom_out"},
+  {"texto": "Y cuando por fin se enfrentaron,", "img": "paginas/p01.jpg", "caja_rel": [0.0, 0.0, 0.5, 0.45], "mov": "zoom_in"},
+  {"texto": "Battle Beast se lanzó con todo lo que tenía.", "img": "paginas/p01.jpg", "panel": 2, "mov": "pan_der", "impacto": true},
+  {"texto": "En fuerza y resistencia están casi parejos, pero en velocidad Thragg está en otro nivel.", "img": "tarjetas/comparacion.png", "mov": "quieto"},
+  {"texto": "Por eso el ganador es Thragg.", "img": "tarjetas/veredicto.png", "mov": "zoom_in", "impacto": true},
+  {"texto": "¿Tú quién crees que gana? Te leo en los comentarios.", "img": "tarjetas/vs.png", "mov": "zoom_out"}
+ ]
+}

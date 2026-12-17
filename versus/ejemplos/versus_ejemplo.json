@@ -1,0 +1,11 @@
+{
+ "salida": "tarjetas",
+ "pregunta": "¿Quién ganaría?",
+ "a": {"nombre": "Battle Beast", "titulo": "El guerrero que solo busca un rival digno",
+       "img": "paginas/p03.jpg", "caja_rel": [0.0, 0.45, 1.0, 1.0], "foco": 0.3, "color": "#d62828"},
+ "b": {"nombre": "Thragg", "titulo": "Gran regente del Imperio Viltrumita",
+       "img": "paginas/p01.jpg", "caja_rel": [0.0, 0.0, 0.5, 0.45], "foco": 0.3, "color": "#7b2cbf"},
+ "stats": {"Fuerza": [9, 10], "Velocidad": [7, 10], "Resistencia": [9, 10],
+           "Experiencia": [10, 10], "Combate": [10, 9]},
+ "ganador": "b"
+}
