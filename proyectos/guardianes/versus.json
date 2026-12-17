@@ -1,0 +1,32 @@
+{
+ "salida": "tarjetas",
+ "pregunta": "¿Quién ganaría?",
+ "a": {
+  "nombre": "Omni-Man",
+  "titulo": "El héroe más querido del planeta",
+  "img": "paginas/p192.jpg",
+  "caja_rel": [
+   0.05,
+   0.0,
+   0.8,
+   0.8
+  ],
+  "foco": 0.0,
+  "color": "#d62828"
+ },
+ "b": {
+  "nombre": "Guardianes del Globo",
+  "titulo": "Siete héroes que protegen el planeta",
+  "img": "paginas/p189.jpg",
+  "caja_rel": [
+   0.36,
+   0.12,
+   1.0,
+   1.0
+  ],
+  "foco": 0.25,
+  "color": "#1d4ed8"
+ },
+ "stats": {},
+ "ganador": "a"
+}

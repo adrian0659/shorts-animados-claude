@@ -26,6 +26,8 @@ Plan (ver ejemplos/plan_ejemplo.json):
   ninguno de los dos se usa la página completa.
 - "mov": auto, zoom_in, zoom_out, pan_der, pan_izq, pan_abajo, pan_arriba, quieto.
 - "dur": segundos fijos (solo si no hay voz).
+- "encuadre": "completo" y "alto_min": 0.4 en el plan: las viñetas anchas se ven enteras, a lo ancho de la
+  pantalla, sobre fondo desenfocado (mejor con páginas de poca resolución: no se pixelan).
 - "peso" en una viñeta: cuánto tiempo recibe dentro de su frase (por defecto 1).
 """
 import difflib
@@ -210,6 +212,7 @@ def vista(img, caja, mov, u):
 
 
 COMPLETO = False  # plan "encuadre": "completo" -> las viñetas anchas se ven enteras sobre fondo desenfocado
+ALTO_MIN = 0.55  # plan "alto_min": fracción mínima de la pantalla que ocupa una viñeta ancha en modo completo
 
 
 def cuadro_completo(img, caja, mov, u, t_local, impacto):
@@ -218,7 +221,7 @@ def cuadro_completo(img, caja, mov, u, t_local, impacto):
     x0, y0, x1, y1 = caja
     bw, bh = x1 - x0, y1 - y0
     e = suave(u)
-    H = min(ALTO, max(ANCHO * bh / bw, 0.55 * ALTO))
+    H = min(ALTO, max(ANCHO * bh / bw, ALTO_MIN * ALTO))
     z = {"zoom_in": 1 - 0.05 * e, "zoom_out": 0.95 + 0.05 * e}.get(mov, 1.0)
     vh = bh * z
     vw = min(bw, vh * ANCHO / H)
@@ -346,8 +349,9 @@ def main():
     base = os.path.dirname(os.path.abspath(ruta_plan))
     with open(ruta_plan) as fh:
         plan = json.load(fh)
-    global ANCHO, ALTO, COMPLETO
+    global ANCHO, ALTO, COMPLETO, ALTO_MIN
     COMPLETO = plan.get("encuadre") == "completo"
+    ALTO_MIN = float(plan.get("alto_min", ALTO_MIN))
     if plan.get("formato") == "horizontal":  # 16:9 para YouTube
         ANCHO, ALTO = 1920, 1080
     tiempos, total = tiempos_tomas(plan, base)

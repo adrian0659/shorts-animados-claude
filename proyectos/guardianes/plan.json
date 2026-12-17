@@ -1,0 +1,297 @@
+{
+ "salida": "salida/omniman_vs_guardianes.mp4",
+ "voz": "voz.mp3",
+ "encuadre": "completo",
+ "alto_min": 0.42,
+ "tomas": [
+  {
+   "texto": "Siete de los héroes más poderosos de la Tierra contra uno solo. ¿Quién ganaría?",
+   "img": "tarjetas/vs.png",
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Ellos son los Guardianes del Globo, el equipo que protege el planeta.",
+   "img": "paginas/p189.jpg",
+   "caja_rel": [
+    0.36,
+    0.08,
+    1,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Darkwing, el justiciero de Midnight City.",
+   "img": "paginas/p173.jpg",
+   "caja_rel": [
+    0.08,
+    0.0,
+    1,
+    0.62
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Red Rush, un velocista que detiene a todos los criminales de Moscú en un parpadeo.",
+   "vinetas": [
+    {
+     "img": "paginas/p176.jpg",
+     "caja_rel": [
+      0,
+      0.03,
+      1,
+      0.34
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/p176.jpg",
+     "caja_rel": [
+      0,
+      0.35,
+      1,
+      0.66
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Warwoman, una guerrera capaz de derribar a un gigante de otro reino.",
+   "vinetas": [
+    {
+     "img": "paginas/p180.jpg",
+     "caja_rel": [
+      0,
+      0.02,
+      0.45,
+      1
+     ],
+     "mov": "pan_abajo"
+    },
+    {
+     "img": "paginas/p181.jpg",
+     "caja_rel": [
+      0,
+      0.0,
+      1,
+      0.47
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Aquarus, el guardián de Atlantis.",
+   "img": "paginas/p182.jpg",
+   "caja_rel": [
+    0.15,
+    0.5,
+    1,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Martian Man y Green Ghost, que en pleno espacio hacen pedazos a un robot asesino.",
+   "vinetas": [
+    {
+     "img": "paginas/p183.jpg",
+     "caja_rel": [
+      0,
+      0.02,
+      1,
+      0.5
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p183.jpg",
+     "caja_rel": [
+      0,
+      0.79,
+      1,
+      1
+     ],
+     "mov": "pan_der",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Y Inmortal, un héroe que, como dice su nombre, no puede morir.",
+   "img": "paginas/p186.jpg",
+   "caja_rel": [
+    0.02,
+    0.02,
+    0.5,
+    0.6
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Del otro lado: Omni-Man, el héroe más querido del planeta.",
+   "img": "tarjetas/ficha_a.png",
+   "mov": "zoom_out"
+  },
+  {
+   "texto": "Una mañana, todos reciben la misma alerta: Vuelvan a la base de inmediato.",
+   "vinetas": [
+    {
+     "img": "paginas/p174.jpg",
+     "caja_rel": [
+      0,
+      0.58,
+      0.6,
+      0.92
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p185.jpg",
+     "caja_rel": [
+      0,
+      0.02,
+      1,
+      0.4
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Uno a uno llegan a su cuartel secreto en Utah.",
+   "vinetas": [
+    {
+     "img": "paginas/p188.jpg",
+     "caja_rel": [
+      0.47,
+      0.26,
+      1,
+      0.46
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p188.jpg",
+     "caja_rel": [
+      0.47,
+      0.46,
+      1,
+      0.68
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Pero cuando están todos juntos… nadie sabe quién los llamó.",
+   "img": "paginas/p189.jpg",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "De pronto, algo los ataca a una velocidad imposible.",
+   "img": "paginas/p190.jpg",
+   "caja_rel": [
+    0,
+    0.01,
+    1,
+    0.38
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Uno tras otro, caen sin poder defenderse.",
+   "vinetas": [
+    {
+     "img": "paginas/p190.jpg",
+     "caja_rel": [
+      0,
+      0.37,
+      1,
+      0.77
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    },
+    {
+     "img": "paginas/p190.jpg",
+     "caja_rel": [
+      0,
+      0.57,
+      1,
+      0.96
+     ],
+     "mov": "zoom_in",
+     "impacto": true
+    }
+   ]
+  },
+  {
+   "texto": "Solo Inmortal queda en pie: ¡Cobarde! ¡Muéstrate!",
+   "img": "paginas/p191.jpg",
+   "caja_rel": [
+    0,
+    0.03,
+    0.66,
+    0.62
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Y al ver a su atacante, no lo puede creer: ¡Tú! Nunca me has gustado.",
+   "img": "paginas/p191.jpg",
+   "caja_rel": [
+    0.66,
+    0.03,
+    1,
+    0.62
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Un solo golpe… y todo se acaba.",
+   "img": "paginas/p191.jpg",
+   "caja_rel": [
+    0,
+    0.64,
+    1,
+    0.98
+   ],
+   "mov": "pan_der",
+   "impacto": true
+  },
+  {
+   "texto": "Lo mismo digo, responde Omni-Man, empapado en la sangre de sus compañeros.",
+   "img": "paginas/p192.jpg",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "7 contra 1. Y gana Omni-Man. No por fuerza: los atrapó por sorpresa, porque confiaban en él.",
+   "img": "tarjetas/veredicto.png",
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "¿Por qué lo hizo? Si quieres la parte 2, déjalo en los comentarios.",
+   "img": "tarjetas/vs.png",
+   "mov": "zoom_out"
+  }
+ ]
+}

@@ -31,3 +31,5 @@ Palabras: ~200 → unos 60 s a ritmo de narrador.
 
 ## Voz ElevenLabs
 (Se anota aquí flow_id, session_id y generación al generarla, para volver a bajarla sin pagar.)
+Generada el 17-12-2026: modelo eleven_multilingual_v2, flow_id `S03xvaKp5QJU1eqh4fVM`, session_id
+`4eCWDF9HYZrbWWhYrZBh`, generación `Z198EsgbOKiaxD1fO2nM` (90 s, 632 créditos).
