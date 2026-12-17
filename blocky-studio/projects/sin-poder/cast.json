@@ -157,5 +157,73 @@
    }
   },
   "build": 0.72
+ },
+ "nino": {
+  "skin": "#e2b08a",
+  "hair": {
+   "style": "beanie",
+   "color": "#d84a3a"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#f0b43a"
+   },
+   "sleeves": {
+    "color": "#f0b43a",
+    "length": 0.4
+   },
+   "legs": {
+    "color": "#3a4a6a",
+    "shoes": "#f2f0ee"
+   }
+  },
+  "build": 0.72
+ },
+ "vecino": {
+  "skin": "#c89070",
+  "hair": {
+   "style": "sidePart",
+   "color": "#2a1a10"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plaid",
+    "color": "#4a6ab0",
+    "color2": "#2a3a6a"
+   },
+   "sleeves": {
+    "color": "#4a6ab0"
+   },
+   "legs": {
+    "color": "#3a3a44",
+    "shoes": "#141418"
+   }
+  },
+  "build": 0.72
+ },
+ "nina": {
+  "skin": "#d8a07a",
+  "hair": {
+   "style": "ponytail",
+   "color": "#6a3a1a"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "stripes",
+    "color": "#e86a9a",
+    "color2": "#fbe6ee",
+    "bands": 5
+   },
+   "sleeves": {
+    "color": "#e86a9a",
+    "length": 0.4
+   },
+   "legs": {
+    "color": "#3a3a5a",
+    "shoes": "#f2f0ee"
+   }
+  },
+  "build": 0.72
  }
 }

@@ -1,0 +1,602 @@
+[
+ {
+  "n": 1,
+  "id": "01_pueblo",
+  "t": 0,
+  "dur": 0.63,
+  "line": "En este pueblo",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "wide, whip-in, push-in 39 %"
+ },
+ {
+  "n": 2,
+  "id": "02_superpoder",
+  "t": 0.63,
+  "dur": 1.93,
+  "line": "todos nacen con un superpoder.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 31 %"
+ },
+ {
+  "n": 3,
+  "id": "03_excepto",
+  "t": 2.57,
+  "dur": 1.7,
+  "line": "Todos, excepto yo.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 4,
+  "id": "04_diez",
+  "t": 4.27,
+  "dur": 2.93,
+  "line": "Aquí el poder despierta el día que cumples diez años.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 31 %"
+ },
+ {
+  "n": 5,
+  "id": "05_frente",
+  "t": 7.2,
+  "dur": 2.57,
+  "line": "Te paras frente a la piedra de luz, en medio de la plaza,",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 6,
+  "id": "06_brilla",
+  "t": 9.77,
+  "dur": 2.1,
+  "line": "y la piedra brilla del color de tu poder.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 18 %, shake"
+ },
+ {
+  "n": 7,
+  "id": "07_fuego",
+  "t": 11.87,
+  "dur": 1.2,
+  "line": "Rojo es fuego.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, whip-in, push-in 44 %"
+ },
+ {
+  "n": 8,
+  "id": "08_hielo",
+  "t": 13.07,
+  "dur": 1.23,
+  "line": "Azul es hielo.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 32 %"
+ },
+ {
+  "n": 9,
+  "id": "09_fuerza",
+  "t": 14.3,
+  "dur": 1.2,
+  "line": "Verde es fuerza.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 25 %"
+ },
+ {
+  "n": 10,
+  "id": "10_volar",
+  "t": 15.5,
+  "dur": 2.23,
+  "line": "Y blanco, el más raro, es volar.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 10 %, pan/whip"
+ },
+ {
+  "n": 11,
+  "id": "11_lupe",
+  "t": 17.73,
+  "dur": 2.07,
+  "line": "Mi mejor amiga, Lupe, brilló blanca.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 4 %"
+ },
+ {
+  "n": 12,
+  "id": "12_escuela",
+  "t": 19.8,
+  "dur": 1.13,
+  "line": "Ahora llega volando a la escuela",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 13,
+  "id": "13_techo",
+  "t": 20.93,
+  "dur": 1.43,
+  "line": "y saluda desde el techo.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 14,
+  "id": "14_rodri",
+  "t": 22.37,
+  "dur": 2.07,
+  "line": "Mi hermano mayor, Rodri, brilló verde.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "close-up, push-in 15 %"
+ },
+ {
+  "n": 15,
+  "id": "15_carreta",
+  "t": 24.43,
+  "dur": 2.1,
+  "line": "Levanta la carreta del mercado con un dedo.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 16,
+  "id": "16_beto",
+  "t": 26.53,
+  "dur": 1.13,
+  "line": "Yo soy Beto.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, whip-in, push-in 48 %"
+ },
+ {
+  "n": 17,
+  "id": "17_pare",
+  "t": 27.67,
+  "dur": 2.4,
+  "line": "El día de mis diez años me paré frente a la piedra.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 29 %"
+ },
+ {
+  "n": 18,
+  "id": "18_mirando",
+  "t": 30.07,
+  "dur": 1.57,
+  "line": "Todo el pueblo estaba mirando.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 38 %"
+ },
+ {
+  "n": 19,
+  "id": "19_nada",
+  "t": 31.63,
+  "dur": 1.7,
+  "line": "Y la piedra no hizo nada.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 20,
+  "id": "20_chispa",
+  "t": 33.33,
+  "dur": 2.63,
+  "line": "Ni un color. Ni una chispa. Nada.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "close-up, push-in 12 %"
+ },
+ {
+  "n": 21,
+  "id": "21_rio",
+  "t": 35.97,
+  "dur": 2.1,
+  "line": "Alguien se rio. Luego se rio otro.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 22,
+  "id": "22_entera",
+  "t": 38.07,
+  "dur": 1.83,
+  "line": "Y luego se rio la plaza entera.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "wide, push-in 31 %"
+ },
+ {
+  "n": 23,
+  "id": "23_apagado",
+  "t": 39.9,
+  "dur": 2.13,
+  "line": "Desde ese día me dicen \"el apagado\".",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, whip-in, push-in 43 %"
+ },
+ {
+  "n": 24,
+  "id": "24_solo",
+  "t": 42.03,
+  "dur": 1.47,
+  "line": "En la escuela me sientan solo.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 32 %"
+ },
+ {
+  "n": 25,
+  "id": "25_escoge",
+  "t": 43.5,
+  "dur": 1.83,
+  "line": "En los partidos, nadie me escoge.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 26,
+  "id": "26_abuela",
+  "t": 45.33,
+  "dur": 1.43,
+  "line": "Mi abuela siempre me decía:",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "close-up, push-in 31 %"
+ },
+ {
+  "n": 27,
+  "id": "27_equivoca",
+  "t": 46.77,
+  "dur": 1.77,
+  "line": "\"La piedra no se equivoca, Beto.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 28,
+  "id": "28_tarda",
+  "t": 48.53,
+  "dur": 1.83,
+  "line": "A veces solo tarda en entender.\"",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "close-up, push-in 13 %"
+ },
+ {
+  "n": 29,
+  "id": "29_llorara",
+  "t": 50.37,
+  "dur": 2.17,
+  "line": "Yo pensaba que me lo decía para que no llorara.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 30,
+  "id": "30_tormenta",
+  "t": 52.53,
+  "dur": 1.8,
+  "line": "Hasta la noche de la gran tormenta.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "wide, push-in 36 %, shake"
+ },
+ {
+  "n": 31,
+  "id": "31_rayo",
+  "t": 54.33,
+  "dur": 2.6,
+  "line": "Un rayo cayó directo sobre la piedra de luz.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 27 %, shake"
+ },
+ {
+  "n": 32,
+  "id": "32_partio",
+  "t": 56.93,
+  "dur": 1.97,
+  "line": "Y la piedra se partió en dos.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "close-up, push-in 17 %, shake"
+ },
+ {
+  "n": 33,
+  "id": "33_locos",
+  "t": 58.9,
+  "dur": 2.5,
+  "line": "De pronto, todos los poderes se volvieron locos.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "wide, push-in 33 %, shake"
+ },
+ {
+  "n": 34,
+  "id": "34_toldos",
+  "t": 61.4,
+  "dur": 2.03,
+  "line": "El fuego del panadero prendió los toldos.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 34 %, shake"
+ },
+ {
+  "n": 35,
+  "id": "35_fuente",
+  "t": 63.43,
+  "dur": 2.07,
+  "line": "El hielo de la maestra congeló la fuente.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 23 %"
+ },
+ {
+  "n": 36,
+  "id": "36_nubes",
+  "t": 65.5,
+  "dur": 1.67,
+  "line": "Lupe salió disparada hacia las nubes",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, pull-back x1.2, pan/whip, rising"
+ },
+ {
+  "n": 37,
+  "id": "37_bajar",
+  "t": 67.17,
+  "dur": 1.13,
+  "line": "y no podía bajar.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 4 %"
+ },
+ {
+  "n": 38,
+  "id": "38_alcalde",
+  "t": 68.3,
+  "dur": 2.87,
+  "line": "El alcalde gritó: \"¡Alguien tiene que juntar la piedra!\"",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "close-up, push-in 13 %"
+ },
+ {
+  "n": 39,
+  "id": "39_rodri",
+  "t": 71.17,
+  "dur": 1.3,
+  "line": "Rodri lo intentó primero.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 40,
+  "id": "40_aires",
+  "t": 72.47,
+  "dur": 1.97,
+  "line": "Pero la piedra lo lanzó por los aires.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "wide, push-in 24 %, shake"
+ },
+ {
+  "n": 41,
+  "id": "41_otro",
+  "t": 74.43,
+  "dur": 2,
+  "line": "Después lo intentó otro. Y otro.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 17 %, shake"
+ },
+ {
+  "n": 42,
+  "id": "42_lejos",
+  "t": 76.43,
+  "dur": 1.7,
+  "line": "A todos los aventaba lejos.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "wide, push-in 31 %, shake"
+ },
+ {
+  "n": 43,
+  "id": "43_entendi",
+  "t": 78.13,
+  "dur": 1.23,
+  "line": "Entonces entendí.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 44,
+  "id": "44_rechazaba",
+  "t": 79.37,
+  "dur": 2.77,
+  "line": "La piedra rechazaba a todos los que tenían poder.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "close-up, push-in 29 %, shake"
+ },
+ {
+  "n": 45,
+  "id": "45_ninguno",
+  "t": 82.13,
+  "dur": 1.5,
+  "line": "Y yo no tenía ninguno.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 46,
+  "id": "46_camine",
+  "t": 83.63,
+  "dur": 2,
+  "line": "Caminé entre el fuego y el hielo.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 47,
+  "id": "47_empujo",
+  "t": 85.63,
+  "dur": 2.4,
+  "line": "Llegué hasta la piedra. Y nadie me empujó.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 48,
+  "id": "48_mitades",
+  "t": 88.03,
+  "dur": 1.77,
+  "line": "Tomé las dos mitades con las manos.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 49,
+  "id": "49_junte",
+  "t": 89.8,
+  "dur": 2.33,
+  "line": "Pesaban muchísimo. Pero las junté.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 8 %, shake"
+ },
+ {
+  "n": 50,
+  "id": "50_brillar",
+  "t": 92.13,
+  "dur": 1.73,
+  "line": "Y la piedra volvió a brillar.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "close-up, push-in 28 %, shake"
+ },
+ {
+  "n": 51,
+  "id": "51_nunca",
+  "t": 93.87,
+  "dur": 2.9,
+  "line": "Pero esta vez de un color que nadie había visto nunca.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 52,
+  "id": "52_dorado",
+  "t": 96.77,
+  "dur": 0.8,
+  "line": "Dorado.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 32 %, shake"
+ },
+ {
+  "n": 53,
+  "id": "53_apago",
+  "t": 97.57,
+  "dur": 2.4,
+  "line": "El fuego se apagó. El hielo se derritió.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "wide, push-in 34 %"
+ },
+ {
+  "n": 54,
+  "id": "54_lado",
+  "t": 99.97,
+  "dur": 2.5,
+  "line": "Y Lupe bajó despacito hasta caer a mi lado.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 55,
+  "id": "55_abuela2",
+  "t": 102.47,
+  "dur": 1.93,
+  "line": "Mi abuela se acercó y me dijo bajito:",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 56,
+  "id": "56_guardian",
+  "t": 104.4,
+  "dur": 2.67,
+  "line": "\"Te lo dije. Dorado es el guardián.\"",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "close-up, push-in 13 %"
+ },
+ {
+  "n": 57,
+  "id": "57_ahora",
+  "t": 107.07,
+  "dur": 2.6,
+  "line": "Ahora, cada mañana, cuido la piedra de luz.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, whip-in, push-in 46 %"
+ },
+ {
+  "n": 58,
+  "id": "58_yanadie",
+  "t": 109.67,
+  "dur": 1.53,
+  "line": "Y ya nadie me dice \"el apagado\".",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 31 %"
+ },
+ {
+  "n": 59,
+  "id": "59_todos",
+  "t": 111.2,
+  "dur": 2.57,
+  "line": "En este pueblo todos tienen un superpoder.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "medium, push-in 33 %"
+ },
+ {
+  "n": 60,
+  "id": "60_tocar",
+  "t": 113.77,
+  "dur": 3.47,
+  "line": "El mío es que ningún poder me puede tocar.",
+  "look": "DAY_COOL",
+  "set": "villagePlaza",
+  "camera": "close-up, push-in 13 %"
+ }
+]
