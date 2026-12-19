@@ -20,7 +20,7 @@ def DRAGON(x, y, z, d=1, col="#4ab05a", dark="#2e7a3a"):
     it += [B([x + dx, y + 0.17, z + dz], [0.18, 0.34, 0.18], col) for dx in (-0.3, 0.3) for dz in (-0.2, 0.2)]
     it += [B([x + 0.8 * d, y + 1.1, z + s * 0.2], [0.04, 0.1, 0.08], "#111111") for s in (-1, 1)]
     return it
-def PHOENIX(x, y, z, d=1, glow=1.0, flap=0):
+def PHOENIX(x, y, z, d=1, glow=0.55, flap=0):
     g = dict(glow=glow)
     w = 25 + flap
     return [B([x, y, z], [0.5, 0.38, 0.34], "#ff8a2a", **g), B([x + 0.3 * d, y + 0.2, z], [0.3, 0.3, 0.3], "#ffb84a", **g), B([x + 0.5 * d, y + 0.17, z], [0.14, 0.08, 0.1], "#ffe08a", **g),
