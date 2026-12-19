@@ -125,3 +125,9 @@ Earlier:
 - Actor + object: actor beside the object, camera front-side; never the object between them.
 - Rain streaks confuse the caption check and clutter close-ups: thin the rain near the camera.
 - Python edit scripts: write the file only after all replacements succeed, then check the result.
+
+## mascota
+- Pacing dropped to 68 (mean shot 1.96 s): split long sentences into two shots; aim for a mean of 1.5 s.
+- Prop creatures built from boxes (pets.py with SCALE) work well; keep them 1.3 to 1.5 times the base size.
+- Embers: at most 40 in close-ups or they hide the subject.
+- Wide cameras above y 7 hit the bunting: keep them lower or outside the bunting rows.
