@@ -3,7 +3,7 @@
 Cómic: Invincible #66 (2009), Robert Kirkman (guion), Cory Walker (dibujo), Dave McCaig (color).
 Fuente: PDF «Invincible 63-66» (Google Drive id `1q1VWmZzga9-KTiEcuXxBDVUQtoyFtXI-`), páginas 81-99 del PDF.
 Las páginas se extraen con `pdfimages -j` y se guardan como `paginas/pNNN.jpg` (NNN = número de imagen del PDF).
-Vertical 9:16, ~50 s, ~150 palabras. Voz: por elegir.
+Vertical 9:16, 58 s. Voz: «Cómics» (ElevenLabs, eleven_v4, con etiquetas de emoción), flow_id `pzVkK0b7iszvVbDN8gf1`, session_id `rwiyccngjIBLs4lFJt0q`, generation_id `c2iuVs2094TBhvexXZaT` → `voz.mp3`.
 
 Nota: la prisión en sí no sale en los números 58-66; en el #66 Allen solo cuenta que estuvo preso
 «unos meses» con Nolan y que escaparon. Todo lo demás está dicho textualmente en el #66.

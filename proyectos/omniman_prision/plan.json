@@ -1,0 +1,162 @@
+{
+ "salida": "salida/omniman_secreto.mp4",
+ "voz": "voz.mp3",
+ "encuadre": "completo",
+ "tomas": [
+  {
+   "texto": "¿Sabías que Omni-Man escapó de una prisión viltrumita… junto a Allen el Alien?",
+   "img": "paginas/p081.jpg",
+   "caja_rel": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Después de meses encerrados, los dos huyeron cubiertos de sangre.",
+   "vinetas": [
+    {
+     "img": "paginas/p086.jpg",
+     "panel": 3,
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/p086.jpg",
+     "panel": 1,
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Y ahí, Nolan le contó a Allen la verdad sobre su imperio.",
+   "img": "paginas/p086.jpg",
+   "panel": 2,
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "«Hay menos de CINCUENTA viltrumitas de sangre pura en el universo».",
+   "img": "paginas/p081.jpg",
+   "caja_rel": [
+    0.0,
+    0.05,
+    0.9,
+    0.6
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Durante casi mil años conquistaron planetas sin que nadie los detuviera…",
+   "vinetas": [
+    {
+     "img": "paginas/p082.jpg",
+     "panel": 0,
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p082.jpg",
+     "panel": 1,
+     "mov": "pan_abajo"
+    },
+    {
+     "img": "paginas/p082.jpg",
+     "panel": 3,
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "hasta que sus enemigos crearon un virus.",
+   "img": "paginas/p082.jpg",
+   "panel": 4,
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "El virus Scourge mató al noventa y nueve punto nueve por ciento de su población.",
+   "vinetas": [
+    {
+     "img": "paginas/p083.jpg",
+     "panel": 0,
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/p084.jpg",
+     "panel": 0,
+     "mov": "pan_der",
+     "peso": 1.6
+    }
+   ]
+  },
+  {
+   "texto": "Para ocultarlo, empezaron a cruzarse con las razas que conquistaban.",
+   "vinetas": [
+    {
+     "img": "paginas/p085.jpg",
+     "panel": 0,
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/p085.jpg",
+     "panel": 1,
+     "mov": "pan_izq"
+    }
+   ]
+  },
+  {
+   "texto": "Y el ADN humano… es casi cien por ciento compatible con el suyo.",
+   "img": "paginas/p085.jpg",
+   "panel": 2,
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Por eso querían la Tierra: para convertirla en un campo de procreación.",
+   "img": "paginas/p086.jpg",
+   "panel": 0,
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Allen lo llevó a la Coalición de Planetas, los rebeldes que luchan contra el imperio.",
+   "vinetas": [
+    {
+     "img": "paginas/p090.jpg",
+     "panel": 0,
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/p089.jpg",
+     "panel": 2,
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Pero su líder, Thaedus, les confesó algo que nadie esperaba…",
+   "img": "paginas/p091.jpg",
+   "panel": 0,
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "«Además, soy un viltrumita».",
+   "img": "paginas/p091.jpg",
+   "caja_rel": [
+    0.35,
+    0.515,
+    0.96,
+    0.695
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "¿Tú sabías que el jefe de los rebeldes era uno de ellos?",
+   "img": "paginas/p091.jpg",
+   "panel": 0,
+   "mov": "zoom_out"
+  }
+ ]
+}
