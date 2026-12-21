@@ -12,8 +12,17 @@
 
 No usado por no poder confirmarlo: lugar y año de nacimiento, «nunca pisó la cárcel», edad exacta (las fuentes dicen 75, 76 o 77).
 
-## Fotos (origen de cada una)
-Pendiente de reunir.
+## Fotos (origen de cada una, todas de Wikimedia Commons)
+| Archivo | Origen | Licencia |
+|---|---|---|
+| 02_retrato_mayo.jpg, 09_ficha_mayo.jpg (recorte) | File:Mayo Zambada.jpg, cartel de la DEA | Dominio público (gobierno de EE. UU.) |
+| 05_cartel_guzman_lopez.png, 05_guzman_lopez_cara.jpg (recorte) | File:Wanted Poster, Joaquin Guzman Lopez.png, Departamento de Estado / HSI | Dominio público (gobierno de EE. UU.) |
+| 03_sierra_badiraguato.jpg | File:Badiraguato - panoramio.jpg | CC BY-SA 3.0 (pide crédito al autor) |
+| 06b_santa_teresa_frontera.jpg | File:Construction Staging Area for the Santa Teresa Border Wall Replacement project | Dominio público (CBP) |
+| 07_corte_brooklyn.jpg | File:Federal Courthouse Brooklyn.jpg | CC BY-SA 4.0 (pide crédito al autor) |
+| 08_culiacan.jpg | File:Vista panorámica de Culiacán.jpg | CC BY-SA 4.0 (pide crédito al autor) |
+
+Créditos para la descripción: «Fotos: DEA, Departamento de Estado de EE. UU., CBP y Wikimedia Commons (CC BY-SA)».
 
 ## Voz
 ElevenLabs, voz guardada «Narcos» (`MQLNtHTzHgb7hGyKKuI0`), modelo eleven_multilingual_v2, 56 s.
