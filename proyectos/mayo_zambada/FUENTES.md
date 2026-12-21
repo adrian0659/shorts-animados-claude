@@ -14,3 +14,7 @@ No usado por no poder confirmarlo: lugar y año de nacimiento, «nunca pisó la 
 
 ## Fotos (origen de cada una)
 Pendiente de reunir.
+
+## Voz
+ElevenLabs, voz guardada «Narcos» (`MQLNtHTzHgb7hGyKKuI0`), modelo eleven_multilingual_v2, 56 s.
+Parecido con el narrador del short de referencia: 0.909 (ECAPA). El archivo `voz.mp3` no se sube al repo.
