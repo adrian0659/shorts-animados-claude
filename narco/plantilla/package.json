@@ -1,0 +1,28 @@
+{
+  "name": "historias-narco-plantilla",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Plantilla Remotion para shorts documentales de narco (estilo noticiero).",
+  "scripts": {
+    "estudio": "remotion studio src/index.ts",
+    "fotos": "remotion still src/index.ts Narco out/foto.png",
+    "render": "remotion render src/index.ts Narco out/video.mp4 --codec h264 --crf 18"
+  },
+  "dependencies": {
+    "@fontsource/anton": "5.3.1",
+    "@fontsource/courier-prime": "5.3.1",
+    "@fontsource/montserrat": "5.3.1",
+    "@fontsource/oswald": "5.3.1",
+    "@fontsource/playfair-display": "5.3.1",
+    "@remotion/cli": "4.0.550",
+    "d3-geo": "3.1.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/d3-geo": "3.1.0",
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}

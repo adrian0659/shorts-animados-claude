@@ -33,6 +33,12 @@ Probada en **Alejandro Magno en Gaugamela** (47 mil contra 100 mil, con 100,000 
 **Nuevo (noviembre 2026): shorts 3D realistas en Blender**, del video «Cómo hacer shorts 3D ultra realistas con Claude»:
 puntadas en el brazo y en la pierna, con piel, herida, hilo y vello que se ven reales. Todo en `realista/`.
 
+## Nuevo: shorts documentales de narcos (`narco/`)
+Una skill aparte para crónicas reales del narcotráfico en formato vertical, con voz dramática, imágenes
+ilustrativas con zoom lento, títulos con barra dorada, citas en amarillo, cifras y mapas animados de México.
+Trae una plantilla de Remotion, herramientas de voz, ritmo, sincronización y música, y un ejemplo completo. Para usarla, pega en
+Claude Code: «Lee narco/SKILL.md y hazme un short de narcos sobre …».
+
 ## Qué trae
 | Carpeta | Qué es |
 |---|---|
@@ -42,6 +48,7 @@ puntadas en el brazo y en la pierna, con piel, herida, hilo y vello que se ven r
 | `plantillas/audio/` | Sonido sintetizado: efectos, música, mezcla con la voz y volumen final |
 | `plantillas/scripts/` | Fotos sueltas, hojas lado a lado, unir el trabajo de los agentes y revisión cuadro por cuadro |
 | `realista/` | Shorts 3D realistas en Blender: guía (`REALISTA.md`), dos escenas completas (brazo y pierna con puntadas), medición de cámara y recursos con su licencia |
+| `narco/` | **Nuevo:** skill aparte `historias-narco` para shorts documentales de narcos estilo noticiero (imágenes ilustrativas, títulos dorados, citas, mapas animados con rutas). Empieza en `narco/SKILL.md` |
 | `herramientas/medir_30fps.py` | Mide cualquier short a 30 cuadros por segundo: hojas, cortes, movimiento de cámara, color |
 | `referencias/BIBLIA_DE_ESTILO.md` | La fórmula del guion y de la imagen medida en 20 shorts de referencia |
 | `referencias/reportes_en/` | Siete reportes con medidas: movimiento, profundidad, texturas, personajes, luz, contornos, color (en inglés) |

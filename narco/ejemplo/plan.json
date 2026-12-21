@@ -1,0 +1,298 @@
+{
+  "titulo": "La entrega del Mayo Zambada",
+  "voz": "voz.mp3",
+  "musica": "musica.wav",
+  "volMusica": 0.2,
+  "escenas": [
+    {
+      "tipo": "imagen",
+      "inicio": 0,
+      "fin": 0,
+      "img": "img/01.jpg",
+      "mov": "acercar",
+      "entrada": "golpe",
+      "sfx": "golpe",
+      "grado": "noche",
+      "texto": "Durante más de cincuenta años, nadie pudo atraparlo.",
+      "rotulos": [
+        {
+          "tipo": "titulo",
+          "titulo": "El Mayo",
+          "sub": "50 años prófugo",
+          "posicion": "arriba"
+        }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "inicio": 0,
+      "fin": 0,
+      "img": "img/02.jpg",
+      "mov": "izquierda",
+      "texto": "Ni el gobierno de México, ni la DEA, ni sus enemigos."
+    },
+    {
+      "tipo": "imagen",
+      "inicio": 0,
+      "fin": 0,
+      "img": "img/03.jpg",
+      "mov": "alejar",
+      "entrada": "flash",
+      "sfx": "flash",
+      "texto": "Hasta el 25 de julio de 2024.",
+      "rotulos": [
+        {
+          "tipo": "titulo",
+          "titulo": "Jueves 25 · Julio",
+          "sub": "2024 · Culiacán",
+          "posicion": "centro"
+        }
+      ]
+    },
+    {
+      "tipo": "mapa",
+      "inicio": 0,
+      "fin": 0,
+      "titulo": "Rumbo al norte",
+      "fecha": "Jue 25 jul 2024",
+      "sfx": "whoosh",
+      "vista": {
+        "centro": [
+          -104.5,
+          27.5
+        ],
+        "ancho": 16
+      },
+      "vistaFinal": {
+        "centro": [
+          -106.5,
+          29.6
+        ],
+        "ancho": 11
+      },
+      "resaltar": [
+        "Sinaloa"
+      ],
+      "puntos": [
+        {
+          "nombre": "Culiacán",
+          "color": "blanco",
+          "desde": 0.2
+        },
+        {
+          "nombre": "Santa Teresa",
+          "desde": 1.6
+        }
+      ],
+      "rutas": [
+        {
+          "de": "Culiacán",
+          "a": "Santa Teresa",
+          "icono": "avion",
+          "desde": 0.4,
+          "duracion": 1.8
+        }
+      ],
+      "fuente": "Fuente: Departamento de Justicia de EE.UU.",
+      "texto": "Ese día, una avioneta aterrizó en Santa Teresa, Nuevo México, a minutos de El Paso."
+    },
+    {
+      "tipo": "imagen",
+      "inicio": 0,
+      "fin": 0,
+      "img": "img/05.jpg",
+      "mov": "acercar",
+      "marco": "ovalo",
+      "grado": "neutro",
+      "entrada": "golpe",
+      "sfx": "tecla",
+      "texto": "Adentro venían dos hombres. Ismael Zambada, el Mayo, de setenta y seis años.",
+      "rotulos": [
+        {
+          "tipo": "titulo",
+          "titulo": "Ismael Zambada",
+          "sub": "El Mayo · 76 años",
+          "posicion": "arriba",
+          "desde": 0.9
+        }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "inicio": 0,
+      "fin": 0,
+      "img": "img/06.jpg",
+      "mov": "acercar",
+      "marco": "ovalo",
+      "grado": "neutro",
+      "sfx": "tecla",
+      "texto": "Y Joaquín Guzmán López, hijo del Chapo.",
+      "rotulos": [
+        {
+          "tipo": "titulo",
+          "titulo": "Joaquín Guzmán",
+          "sub": "Hijo del Chapo",
+          "posicion": "arriba"
+        }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "inicio": 0,
+      "fin": 0,
+      "img": "img/07.jpg",
+      "mov": "derecha",
+      "grado": "frio",
+      "texto": "Agentes federales los esperaban en la pista.",
+      "rotulos": [
+        {
+          "tipo": "dato",
+          "texto": "Santa Teresa · Nuevo México"
+        }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "inicio": 0,
+      "fin": 0,
+      "img": "img/08.jpg",
+      "mov": "acercar",
+      "entrada": "golpe",
+      "sfx": "golpe",
+      "grado": "calido",
+      "texto": "Por el Mayo, Estados Unidos ofrecía hasta quince millones de dólares.",
+      "rotulos": [
+        {
+          "tipo": "cifra",
+          "numero": 15000000,
+          "prefijo": "$",
+          "texto": "dólares de recompensa",
+          "posicion": "centro",
+          "desde": 1.2
+        }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "inicio": 0,
+      "fin": 0,
+      "img": "img/09.jpg",
+      "mov": "subir",
+      "grado": "calido",
+      "entrada": "fundido",
+      "texto": "Semanas después, el Mayo contó su versión en una carta. Dijo que lo citaron a una reunión en Culiacán.",
+      "rotulos": [
+        {
+          "tipo": "dato",
+          "texto": "La carta · 10 ago 2024"
+        }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "inicio": 0,
+      "fin": 0,
+      "img": "img/10.jpg",
+      "mov": "acercar",
+      "fuerza": 1.6,
+      "grado": "noche",
+      "entrada": "golpe",
+      "sfx": "golpe",
+      "texto": "Y que ahí lo emboscaron, le taparon la cabeza y lo subieron al avión a la fuerza.",
+      "rotulos": [
+        {
+          "tipo": "cita",
+          "arriba": "Según su carta",
+          "abajo": "Me secuestraron",
+          "posicion": "abajo",
+          "desde": 0.8
+        }
+      ]
+    },
+    {
+      "tipo": "mapa",
+      "inicio": 0,
+      "fin": 0,
+      "titulo": "Guerra en Sinaloa",
+      "fecha": "Desde sep 2024",
+      "vista": {
+        "centro": [
+          -107.3,
+          24.9
+        ],
+        "ancho": 7
+      },
+      "vistaFinal": {
+        "centro": [
+          -107.4,
+          24.8
+        ],
+        "ancho": 4.5
+      },
+      "resaltar": [
+        "Sinaloa"
+      ],
+      "puntos": [
+        {
+          "nombre": "Culiacán",
+          "desde": 0.3
+        },
+        {
+          "nombre": "Navolato",
+          "desde": 0.9,
+          "etiqueta": false
+        },
+        {
+          "nombre": "Eldorado",
+          "desde": 1.2,
+          "etiqueta": false
+        }
+      ],
+      "texto": "En Sinaloa, esa traición encendió una guerra entre Mayos y Chapitos."
+    },
+    {
+      "tipo": "imagen",
+      "inicio": 0,
+      "fin": 0,
+      "img": "img/12.jpg",
+      "mov": "alejar",
+      "grado": "frio",
+      "entrada": "fundido",
+      "sfx": "sube",
+      "texto": "Y en agosto de 2025, en una corte de Brooklyn,",
+      "rotulos": [
+        {
+          "tipo": "dato",
+          "texto": "Corte federal · Brooklyn",
+          "desde": 0.4
+        }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "inicio": 0,
+      "fin": 0,
+      "img": "img/13.jpg",
+      "mov": "acercar",
+      "fuerza": 1.4,
+      "grado": "frio",
+      "entrada": "golpe",
+      "sfx": "golpe",
+      "texto": "el capo que nunca había pisado una cárcel se declaró culpable.",
+      "rotulos": [
+        {
+          "tipo": "titulo",
+          "titulo": "Culpable",
+          "sub": "25 ago 2025",
+          "posicion": "centro",
+          "desde": 2.2
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Fuente: Departamento de Justicia de EE.UU.",
+          "desde": 2.5
+        }
+      ]
+    }
+  ]
+}

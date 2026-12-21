@@ -1,0 +1,5 @@
+node_modules/
+out/
+# Lo de cada proyecto (voz, música, imágenes, plan) no se sube: la plantilla solo trae los mapas.
+public/*
+!public/mapas/
