@@ -1,0 +1,447 @@
+[
+{
+"text": "Si",
+"start": 0.0,
+"end": 0.16
+},
+{
+"text": "metes",
+"start": 0.24,
+"end": 0.48
+},
+{
+"text": "una",
+"start": 0.56,
+"end": 0.64
+},
+{
+"text": "manzana",
+"start": 0.72,
+"end": 1.12
+},
+{
+"text": "en",
+"start": 1.2,
+"end": 1.28
+},
+{
+"text": "una",
+"start": 1.36,
+"end": 1.44
+},
+{
+"text": "bolsa",
+"start": 1.52,
+"end": 1.76
+},
+{
+"text": "de",
+"start": 1.8,
+"end": 1.84
+},
+{
+"text": "papel",
+"start": 1.92,
+"end": 2.24
+},
+{
+"text": "con",
+"start": 2.32,
+"end": 2.4
+},
+{
+"text": "plátanos",
+"start": 2.48,
+"end": 2.88
+},
+{
+"text": "verdes,",
+"start": 2.96,
+"end": 3.52
+},
+{
+"text": "maduran",
+"start": 3.64,
+"end": 4.0
+},
+{
+"text": "mucho",
+"start": 4.08,
+"end": 4.4
+},
+{
+"text": "más",
+"start": 4.48,
+"end": 4.56
+},
+{
+"text": "rápido.",
+"start": 4.64,
+"end": 5.44
+},
+{
+"text": "Y",
+"start": 5.48,
+"end": 5.52
+},
+{
+"text": "no",
+"start": 5.6,
+"end": 5.76
+},
+{
+"text": "es",
+"start": 5.8,
+"end": 5.84
+},
+{
+"text": "magia.",
+"start": 5.92,
+"end": 6.72
+},
+{
+"text": "La",
+"start": 6.76,
+"end": 6.8
+},
+{
+"text": "manzana",
+"start": 6.88,
+"end": 7.28
+},
+{
+"text": "suelta",
+"start": 7.32,
+"end": 7.6
+},
+{
+"text": "un",
+"start": 7.68,
+"end": 7.76
+},
+{
+"text": "gas",
+"start": 7.88,
+"end": 8.0
+},
+{
+"text": "invisible:",
+"start": 8.32,
+"end": 8.96
+},
+{
+"text": "el",
+"start": 9.04,
+"end": 9.12
+},
+{
+"text": "etileno.",
+"start": 9.2,
+"end": 10.16
+},
+{
+"text": "El",
+"start": 10.24,
+"end": 10.32
+},
+{
+"text": "gas",
+"start": 10.48,
+"end": 10.64
+},
+{
+"text": "llena",
+"start": 10.72,
+"end": 10.96
+},
+{
+"text": "la",
+"start": 11.0,
+"end": 11.04
+},
+{
+"text": "bolsa",
+"start": 11.12,
+"end": 11.52
+},
+{
+"text": "y",
+"start": 11.6,
+"end": 11.68
+},
+{
+"text": "le",
+"start": 11.72,
+"end": 11.76
+},
+{
+"text": "llega",
+"start": 11.84,
+"end": 12.053
+},
+{
+"text": "al",
+"start": 12.107,
+"end": 12.16
+},
+{
+"text": "plátano",
+"start": 12.2,
+"end": 12.64
+},
+{
+"text": "como",
+"start": 12.76,
+"end": 12.88
+},
+{
+"text": "una",
+"start": 12.96,
+"end": 13.04
+},
+{
+"text": "alarma.",
+"start": 13.12,
+"end": 13.92
+},
+{
+"text": "Por",
+"start": 14.0,
+"end": 14.08
+},
+{
+"text": "dentro,",
+"start": 14.2,
+"end": 14.64
+},
+{
+"text": "el",
+"start": 14.68,
+"end": 14.72
+},
+{
+"text": "almidón",
+"start": 14.8,
+"end": 15.2
+},
+{
+"text": "se",
+"start": 15.28,
+"end": 15.36
+},
+{
+"text": "convierte",
+"start": 15.44,
+"end": 15.76
+},
+{
+"text": "en",
+"start": 15.84,
+"end": 15.92
+},
+{
+"text": "azúcar,",
+"start": 16.0,
+"end": 16.72
+},
+{
+"text": "la",
+"start": 16.8,
+"end": 16.88
+},
+{
+"text": "cáscara",
+"start": 16.96,
+"end": 17.44
+},
+{
+"text": "pasa",
+"start": 17.52,
+"end": 17.68
+},
+{
+"text": "de",
+"start": 17.76,
+"end": 17.84
+},
+{
+"text": "verde",
+"start": 17.92,
+"end": 18.16
+},
+{
+"text": "a",
+"start": 18.2,
+"end": 18.24
+},
+{
+"text": "amarillo",
+"start": 18.36,
+"end": 18.8
+},
+{
+"text": "y",
+"start": 18.96,
+"end": 19.04
+},
+{
+"text": "la",
+"start": 19.08,
+"end": 19.12
+},
+{
+"text": "fruta",
+"start": 19.28,
+"end": 19.6
+},
+{
+"text": "se",
+"start": 19.68,
+"end": 19.76
+},
+{
+"text": "ablanda.",
+"start": 19.8,
+"end": 20.48
+},
+{
+"text": "¿Quieres",
+"start": 20.72,
+"end": 21.04
+},
+{
+"text": "que",
+"start": 21.08,
+"end": 21.12
+},
+{
+"text": "tu",
+"start": 21.2,
+"end": 21.28
+},
+{
+"text": "fruta",
+"start": 21.32,
+"end": 21.6
+},
+{
+"text": "dure",
+"start": 21.64,
+"end": 21.84
+},
+{
+"text": "más?",
+"start": 21.88,
+"end": 22.36
+},
+{
+"text": "Separa",
+"start": 22.56,
+"end": 22.96
+},
+{
+"text": "las",
+"start": 23.0,
+"end": 23.04
+},
+{
+"text": "manzanas",
+"start": 23.12,
+"end": 23.6
+},
+{
+"text": "del",
+"start": 23.64,
+"end": 23.68
+},
+{
+"text": "frutero.",
+"start": 23.76,
+"end": 24.64
+},
+{
+"text": "Porque",
+"start": 24.72,
+"end": 24.88
+},
+{
+"text": "una",
+"start": 24.96,
+"end": 25.12
+},
+{
+"text": "fruta",
+"start": 25.2,
+"end": 25.52
+},
+{
+"text": "le",
+"start": 25.6,
+"end": 25.68
+},
+{
+"text": "avisa",
+"start": 25.76,
+"end": 26.08
+},
+{
+"text": "a",
+"start": 26.12,
+"end": 26.16
+},
+{
+"text": "la",
+"start": 26.2,
+"end": 26.24
+},
+{
+"text": "otra",
+"start": 26.32,
+"end": 26.56
+},
+{
+"text": "que",
+"start": 26.64,
+"end": 26.72
+},
+{
+"text": "ya",
+"start": 26.8,
+"end": 26.96
+},
+{
+"text": "es",
+"start": 27.04,
+"end": 27.12
+},
+{
+"text": "hora.",
+"start": 27.2,
+"end": 27.84
+},
+{
+"text": "Sígueme",
+"start": 27.92,
+"end": 28.32
+},
+{
+"text": "para",
+"start": 28.44,
+"end": 28.56
+},
+{
+"text": "más",
+"start": 28.6,
+"end": 28.72
+},
+{
+"text": "datos",
+"start": 28.8,
+"end": 29.04
+},
+{
+"text": "así.",
+"start": 29.12,
+"end": 29.68
+}
+]

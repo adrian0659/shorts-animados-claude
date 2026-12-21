@@ -4,7 +4,9 @@ description: >-
   Crea shorts verticales animados de dos estilos, caricatura 2D en un mundo 3D
   con Three.js y Remotion, o animación 3D realista con Blender. Úsala cuando
   pidan la skill de shorts de LuisPa, un video como el de Alejandro o el puente,
-  o animaciones realistas como las de puntadas en Blender.
+  o animaciones realistas como las de puntadas en Blender. También hace reels de
+  datos curiosos en 3D caricatura con vistas en corte y subtítulos palabra por
+  palabra («Si haces X…», «Sígueme para más datos así»): ver dato3d/README.md.
 ---
 
 # Shorts animados 3D (three.js + Remotion)
@@ -16,11 +18,13 @@ Cuando alguien abra la skill por primera vez o no haya elegido un estilo, explic
 1. **Animación 3D realista con Blender**: escenas creadas con modelos, materiales, luces y cámara 3D, por ejemplo animaciones explicativas de anatomía. El ejemplo muestra una herida con puntadas: avisa antes de mostrarlo. [Ver imagen](ejemplos/animacion-realista.png) · [Ver video de Blender](ejemplos/video-blender-puntadas.mp4) (vista previa de 9 s, sin audio).
 2. **Caricatura animada**: personajes planos de caricatura en escenarios 3D coloridos. Se crea con código usando Three.js y Remotion. [Ver imagen](ejemplos/animacion-caricatura.jpg) · [Ver video de Alejandro Magno](ejemplos/video-alejandro-caricatura.mp4) (vista previa de 9,8 s con audio).
 
-Si el entorno permite mostrar imágenes o reproducir videos, muestra ambos ejemplos directamente en el chat; de lo contrario, proporciona enlaces o rutas completas a los archivos locales para que la persona los abra. No afirmes que se mostraron o reprodujeron si el entorno no pudo hacerlo. Pregunta «¿Cuál estilo quieres: realista con Blender o caricatura?» y espera la respuesta antes de instalar o preparar herramientas. Si ya indicó claramente el estilo, respétalo y evita volver a preguntar.
+3. **Dato curioso 3D**: un dato explicado en ~30 s con un personaje 3D de caricatura, vistas en corte para enseñar lo invisible y subtítulos palabra por palabra, como los reels virales de datos. Se hace con código (three.js). [Ver video de la manzana](ejemplos/video-dato-manzana.mp4) · [Ver hoja de fotos](ejemplos/dato-manzana-hoja.jpg) (30 s con audio). Proceso completo en `dato3d/README.md`.
+
+Si el entorno permite mostrar imágenes o reproducir videos, muestra ambos ejemplos directamente en el chat; de lo contrario, proporciona enlaces o rutas completas a los archivos locales para que la persona los abra. No afirmes que se mostraron o reprodujeron si el entorno no pudo hacerlo. Pregunta «¿Cuál estilo quieres: realista con Blender, caricatura o dato curioso 3D?» y espera la respuesta antes de instalar o preparar herramientas. Si ya indicó claramente el estilo, respétalo y evita volver a preguntar.
 
 Habla en español sencillo. Pregunta una cosa por vez cuando la persona sea principiante, explica cualquier término técnico y acompaña la instalación sin asumir que sabe programar. Comprueba sistema operativo, programas disponibles y requisitos de la ruta elegida; explica las opciones y posibles costos antes de que el usuario elija proveedores externos de voz u otros servicios. No solicites claves en el chat. El paquete contiene plantillas, no un video terminado ni un proyecto que funcione automáticamente al descargarlo.
 
-Después pide la idea y la duración. Ayuda a preparar y revisar guion, voz y escenas; genera avances y deja espacio para que la persona indique correcciones. Continúa hacia el render y verifica que se haya producido un MP4 con imagen y audio cuando las herramientas y recursos estén disponibles. No prometas calidad o resultado automático: si falta algo, explica qué está pendiente y cómo resolverlo. Sigue `realista/REALISTA.md` solo para Blender; para caricatura sigue el proceso de abajo.
+Después pide la idea y la duración. Ayuda a preparar y revisar guion, voz y escenas; genera avances y deja espacio para que la persona indique correcciones. Continúa hacia el render y verifica que se haya producido un MP4 con imagen y audio cuando las herramientas y recursos estén disponibles. No prometas calidad o resultado automático: si falta algo, explica qué está pendiente y cómo resolverlo. Sigue `realista/REALISTA.md` solo para Blender; `dato3d/README.md` para el dato curioso 3D; para caricatura sigue el proceso de abajo.
 
 ### Entrega sencilla en Mac y Windows
 

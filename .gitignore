@@ -5,3 +5,5 @@ proyectos/*/*.wav
 proyectos/*/*.palabras.json
 proyectos/*/todas/
 proyectos/*/paginas*/
+dato3d/node_modules/
+dato3d/**/salida/

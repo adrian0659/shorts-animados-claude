@@ -6,6 +6,7 @@
 
 1. **Realista con Blender:** animaciones con modelos y materiales 3D, como una explicación visual de anatomía. [Ver imagen](ejemplos/animacion-realista.png) · [Ver video de puntadas](ejemplos/video-blender-puntadas.mp4) (vista previa de 9 segundos, sin audio; muestra una herida).
 2. **Caricatura animada:** personajes de caricatura en un mundo 3D de colores. [Ver imagen](ejemplos/animacion-caricatura.jpg) · [Ver video de Alejandro Magno](ejemplos/video-alejandro-caricatura.mp4) (9,8 segundos, con audio).
+3. **Dato curioso 3D:** un dato explicado en 30 segundos con un personaje 3D de caricatura, vistas en corte y subtítulos palabra por palabra. Todo con código (three.js). [Ver video de la manzana](ejemplos/video-dato-manzana.mp4) · [Ver hoja de fotos](ejemplos/dato-manzana-hoja.jpg). Instrucciones en `dato3d/README.md`.
 
 No necesitas descargar carpetas por separado. La descarga por sí sola no abre Claude ni instala la skill:
 
