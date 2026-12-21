@@ -1,0 +1,168 @@
+{
+ "salida": "salida/conquest.mp4",
+ "voz": "voz.mp3",
+ "encuadre": "completo",
+ "tomas": [
+  {
+   "texto": "¿Sabías que el viltrumita más brutal que enfrentó Invincible… era un anciano?",
+   "img": "paginas_suaves/a100.jpg",
+   "panel": 0,
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Después de la Invincible War, Mark estaba destrozado entre los escombros.",
+   "vinetas": [
+    {
+     "img": "paginas_suaves/a099.jpg",
+     "panel": 5,
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas_suaves/a099.jpg",
+     "panel": 6,
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Entonces llegó él: Conquest, enviado por el Imperio Viltrum.",
+   "img": "paginas_suaves/a100.jpg",
+   "caja_rel": [
+    0.0,
+    0.0,
+    1.0,
+    0.62
+   ],
+   "mov": "zoom_out"
+  },
+  {
+   "texto": "«Nunca he fallado en asimilar un planeta», le advirtió.",
+   "img": "paginas_suaves/a101.jpg",
+   "panel": 2,
+   "mov": "pan_izq"
+  },
+  {
+   "texto": "Y si Mark se oponía… lo asesinaría.",
+   "img": "paginas_suaves/a101.jpg",
+   "panel": 5,
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Mark no lo dudó: lo único que quería era golpear algo tan fuerte como pudiera.",
+   "vinetas": [
+    {
+     "img": "paginas_suaves/a101.jpg",
+     "panel": 3,
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas_suaves/a101.jpg",
+     "panel": 4,
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Pelearon entre rascacielos… ¡y hasta en el espacio!",
+   "vinetas": [
+    {
+     "img": "paginas_suaves/a115.jpg",
+     "panel": 0,
+     "mov": "pan_abajo"
+    },
+    {
+     "img": "paginas_suaves/a115.jpg",
+     "panel": 1,
+     "mov": "pan_arriba"
+    },
+    {
+     "img": "paginas_suaves/a120.jpg",
+     "panel": 0,
+     "mov": "pan_der",
+     "peso": 1.4
+    }
+   ]
+  },
+  {
+   "texto": "Pero Conquest le confesó que no estaba ahí por el imperio.",
+   "img": "paginas_suaves/a115.jpg",
+   "panel": 2,
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "«Estoy aquí porque DISFRUTO esto».",
+   "img": "paginas_suaves/a115.jpg",
+   "caja_rel": [
+    0.63,
+    0.03,
+    1.0,
+    0.75
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Cuando Atom Eve llegó a ayudar, Conquest la destrozó de un solo golpe.",
+   "vinetas": [
+    {
+     "img": "paginas_suaves/b011.jpg",
+     "caja_rel": [
+      0.0,
+      0.47,
+      1.0,
+      1.0
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas_suaves/b013.jpg",
+     "panel": 1,
+     "mov": "zoom_in",
+     "peso": 0.8
+    }
+   ]
+  },
+  {
+   "texto": "Y Mark, bañado en sangre, perdió el control.",
+   "img": "paginas_suaves/b037.jpg",
+   "caja_rel": [
+    0.03,
+    0.28,
+    0.6,
+    0.51
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "«¿Esto aún es divertido? ¿Lo estás disfrutando?»",
+   "img": "paginas_suaves/b038.jpg",
+   "panel": 1,
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Lo golpeó una y otra vez, hasta dejarlo irreconocible.",
+   "vinetas": [
+    {
+     "img": "paginas_suaves/b039.jpg",
+     "panel": 0,
+     "mov": "pan_der",
+     "peso": 1.4
+    },
+    {
+     "img": "paginas_suaves/b040.jpg",
+     "panel": 1,
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "¿Crees que la serie se atreverá a mostrar esta pelea?",
+   "img": "paginas_suaves/b040.jpg",
+   "panel": 2,
+   "mov": "zoom_out"
+  }
+ ]
+}
