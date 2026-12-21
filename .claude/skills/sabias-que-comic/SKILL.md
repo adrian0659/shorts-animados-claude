@@ -70,6 +70,16 @@ python3 comic/paneles.py proyectos/<nombre>/paginas/*.jpg
 Saca fotos numeradas de cada viñeta en `salida/paneles/`. Míralas para elegir qué viñeta va con cada frase.
 Si la detección falla en una página, usa `"caja_rel": [x0, y0, x1, y1]` (fracciones 0–1 de la página).
 
+### Sangre suavizada (opcional)
+Si el cómic es muy sangriento, oscurece la sangre antes de armar el plan:
+```
+python3 comic/sin_sangre.py proyectos/<nombre>/paginas/*.jpg      # → proyectos/<nombre>/paginas_suaves/
+```
+El rojo carmesí pasa a un tono oscuro sin color (como sombra de tinta); pelo rojo, rosas y pieles casi no
+cambian. Revisa un antes/después y usa `paginas_suaves/` en el plan. Dile a la persona que esto baja lo
+gráfico de la imagen, pero que no garantiza que YouTube o TikTok no restrinjan el video: las plataformas
+juzgan la violencia por todo el contenido, no solo por el color.
+
 ## 5. Plan de tomas
 Copia `plantillas/plan.json` a `proyectos/<nombre>/plan.json` (si no hay música, borra `"musica"` y `"vol_musica"`). Claves:
 - `"encuadre": "completo"` — **siempre** en este formato: la viñeta se ve entera (cabezas y pies) sobre su

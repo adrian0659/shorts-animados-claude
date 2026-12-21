@@ -5,6 +5,8 @@ Fuentes: PDF «Invincible 58-62» (Drive id `16p_QPaCt1U8Xp6QVIW99RAs4aVszFWe7`)
 PDF «Invincible 63-66» (Drive id `1q1VWmZzga9-KTiEcuXxBDVUQtoyFtXI-`) → `paginas/bNNN.jpg` (NNN = imagen del PDF, `pdfimages -j`).
 Vertical 9:16, ~55 s. Voz: «Cómics» (ElevenLabs). BORRADOR — falta aprobación.
 
+Imágenes: se usan `paginas_suaves/` (sangre oscurecida con `comic/sin_sangre.py`).
+
 Nota: en el #64 Conquest queda destrozado, pero el cómic no dice que muera; el guion no lo afirma.
 
 | Pág. | Narración |
