@@ -1,0 +1,15 @@
+{
+ "salida": "salida/short.mp4",
+ "voz": "voz.mp3",
+ "musica": "musica.mp3",
+ "vol_musica": 0.18,
+ "encuadre": "completo",
+ "tomas": [
+  {"texto": "¿Sabías que Battle Beast tuvo una hija?", "img": "paginas/p01.jpg", "panel": 0, "mov": "zoom_in", "impacto": true},
+  {"texto": "Frase de contexto.", "img": "paginas/p02.jpg", "panel": 1, "mov": "pan_der"},
+  {"texto": "Frase larga que se reparte en dos viñetas.", "vinetas": [
+    {"img": "paginas/p03.jpg", "panel": 0},
+    {"img": "paginas/p03.jpg", "caja_rel": [0.0, 0.5, 1.0, 1.0], "mov": "pan_abajo"}]},
+  {"texto": "El giro final.", "img": "paginas/p04.jpg", "panel": 2, "mov": "zoom_out", "impacto": true}
+ ]
+}

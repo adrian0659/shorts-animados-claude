@@ -69,3 +69,8 @@ Basada en [claude-animated-shorts](https://github.com/mromidev/claude-animated-s
 El código y los documentos son MIT (ver `LICENSE`). Los cuadros de referencia vienen solo para estudiar el estilo.
 
 **Nuevo: shorts narrados de cómic** («¿Sabías que...?»): páginas de cómic + voz, con paneos por viñeta sincronizados a la narración. Todo en `comic/`.
+
+**Nueva skill: `.claude/skills/sabias-que-comic/`**, para hacer shorts «¿Sabías que...?» de cómic como
+«¿Sabías que Battle Beast tuvo una hija? | Invincible». Incluye el guion, la voz, el plan de tomas sobre fondo
+desenfocado, el render con `comic/` y el título y los hashtags. Claude Code la carga sola cuando abres esta carpeta;
+pídele «hazme un short de ¿sabías que...? de <personaje>».
