@@ -4,7 +4,8 @@ description: >-
   Crea shorts verticales animados de dos estilos, caricatura 2D en un mundo 3D
   con Three.js y Remotion, o animación 3D realista con Blender. Úsala cuando
   pidan la skill de shorts de LuisPa, un video como el de Alejandro o el puente,
-  o animaciones realistas como las de puntadas en Blender.
+  o animaciones realistas como las de puntadas en Blender, o historias del narco
+  con fotos reales en formato expediente (ver narco/SKILL.md).
 ---
 
 # Shorts animados 3D (three.js + Remotion)
