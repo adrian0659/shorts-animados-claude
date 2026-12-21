@@ -67,7 +67,10 @@ Divide el guion en escenas `[01] …` de **2 a 5 s** cada una (de 6 a 15 palabra
 Muestra el guion y espera a que lo apruebe.
 
 ### 3. Voz y ritmo
-- Elige una voz grave de narrador documental en español latino (con ElevenLabs, `creative_list_voices` con
+- **Voz de la casa: «Narcos»** (voz clonada de la persona, acento mexicano, `voice_id` `MQLNtHTzHgb7hGyKKuI0`). Úsala por
+  defecto; solo cambia si la persona pide otra. Ya habla a unas 3 palabras por segundo: en `ritmo.py` usa `--velocidad 1.0`
+  (solo recorta pausas) y en `tiempos_por_pausas.py` usa `--umbral -30 --pausa 0.12`, porque hace pausas cortas.
+- Si no hay voz de la casa, elige una voz grave de narrador documental en español latino (con ElevenLabs, `creative_list_voices` con
   `languages: ["es"]` y la búsqueda «deep documentary narrator»). El ejemplo usa «Damián» con `eleven_multilingual_v2`.
 - Genera **una** toma con todo el guion. Guarda el mp3 y la lista `words` (inicio y fin de cada palabra).
 - Si la toma llega **sin** `words`, calcula los tiempos con las pausas del audio (sin gastar créditos):

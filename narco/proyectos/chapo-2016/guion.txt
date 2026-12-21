@@ -1,6 +1,7 @@
 # La última captura del Chapo — guion (~55 s)
 # Fuentes: Expansión (8 ene 2016); CNN en Español (8 ene 2016); Zeta Tijuana (ene 2016, jul 2019);
 # Vanguardia («No me entreguen a los marinos…»); Expansión Política (las dos fugas del Chapo).
+# Voz: «Narcos» (voz clonada de la persona), eleven_multilingual_v2, ritmo 1.0, pausas de 0.22 s como máximo
 [01] El hombre más buscado del mundo terminó en el cuarto cincuenta y uno de un motel.
 [02] Seis meses antes, el Chapo se había fugado del Altiplano por un túnel de kilómetro y medio.
 [03] Salió por la regadera de su celda.
