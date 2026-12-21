@@ -1,19 +1,26 @@
-# Guion — ¿Sabías que Omni-Man terminó en una prisión viltrumita?
+# Guion — ¿Sabías que Omni-Man escapó de prisión con Allen y reveló el secreto de Viltrum?
 
-Cómic: Invincible (Robert Kirkman, Ryan Ottley). Números exactos: por confirmar con las páginas.
-Vertical 9:16, 40–60 s. Voz: por elegir. BORRADOR: verificar cada dato contra las páginas.
+Cómic: Invincible #66 (2009), Robert Kirkman (guion), Cory Walker (dibujo), Dave McCaig (color).
+Fuente: PDF «Invincible 63-66» (Google Drive id `1q1VWmZzga9-KTiEcuXxBDVUQtoyFtXI-`), páginas 81-99 del PDF.
+Las páginas se extraen con `pdfimages -j` y se guardan como `paginas/pNNN.jpg` (NNN = número de imagen del PDF).
+Vertical 9:16, ~50 s, ~150 palabras. Voz: por elegir.
 
-| Págs. | Narración |
+Nota: la prisión en sí no sale en los números 58-66; en el #66 Allen solo cuenta que estuvo preso
+«unos meses» con Nolan y que escaparon. Todo lo demás está dicho textualmente en el #66.
+
+| Pág. PDF | Narración |
 |---|---|
-| ? | ¿Sabías que Omni-Man terminó encerrado en una prisión de su propio imperio? |
-| ? | Después de casi matar a su hijo, Nolan huyó de la Tierra. |
-| ? | Pero los viltrumitas no perdonan a quien falla una misión. |
-| ? | Lo capturaron y lo encerraron como a un traidor. |
-| ? | En esa prisión conoció a alguien inesperado: Allen el Alien, el amigo de Mark. |
-| ? | Allen estaba ahí porque los viltrumitas querían interrogarlo. |
-| ? | Los dos eran enemigos, pero tenían algo en común: odiaban al imperio. |
-| ? | Juntos planearon la fuga y escaparon. |
-| ? | Y entonces Nolan le contó a Allen el secreto mejor guardado de Viltrum. |
-| ? | Su raza, la que parecía invencible, casi había desaparecido. |
-| ? | Un virus mató a casi todos. Quedaban apenas unos cincuenta viltrumitas en todo el universo. |
-| — | Y con ese secreto empezó la guerra que cambiaría a Omni-Man para siempre. ¿Crees que la serie lo va a mostrar? |
+| p081 | ¿Sabías que Omni-Man escapó de una prisión viltrumita junto a Allen el Alien? |
+| p086 | Después de meses encerrados, los dos huyeron cubiertos de sangre. |
+| p081 | Y ahí, Nolan le contó a Allen la verdad sobre su imperio. |
+| p081 | «Hay menos de cincuenta viltrumitas de sangre pura en el universo». |
+| p082 | Durante casi mil años conquistaron planetas sin que nadie los detuviera. |
+| p082 | Hasta que sus enemigos crearon un virus. |
+| p083-p084 | El virus Scourge mató al noventa y nueve punto nueve por ciento de su población. |
+| p085 | Para ocultarlo, empezaron a cruzarse con las razas que conquistaban. |
+| p085 | Y el ADN humano es casi cien por ciento compatible con el suyo. |
+| p085 | Por eso querían la Tierra: para convertirla en un campo de procreación. |
+| p089 | Allen lo llevó a la Coalición de Planetas, los rebeldes que luchan contra el imperio. |
+| p091 | Pero su líder, Thaedus, les confesó algo que nadie esperaba: |
+| p091 | «Además, soy un viltrumita». |
+| — | ¿Tú sabías que el jefe de los rebeldes era uno de ellos? |
