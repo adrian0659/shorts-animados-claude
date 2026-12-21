@@ -1,0 +1,32 @@
+{
+  "salida": "salida/mayo_zambada.mp4",
+  "voz": "voz.mp3",
+  "musica": "auto",
+  "vol_musica": 0.22,
+  "tomas": [
+    {"texto": "Durante décadas, Estados Unidos ofreció hasta quince millones de dólares por él… y nadie logró atraparlo.",
+     "foto": "fotos/01_cartel_recompensa.jpg", "mov": "zoom_in"},
+    {"texto": "Ismael Zambada García, cofundador del Cártel de Sinaloa. Su apodo… El Mayo.",
+     "foto": "fotos/02_retrato_mayo.jpg", "etiqueta": "El Mayo", "impacto": true, "foco": [0.5, 0.35]},
+    {"texto": "Mientras sus socios caían, él se escondía en la sierra y casi nunca dormía en el mismo lugar.",
+     "foto": "fotos/03_sierra_sinaloa.jpg", "mov": "pan_der"},
+    {"texto": "En 2010 le confesó a un periodista: tengo pánico de que me encierren.",
+     "tipo": "titulo", "lineas": ["Proceso", "Abril · 2010", {"t": "«Tengo pánico de que me encierren»", "en": 0.45}]},
+    {"texto": "El 25 de julio de 2024 subió a una avioneta en Hermosillo, Sonora.",
+     "foto": "fotos/04_avioneta.jpg", "etiqueta": "25 · julio · 2024"},
+    {"texto": "A su lado iba Joaquín Guzmán López, hijo del Chapo.",
+     "foto": "fotos/05_guzman_lopez.jpg", "foco": [0.5, 0.35]},
+    {"texto": "La avioneta no aterrizó en México… aterrizó en Santa Teresa, Nuevo México.",
+     "tipo": "titulo", "impacto": true, "lineas": ["Santa Teresa", "Nuevo México · 2024", {"t": "Del otro lado de la frontera", "en": 0.5}]},
+    {"texto": "Agentes de Estados Unidos los esperaban en la pista. Él asegura que lo secuestraron.",
+     "foto": "fotos/06_aeropuerto_santa_teresa.jpg", "mov": "zoom_out"},
+    {"texto": "Su caída desató una guerra en Sinaloa entre su gente y los hijos del Chapo.",
+     "tipo": "titulo", "impacto": true, "lineas": ["Culiacán", "Sinaloa · desde 2024", {"t": "Más de 2,400 homicidios", "en": 0.45}]},
+    {"texto": "En agosto de 2025, en una corte de Brooklyn, dijo una sola palabra… culpable.",
+     "foto": "fotos/07_corte_brooklyn.jpg", "etiqueta": "Agosto 2025", "fundido": true},
+    {"texto": "El 20 de julio de 2026 lo sentenciaron a cadena perpetua.",
+     "foto": "fotos/02_retrato_mayo.jpg", "bn": true, "etiqueta": "20 · julio · 2026", "foco": [0.5, 0.35]},
+    {"texto": "El hombre que nadie pudo atrapar en décadas… pasará el resto de su vida en una cárcel.",
+     "tipo": "ficha", "foto": "fotos/02_retrato_mayo.jpg", "leyenda": "Sentenciado\nCadena perpetua"}
+  ]
+}
