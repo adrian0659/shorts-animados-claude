@@ -1,0 +1,32 @@
+{
+  "salida": "salida/chapo_fuga.mp4",
+  "voz": "voz.mp3",
+  "musica": "auto",
+  "vol_musica": 0.22,
+  "tomas": [
+    {"texto": "El 11 de julio de 2015, un hombre entró a la regadera de su celda en el penal del Altiplano… y desapareció.",
+     "foto": "fotos/01_penal_altiplano.jpg", "mov": "zoom_in"},
+    {"texto": "Joaquín Guzmán Loera, nacido en Badiraguato, Sinaloa. Su apodo… El Chapo.",
+     "foto": "fotos/02_ficha_chapo.jpg", "etiqueta": "El Chapo", "impacto": true, "foco": [0.5, 0.35]},
+    {"texto": "Ya se había fugado una vez, en 2001, del penal de Puente Grande.",
+     "tipo": "titulo", "lineas": ["Puente Grande", "Jalisco · 2001", {"t": "Primera fuga", "color": "rojo", "en": 0.35}]},
+    {"texto": "Esta vez, bajo la regadera, lo esperaba un túnel de un kilómetro y medio,",
+     "foto": "fotos/03_regadera_tunel.jpg", "etiqueta": "Altiplano · 2015", "mov": "zoom_in", "foco": [0.5, 0.6]},
+    {"texto": "con luz, ventilación… y una motocicleta sobre rieles.",
+     "foto": "fotos/04_tunel_moto.jpg", "mov": "pan_der"},
+    {"texto": "Las cámaras lo grabaron entrando al hueco. Nadie lo vio salir.",
+     "video": "clips/05_camara_celda.mp4", "desde": 0.0, "bn": true, "impacto": true},
+    {"texto": "México lo buscó por tierra, mar y aire durante seis meses.",
+     "foto": "fotos/06_operativo.jpg", "mov": "zoom_out"},
+    {"texto": "Hasta el 8 de enero de 2016. Operación Cisne Negro. Los Mochis, Sinaloa.",
+     "tipo": "titulo", "impacto": true, "lineas": ["Los Mochis", "8 · enero · 2016", {"t": "Operación Cisne Negro", "en": 0.45}]},
+    {"texto": "Lo atraparon huyendo por el drenaje.",
+     "foto": "fotos/07_captura.jpg", "etiqueta": "8 · enero · 2016", "fundido": true},
+    {"texto": "En enero de 2017 fue extraditado a Estados Unidos.",
+     "foto": "fotos/08_extradicion.jpg", "etiqueta": "Enero 2017"},
+    {"texto": "En 2019, un jurado en Nueva York lo declaró culpable de los diez cargos.",
+     "tipo": "titulo", "lineas": ["Nueva York", "Febrero · 2019", {"t": "Culpable de 10 cargos", "en": 0.5}]},
+    {"texto": "Hoy, el Chapo cumple cadena perpetua… en la prisión más segura de Estados Unidos.",
+     "tipo": "ficha", "foto": "fotos/09_perfil.jpg", "leyenda": "Sentenciado\nCadena perpetua + 30 años"}
+  ]
+}

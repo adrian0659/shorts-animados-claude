@@ -47,6 +47,10 @@ estudiar el estilo**:
 - No subas ni publiques sus videos. No digas el nombre del canal en la voz ni en la descripción.
 
 
+## Historias del narco (formato expediente)
+Si piden un video de narcos, capos, cárteles, fugas o capturas con fotos reales (como «¿Quién es el Z-40?»),
+NO uses three.js: sigue `narco/SKILL.md` (motor `narco/motor_narco.py`, ejemplo `narco/ejemplos/plan_chapo.json`).
+
 ## Shorts 3D realistas (Blender)
 Si piden que se vea **real** (piel, heridas, puntadas, cuerpo humano, «render de Blender»), NO uses three.js:
 sigue `realista/REALISTA.md`. Ahí está el proceso, cada pieza (piel, herida, hilo, vello, luz), los errores que ya

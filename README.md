@@ -69,3 +69,6 @@ Basada en [claude-animated-shorts](https://github.com/mromidev/claude-animated-s
 El código y los documentos son MIT (ver `LICENSE`). Los cuadros de referencia vienen solo para estudiar el estilo.
 
 **Nuevo: shorts narrados de cómic** («¿Sabías que...?»): páginas de cómic + voz, con paneos por viñeta sincronizados a la narración. Todo en `comic/`.
+
+**Nuevo: historias del narco** (formato «expediente», como «¿Quién es el Z-40?»): fotos reales con zoom lento,
+voz grave, subtítulos, tarjetas negras con cifras en rojo y ficha final. Todo en `narco/` (skill en `narco/SKILL.md`).

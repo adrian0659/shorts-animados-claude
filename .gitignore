@@ -5,3 +5,7 @@ proyectos/*/*.wav
 proyectos/*/*.palabras.json
 proyectos/*/todas/
 proyectos/*/paginas*/
+proyectos/*/fotos/
+proyectos/*/clips/
+proyectos/*/*.mp4
+__pycache__/
