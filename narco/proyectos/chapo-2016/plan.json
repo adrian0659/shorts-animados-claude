@@ -1,0 +1,462 @@
+{
+  "titulo": "La última captura del Chapo",
+  "voz": "voz.mp3",
+  "musica": "musica.wav",
+  "volMusica": 0.2,
+  "escenas": [
+    {
+      "tipo": "imagen",
+      "inicio": 0.0,
+      "fin": 3.818,
+      "img": "img/ficha.jpg",
+      "mov": "acercar",
+      "marco": "ovalo",
+      "grado": "neutro",
+      "foco": [
+        0.5,
+        0.42
+      ],
+      "entrada": "golpe",
+      "sfx": "golpe",
+      "etiqueta": "Foto: DEA",
+      "texto": "El hombre más buscado del mundo terminó en el cuarto cincuenta y uno de un motel.",
+      "rotulos": [
+        {
+          "tipo": "titulo",
+          "titulo": "El Chapo",
+          "sub": "Cuarto 51",
+          "posicion": "arriba",
+          "desde": 0.2
+        }
+      ]
+    },
+    {
+      "tipo": "mapa",
+      "inicio": 3.818,
+      "fin": 8.997,
+      "titulo": "La fuga",
+      "fecha": "Sáb 11 jul 2015",
+      "entrada": "flash",
+      "sfx": "flash",
+      "vista": {
+        "centro": [
+          -102.5,
+          22.5
+        ],
+        "ancho": 22
+      },
+      "vistaFinal": {
+        "centro": [
+          -99.76,
+          19.37
+        ],
+        "ancho": 5
+      },
+      "resaltar": [
+        "Estado de México"
+      ],
+      "puntos": [
+        {
+          "nombre": "Almoloya de Juárez",
+          "etiqueta": "Penal del Altiplano",
+          "desde": 1.2
+        }
+      ],
+      "texto": "Seis meses antes, el Chapo se había fugado del Altiplano por un túnel de kilómetro y medio.",
+      "rotulos": [
+        {
+          "tipo": "cifra",
+          "numero": 1500,
+          "sufijo": " m",
+          "texto": "de túnel",
+          "posicion": "abajo",
+          "desde": 3.6
+        }
+      ]
+    },
+    {
+      "tipo": "mapa",
+      "inicio": 8.997,
+      "fin": 10.812,
+      "titulo": "Penal del Altiplano",
+      "fecha": "Almoloya de Juárez · Edomex",
+      "vista": {
+        "centro": [
+          -99.76,
+          19.37
+        ],
+        "ancho": 2.2
+      },
+      "vistaFinal": {
+        "centro": [
+          -99.76,
+          19.37
+        ],
+        "ancho": 1.4
+      },
+      "resaltar": [
+        "Estado de México"
+      ],
+      "puntos": [
+        {
+          "nombre": "Almoloya de Juárez",
+          "etiqueta": false,
+          "desde": 0
+        }
+      ],
+      "texto": "Salió por la regadera de su celda.",
+      "rotulos": [
+        {
+          "tipo": "dato",
+          "texto": "La salida: la regadera de su celda",
+          "y": 1250,
+          "desde": 0.2
+        }
+      ]
+    },
+    {
+      "tipo": "mapa",
+      "inicio": 10.812,
+      "fin": 15.48,
+      "titulo": "Viernes 8 · Madrugada",
+      "fecha": "Los Mochis · 8 ene 2016",
+      "sfx": "whoosh",
+      "vista": {
+        "centro": [
+          -104.5,
+          24.0
+        ],
+        "ancho": 20
+      },
+      "vistaFinal": {
+        "centro": [
+          -108.99,
+          25.79
+        ],
+        "ancho": 3.5
+      },
+      "resaltar": [
+        "Sinaloa"
+      ],
+      "puntos": [
+        {
+          "nombre": "Los Mochis",
+          "desde": 1.8
+        }
+      ],
+      "texto": "Viernes 8 de enero de 2016. Madrugada en Los Mochis, Sinaloa."
+    },
+    {
+      "tipo": "imagen",
+      "inicio": 15.48,
+      "fin": 20.138,
+      "img": "img/marino.jpg",
+      "mov": "acercar",
+      "grado": "noche",
+      "foco": [
+        0.29,
+        0.45
+      ],
+      "entrada": "golpe",
+      "sfx": "golpe",
+      "etiqueta": "Imagen de archivo",
+      "texto": "Marinos de fuerzas especiales rodean una casa. Adentro los reciben a balazos.",
+      "rotulos": [
+        {
+          "tipo": "titulo",
+          "titulo": "Operación Cisne Negro",
+          "sub": "Marina · Fuerzas especiales",
+          "posicion": "arriba",
+          "desde": 0.3
+        }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "inicio": 20.138,
+      "fin": 24.591,
+      "img": "img/helicoptero.jpg",
+      "mov": "derecha",
+      "grado": "frio",
+      "foco": [
+        0.5,
+        0.4
+      ],
+      "etiqueta": "Imagen de archivo",
+      "texto": "Mueren cinco hombres. Seis quedan detenidos. Un marino resulta herido.",
+      "rotulos": [
+        {
+          "tipo": "cifra",
+          "numero": 5,
+          "texto": "muertos",
+          "posicion": "centro",
+          "desde": 0.0,
+          "hasta": 1.6
+        },
+        {
+          "tipo": "cifra",
+          "numero": 6,
+          "texto": "detenidos",
+          "posicion": "centro",
+          "desde": 1.7,
+          "hasta": 3.2
+        },
+        {
+          "tipo": "dato",
+          "texto": "1 marino herido",
+          "desde": 3.3
+        }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "inicio": 24.591,
+      "fin": 29.528,
+      "img": "img/alcantarilla.jpg",
+      "mov": "acercar",
+      "fuerza": 1.4,
+      "grado": "noche",
+      "foco": [
+        0.6,
+        0.5
+      ],
+      "entrada": "golpe",
+      "sfx": "golpe",
+      "etiqueta": "Imagen ilustrativa",
+      "texto": "Pero el Chapo no está. Escapó por el drenaje con su jefe de seguridad, el Cholo Iván.",
+      "rotulos": [
+        {
+          "tipo": "titulo",
+          "titulo": "El Cholo Iván",
+          "sub": "Jefe de seguridad",
+          "posicion": "arriba",
+          "desde": 4.0
+        }
+      ]
+    },
+    {
+      "tipo": "mapa",
+      "inicio": 29.528,
+      "fin": 34.046,
+      "titulo": "La huida",
+      "fecha": "Carretera Los Mochis–Navojoa",
+      "sfx": "whoosh",
+      "vista": {
+        "centro": [
+          -109.1,
+          26.2
+        ],
+        "ancho": 3.2
+      },
+      "vistaFinal": {
+        "centro": [
+          -109.2,
+          26.5
+        ],
+        "ancho": 2.4
+      },
+      "resaltar": [
+        "Sinaloa"
+      ],
+      "puntos": [
+        {
+          "nombre": "Los Mochis",
+          "desde": 0.1
+        },
+        {
+          "nombre": "Navojoa",
+          "desde": 2.4
+        }
+      ],
+      "rutas": [
+        {
+          "de": "Los Mochis",
+          "a": "Navojoa",
+          "icono": "auto",
+          "curva": 0.06,
+          "desde": 0.5,
+          "duracion": 3.0
+        }
+      ],
+      "texto": "Salen por una alcantarilla y huyen en un auto por la carretera a Navojoa."
+    },
+    {
+      "tipo": "imagen",
+      "inicio": 34.046,
+      "fin": 36.755,
+      "img": "img/los_mochis.jpg",
+      "mov": "izquierda",
+      "grado": "calido",
+      "foco": [
+        0.5,
+        0.5
+      ],
+      "etiqueta": "Los Mochis · archivo",
+      "texto": "Ahí, dos policías federales los detienen.",
+      "rotulos": [
+        {
+          "tipo": "titulo",
+          "titulo": "Policía Federal",
+          "sub": "2 agentes",
+          "posicion": "arriba",
+          "desde": 0.4
+        }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "inicio": 36.755,
+      "fin": 41.606,
+      "img": "img/motel_fondo.jpg",
+      "mov": "acercar",
+      "grado": "noche",
+      "ilustrativa": false,
+      "entrada": "golpe",
+      "sfx": "golpe",
+      "texto": "Y mientras llegan refuerzos, los meten a un motel: el cuarto cincuenta y uno del Motel Doux.",
+      "rotulos": [
+        {
+          "tipo": "dato",
+          "texto": "Esperando refuerzos",
+          "y": 600,
+          "desde": 0.3,
+          "hasta": 3.0
+        },
+        {
+          "tipo": "cifra",
+          "numero": 51,
+          "prefijo": "#",
+          "texto": "Motel Doux",
+          "posicion": "centro",
+          "desde": 3.3
+        }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "inicio": 41.606,
+      "fin": 44.882,
+      "img": "img/ficha.jpg",
+      "mov": "acercar",
+      "fuerza": 1.8,
+      "marco": "ovalo",
+      "grado": "neutro",
+      "foco": [
+        0.5,
+        0.45
+      ],
+      "etiqueta": "Foto: DEA",
+      "texto": "Según los reportes, el Chapo les pidió una sola cosa:",
+      "rotulos": [
+        {
+          "tipo": "dato",
+          "texto": "Según los reportes",
+          "desde": 0.2
+        }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "inicio": 44.882,
+      "fin": 48.282,
+      "img": "img/marina_grupo.jpg",
+      "mov": "alejar",
+      "grado": "frio",
+      "foco": [
+        0.5,
+        0.55
+      ],
+      "entrada": "golpe",
+      "sfx": "golpe",
+      "etiqueta": "Imagen de archivo",
+      "texto": "que no lo entregaran a los marinos, porque lo iban a matar.",
+      "rotulos": [
+        {
+          "tipo": "cita",
+          "arriba": "El Chapo, según los reportes",
+          "abajo": "No me entreguen a los marinos",
+          "posicion": "arriba",
+          "desde": 0.3
+        }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "inicio": 48.282,
+      "fin": 51.214,
+      "img": "img/extradicion.jpg",
+      "mov": "acercar",
+      "grado": "frio",
+      "foco": [
+        0.5,
+        0.35
+      ],
+      "entrada": "flash",
+      "sfx": "flash",
+      "etiqueta": "Foto: ICE",
+      "texto": "Un año después fue extraditado a Estados Unidos.",
+      "rotulos": [
+        {
+          "tipo": "titulo",
+          "titulo": "Extraditado",
+          "sub": "19 ene 2017",
+          "posicion": "arriba",
+          "desde": 0.6
+        }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "inicio": 51.214,
+      "fin": 53.836,
+      "img": "img/corte_brooklyn.jpg",
+      "mov": "subir",
+      "grado": "noche",
+      "foco": [
+        0.55,
+        0.5
+      ],
+      "entrada": "fundido",
+      "sfx": "sube",
+      "etiqueta": "Corte federal de Brooklyn",
+      "texto": "Y en julio de 2019, en Brooklyn,",
+      "rotulos": [
+        {
+          "tipo": "dato",
+          "texto": "Brooklyn · Julio 2019",
+          "desde": 0.3
+        }
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "inicio": 53.836,
+      "fin": 56.965,
+      "img": "img/dea_mirada.jpg",
+      "mov": "acercar",
+      "grado": "frio",
+      "foco": [
+        0.3,
+        0.4
+      ],
+      "entrada": "golpe",
+      "sfx": "golpe",
+      "etiqueta": "Foto: DEA",
+      "texto": "lo condenaron a cadena perpetua más treinta años.",
+      "rotulos": [
+        {
+          "tipo": "titulo",
+          "titulo": "Cadena perpetua",
+          "sub": "+ 30 años",
+          "posicion": "centro",
+          "desde": 0.6
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Fuentes: Expansión, CNN, Zeta, Vanguardia",
+          "desde": 1.2
+        }
+      ]
+    }
+  ]
+}

@@ -46,7 +46,7 @@ export const Imagen: React.FC<{escena: EscenaImagen; duracion: number}> = ({esce
       >
         <Img
           src={staticFile(escena.img)}
-          style={{width: '100%', height: '100%', objectFit: 'cover', filter: grado.filtro}}
+          style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: `${fx * 100}% ${fy * 100}%`, filter: grado.filtro}}
         />
       </AbsoluteFill>
       <AbsoluteFill style={{backgroundColor: grado.tinte, mixBlendMode: 'soft-light'}} />

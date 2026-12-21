@@ -1,74 +1,299 @@
 {
   "_nota": "Coordenadas aproximadas [longitud, latitud]. Agrega las que necesites; el plan usa el nombre exacto.",
-  "Culiacán": [-107.39, 24.80],
-  "Badiraguato": [-107.55, 25.36],
-  "Navolato": [-107.70, 24.77],
-  "Eldorado": [-107.36, 24.32],
-  "Cosalá": [-106.69, 24.41],
-  "Mazatlán": [-106.41, 23.24],
-  "Los Mochis": [-108.99, 25.79],
-  "Guasave": [-108.47, 25.57],
-  "Sinaloa de Leyva": [-108.22, 25.82],
-  "Hermosillo": [-110.96, 29.07],
-  "Nogales": [-110.94, 31.31],
-  "San Luis Río Colorado": [-114.77, 32.46],
-  "Caborca": [-112.15, 30.71],
-  "Tijuana": [-117.04, 32.52],
-  "Mexicali": [-115.47, 32.62],
-  "Ensenada": [-116.60, 31.87],
-  "Ciudad Juárez": [-106.42, 31.69],
-  "Chihuahua": [-106.09, 28.63],
-  "Ojinaga": [-104.41, 29.56],
-  "Guadalupe y Calvo": [-106.96, 26.09],
-  "Durango": [-104.67, 24.02],
-  "Tamazula": [-106.97, 24.97],
-  "Torreón": [-103.41, 25.54],
-  "Monterrey": [-100.31, 25.69],
-  "Nuevo Laredo": [-99.51, 27.48],
-  "Reynosa": [-98.28, 26.08],
-  "Matamoros": [-97.50, 25.87],
-  "Ciudad Victoria": [-99.14, 23.74],
-  "Zacatecas": [-102.57, 22.77],
-  "Guadalajara": [-103.35, 20.67],
-  "Puerto Vallarta": [-105.23, 20.65],
-  "Tepic": [-104.89, 21.51],
-  "Colima": [-103.72, 19.24],
-  "Manzanillo": [-104.32, 19.05],
-  "Morelia": [-101.19, 19.70],
-  "Apatzingán": [-102.35, 19.09],
-  "Uruapan": [-102.06, 19.42],
-  "Lázaro Cárdenas": [-102.20, 17.96],
-  "Celaya": [-100.81, 20.52],
-  "León": [-101.68, 21.12],
-  "Querétaro": [-100.39, 20.59],
-  "Ciudad de México": [-99.13, 19.43],
-  "Almoloya de Juárez": [-99.76, 19.37],
-  "Toluca": [-99.66, 19.29],
-  "Cuernavaca": [-99.23, 18.92],
-  "Acapulco": [-99.88, 16.85],
-  "Chilpancingo": [-99.50, 17.55],
-  "Iguala": [-99.54, 18.34],
-  "Puebla": [-98.20, 19.04],
-  "Veracruz": [-96.13, 19.17],
-  "Xalapa": [-96.91, 19.54],
-  "Oaxaca": [-96.73, 17.06],
-  "Tuxtla Gutiérrez": [-93.12, 16.75],
-  "Tapachula": [-92.26, 14.90],
-  "Villahermosa": [-92.93, 17.99],
-  "Ciudad del Carmen": [-91.83, 18.65],
-  "Mérida": [-89.62, 20.97],
-  "Cancún": [-86.85, 21.16],
-  "Chetumal": [-88.30, 18.50],
-  "San Diego": [-117.16, 32.72],
-  "Los Ángeles": [-118.24, 34.05],
-  "Phoenix": [-112.07, 33.45],
-  "Tucson": [-110.97, 32.22],
-  "El Paso": [-106.49, 31.76],
-  "Santa Teresa": [-106.67, 31.86],
-  "San Antonio": [-98.49, 29.42],
-  "Houston": [-95.37, 29.76],
-  "Laredo": [-99.51, 27.53],
-  "McAllen": [-98.23, 26.20],
-  "Dallas": [-96.80, 32.78],
-  "Ciudad de Guatemala": [-90.51, 14.63]
+  "Culiacán": [
+    -107.39,
+    24.8
+  ],
+  "Badiraguato": [
+    -107.55,
+    25.36
+  ],
+  "Navolato": [
+    -107.7,
+    24.77
+  ],
+  "Eldorado": [
+    -107.36,
+    24.32
+  ],
+  "Cosalá": [
+    -106.69,
+    24.41
+  ],
+  "Mazatlán": [
+    -106.41,
+    23.24
+  ],
+  "Los Mochis": [
+    -108.99,
+    25.79
+  ],
+  "Guasave": [
+    -108.47,
+    25.57
+  ],
+  "Sinaloa de Leyva": [
+    -108.22,
+    25.82
+  ],
+  "Hermosillo": [
+    -110.96,
+    29.07
+  ],
+  "Nogales": [
+    -110.94,
+    31.31
+  ],
+  "San Luis Río Colorado": [
+    -114.77,
+    32.46
+  ],
+  "Caborca": [
+    -112.15,
+    30.71
+  ],
+  "Tijuana": [
+    -117.04,
+    32.52
+  ],
+  "Mexicali": [
+    -115.47,
+    32.62
+  ],
+  "Ensenada": [
+    -116.6,
+    31.87
+  ],
+  "Ciudad Juárez": [
+    -106.42,
+    31.69
+  ],
+  "Chihuahua": [
+    -106.09,
+    28.63
+  ],
+  "Ojinaga": [
+    -104.41,
+    29.56
+  ],
+  "Guadalupe y Calvo": [
+    -106.96,
+    26.09
+  ],
+  "Durango": [
+    -104.67,
+    24.02
+  ],
+  "Tamazula": [
+    -106.97,
+    24.97
+  ],
+  "Torreón": [
+    -103.41,
+    25.54
+  ],
+  "Monterrey": [
+    -100.31,
+    25.69
+  ],
+  "Nuevo Laredo": [
+    -99.51,
+    27.48
+  ],
+  "Reynosa": [
+    -98.28,
+    26.08
+  ],
+  "Matamoros": [
+    -97.5,
+    25.87
+  ],
+  "Ciudad Victoria": [
+    -99.14,
+    23.74
+  ],
+  "Zacatecas": [
+    -102.57,
+    22.77
+  ],
+  "Guadalajara": [
+    -103.35,
+    20.67
+  ],
+  "Puerto Vallarta": [
+    -105.23,
+    20.65
+  ],
+  "Tepic": [
+    -104.89,
+    21.51
+  ],
+  "Colima": [
+    -103.72,
+    19.24
+  ],
+  "Manzanillo": [
+    -104.32,
+    19.05
+  ],
+  "Morelia": [
+    -101.19,
+    19.7
+  ],
+  "Apatzingán": [
+    -102.35,
+    19.09
+  ],
+  "Uruapan": [
+    -102.06,
+    19.42
+  ],
+  "Lázaro Cárdenas": [
+    -102.2,
+    17.96
+  ],
+  "Celaya": [
+    -100.81,
+    20.52
+  ],
+  "León": [
+    -101.68,
+    21.12
+  ],
+  "Querétaro": [
+    -100.39,
+    20.59
+  ],
+  "Ciudad de México": [
+    -99.13,
+    19.43
+  ],
+  "Almoloya de Juárez": [
+    -99.76,
+    19.37
+  ],
+  "Toluca": [
+    -99.66,
+    19.29
+  ],
+  "Cuernavaca": [
+    -99.23,
+    18.92
+  ],
+  "Acapulco": [
+    -99.88,
+    16.85
+  ],
+  "Chilpancingo": [
+    -99.5,
+    17.55
+  ],
+  "Iguala": [
+    -99.54,
+    18.34
+  ],
+  "Puebla": [
+    -98.2,
+    19.04
+  ],
+  "Veracruz": [
+    -96.13,
+    19.17
+  ],
+  "Xalapa": [
+    -96.91,
+    19.54
+  ],
+  "Oaxaca": [
+    -96.73,
+    17.06
+  ],
+  "Tuxtla Gutiérrez": [
+    -93.12,
+    16.75
+  ],
+  "Tapachula": [
+    -92.26,
+    14.9
+  ],
+  "Villahermosa": [
+    -92.93,
+    17.99
+  ],
+  "Ciudad del Carmen": [
+    -91.83,
+    18.65
+  ],
+  "Mérida": [
+    -89.62,
+    20.97
+  ],
+  "Cancún": [
+    -86.85,
+    21.16
+  ],
+  "Chetumal": [
+    -88.3,
+    18.5
+  ],
+  "San Diego": [
+    -117.16,
+    32.72
+  ],
+  "Los Ángeles": [
+    -118.24,
+    34.05
+  ],
+  "Phoenix": [
+    -112.07,
+    33.45
+  ],
+  "Tucson": [
+    -110.97,
+    32.22
+  ],
+  "El Paso": [
+    -106.49,
+    31.76
+  ],
+  "Santa Teresa": [
+    -106.67,
+    31.86
+  ],
+  "San Antonio": [
+    -98.49,
+    29.42
+  ],
+  "Houston": [
+    -95.37,
+    29.76
+  ],
+  "Laredo": [
+    -99.51,
+    27.53
+  ],
+  "McAllen": [
+    -98.23,
+    26.2
+  ],
+  "Dallas": [
+    -96.8,
+    32.78
+  ],
+  "Ciudad de Guatemala": [
+    -90.51,
+    14.63
+  ],
+  "Navojoa": [
+    -109.44,
+    27.07
+  ],
+  "Ahome": [
+    -109.17,
+    25.92
+  ],
+  "Topolobampo": [
+    -109.05,
+    25.6
+  ]
 }

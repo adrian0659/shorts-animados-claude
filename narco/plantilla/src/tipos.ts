@@ -51,6 +51,7 @@ export type EscenaImagen = Base & {
   fuerza?: number;             // cuánto se mueve (1 = normal)
   foco?: [number, number];     // 0..1, punto hacia el que acerca (x, y)
   ilustrativa?: boolean;       // muestra «IMAGEN ILUSTRATIVA» (por defecto true)
+  etiqueta?: string;           // cambia ese texto: «FOTO: DEA», «IMAGEN DE ARCHIVO» (fotos reales)
   marco?: 'normal' | 'ovalo';  // ovalo = viñeta blanca de ficha policial
   grado?: 'frio' | 'calido' | 'neutro' | 'noche';
 };

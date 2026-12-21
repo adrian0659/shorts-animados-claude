@@ -70,6 +70,9 @@ Muestra el guion y espera a que lo apruebe.
 - Elige una voz grave de narrador documental en español latino (con ElevenLabs, `creative_list_voices` con
   `languages: ["es"]` y la búsqueda «deep documentary narrator»). El ejemplo usa «Damián» con `eleven_multilingual_v2`.
 - Genera **una** toma con todo el guion. Guarda el mp3 y la lista `words` (inicio y fin de cada palabra).
+- Si la toma llega **sin** `words`, calcula los tiempos con las pausas del audio (sin gastar créditos):
+  `python herramientas/tiempos_por_pausas.py voz_original.mp3 guion.txt palabras_estimadas.json`
+  La tabla que imprime debe mostrar cada frase en su tramo. Si no, ajusta `--umbral` (de -30 a -40) o `--pausa`.
 - La voz sale lenta (de 2.2 a 2.5 palabras por segundo). Ajústala:
   `python herramientas/ritmo.py voz_original.mp3 palabras_elevenlabs.json public/ --velocidad 1.2 --pausa 0.25`
   Meta: de 2.8 a 3.4 palabras por segundo (los números largos como «2024» bajan el promedio) y ninguna pausa de más de 0.25 s.
@@ -99,6 +102,20 @@ Las ciudades están en `plantilla/public/mapas/ciudades.json`; agrega las que fa
 Los nombres de los estados son los del geojson («Sinaloa», «Ciudad de México», «Estado de México»…).
 
 ### 5. Imágenes (`public/img/NN.jpg`, en vertical 9:16)
+**Opción A: fotos reales de internet** (si la persona lo pide, o si prefiere no usar IA):
+- Busca **solo con licencia libre**: Wikimedia Commons (API `list=search` en el espacio de nombres 6 y `prop=imageinfo&iiprop=url|extmetadata`
+  para ver la licencia y el autor) y fotos oficiales del gobierno de EE. UU. (DEA, ICE, DOJ, FBI y el Ejército: dominio público).
+  Nunca uses fotos de agencias (AP, Reuters, Getty, AFP) ni de periódicos: tienen derechos de autor.
+- **Revisa al autor aunque diga CC0 o dominio público.** Si el autor es fotógrafo de una agencia, la licencia
+  probablemente está mal puesta: descártala (pasó con la foto del túnel del Chapo, de AP).
+- Commons limita las descargas: usa un User-Agent genérico, espera unos segundos entre cada archivo y, si la foto pasa de 1920 px,
+  baja la miniatura `.../thumb/<ruta>/1920px-<nombre>`.
+- Pon la etiqueta que corresponda con `"etiqueta"`: «Foto: DEA», «Foto: ICE» o «Imagen de archivo» (cuando la foto es real pero no del
+  hecho, como un entrenamiento de la Marina). Recorta las fotos horizontales con `"foco": [x, y]`.
+- Escribe `CREDITOS.md` (archivo, licencia, autor) y pon los créditos en la descripción del video.
+- Lo que no tenga foto libre (operativos, persecuciones, casas) se cuenta con **mapas**, no con fotos inventadas.
+
+**Opción B: imágenes con IA**
 Escribe una indicación (prompt) por escena en `prompts_imagenes.md` con esta fórmula:
 `[acción o escena concreta], [lugar y hora], [luz], fotografía documental cinematográfica, lente 35 mm, grano de
 película, colores apagados, sin texto, sin logos, vertical 9:16`.
@@ -126,6 +143,12 @@ golpe, más `sonidos/golpe|whoosh|flash|tecla|sube.wav`. Ponlos en cada escena c
 Entrega 3 títulos (con gancho y sin clickbait falso; el estilo es «La captura del X: llegó la Marina y…»),
 una descripción con las **fuentes y los créditos de las fotos**, la etiqueta «Imágenes ilustrativas generadas con IA» y
 entre 8 y 12 etiquetas. En YouTube marca el contenido alterado o sintético cuando corresponda.
+
+## Lo que aprendimos con «La última captura del Chapo» (`proyectos/chapo-2016/`)
+- La toma de 72 s de ElevenLabs llegó sin tiempos por palabra: `tiempos_por_pausas.py` acertó las 25 frases.
+- Con `ritmo.py` a 1.2 quedó en 57 s y a 3.0 palabras por segundo.
+- De 18 fotos libres se usaron 10. Las escenas sin foto (la fuga, la huida por carretera) quedaron mejor como mapa.
+- Una escena de 6.7 s con una cita se partió en dos: primero quién habla (con su foto) y luego la cita sobre otra imagen.
 
 ## Lo que aprendimos con el ejemplo
 - La voz de ElevenLabs sale a unas 2.3 palabras por segundo, demasiado lenta para un short. `ritmo.py` a 1.2 la deja a unas 2.9

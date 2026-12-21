@@ -4,7 +4,7 @@ import type {Rotulo} from '../tipos';
 import {clamp, DORADO, entradaSalida, px} from '../util';
 
 // «IMAGEN ILUSTRATIVA»: obligatorio en toda imagen hecha con IA o recreada.
-export const Ilustrativa: React.FC = () => {
+export const Ilustrativa: React.FC<{texto?: string}> = ({texto = 'IMAGEN ILUSTRATIVA'}) => {
   const f = useCurrentFrame();
   const {height: H} = useVideoConfig();
   const P = px(H);
@@ -17,7 +17,7 @@ export const Ilustrativa: React.FC = () => {
         fontFamily: 'Montserrat', fontWeight: 600, fontSize: P(22), color: '#fff', letterSpacing: P(3),
       }}
     >
-      IMAGEN ILUSTRATIVA
+      {texto.toUpperCase()}
     </div>
   );
 };

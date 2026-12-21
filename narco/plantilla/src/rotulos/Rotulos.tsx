@@ -12,10 +12,11 @@ const DESDE_DEF = 0.15;
 export const Rotulos: React.FC<{escena: Escena; duracion: number}> = ({escena, duracion}) => {
   const {fps} = useVideoConfig();
   const lista: Rotulo[] = escena.rotulos ?? [];
-  const ilustrativa = escena.tipo === 'imagen' && escena.ilustrativa !== false;
+  const ilustrativa = escena.tipo === 'imagen' && (escena.ilustrativa !== false || !!escena.etiqueta);
+  const etiqueta = escena.tipo === 'imagen' && escena.etiqueta ? escena.etiqueta : 'IMAGEN ILUSTRATIVA';
   return (
     <AbsoluteFill>
-      {ilustrativa ? <Ilustrativa /> : null}
+      {ilustrativa ? <Ilustrativa texto={etiqueta} /> : null}
       {lista.map((r, i) => {
         const a = Math.round((r.desde ?? DESDE_DEF) * fps);
         const b = r.hasta !== undefined ? Math.round(r.hasta * fps) : duracion;
