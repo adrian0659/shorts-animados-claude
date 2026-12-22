@@ -122,12 +122,12 @@ def dat(nt):
     a = nodo(nt, 'ShaderNodeAttribute', attribute_name='dat'); s = nt.nodes.new('ShaderNodeSeparateXYZ')
     nt.links.new(a.outputs['Vector'], s.inputs[0]); return s.outputs
 
-def m_tierra():
+def m_tierra(prof=False):
     m, nt, b = mat('tierra'); L = nt.links.new
     co = nt.nodes.new('ShaderNodeTexCoord').outputs['Object']
     s = nt.nodes.new('ShaderNodeSeparateXYZ'); L(co, s.inputs[0])
     n1 = ruido(nt, 5, 8, co); n2 = ruido(nt, 38, 9, co, .7); n3 = ruido(nt, 190, 5, co, .7)
-    z = nodo(nt, 'ShaderNodeMath', operation='MULTIPLY_ADD'); L(n1, z.inputs[0]); z.inputs[1].default_value = .30; L(s.outputs[2], z.inputs[2])
+    z = nodo(nt, 'ShaderNodeMath', operation='MULTIPLY_ADD'); L(n1, z.inputs[0]); z.inputs[1].default_value = .30; L(dat(nt)[0] if prof else s.outputs[2], z.inputs[2])
     # perfil: capa oscura con materia organica arriba, arcilla rojiza abajo
     mr = nodo(nt, 'ShaderNodeMapRange'); L(z.outputs[0], mr.inputs[0]); mr.inputs[1].default_value = -.45; mr.inputs[2].default_value = .28
     base = rampa(nt, mr.outputs[0], [(0, (.30, .125, .042)), (.42, (.25, .10, .035)), (.66, (.115, .052, .022)), (1, (.085, .043, .021))])
@@ -138,7 +138,9 @@ def m_tierra():
     sel = nt.nodes.new('ShaderNodeSeparateColor'); L(v.outputs['Color'], sel.inputs[0])
     so = nodo(nt, 'ShaderNodeMath', operation='GREATER_THAN'); L(sel.outputs[0], so.inputs[0]); so.inputs[1].default_value = .86
     mu = nodo(nt, 'ShaderNodeMath', operation='MULTIPLY'); L(pi, mu.inputs[0]); L(so.outputs[0], mu.inputs[1])
-    L(mezcla(nt, mu.outputs[0], c, (.42, .34, .26)), b.inputs['Base Color'])
+    c = mezcla(nt, mu.outputs[0], c, (.42, .34, .26))
+    if prof: c = mezcla(nt, dat(nt)[1], c, rampa(nt, n2, [(.3, (.035, .10, .015)), (.65, (.13, .25, .045))]))   # cubierta de pasto
+    L(c, b.inputs['Base Color'])
     b.inputs['Roughness'].default_value = .95; b.inputs['Specular IOR Level'].default_value = .2
     relieve(nt, b, (n2, .022, 1.), (n3, .005, .9), (mu.outputs[0], .006, 1.)); return m
 def m_estaca():
@@ -162,7 +164,7 @@ def m_yuca():
 def m_liso(nombre, c1, c2, esc=60, rug=.5):
     m, nt, b = mat(nombre); co = nt.nodes.new('ShaderNodeTexCoord').outputs['Object']
     nt.links.new(rampa(nt, ruido(nt, esc, 4, co), [(.35, c1), (.65, c2)]), b.inputs['Base Color']); b.inputs['Roughness'].default_value = rug; return m
-def m_hoja():
+def m_hoja(relieve_fino=True):
     m, nt, b = mat('hoja'); d = dat(nt); L = nt.links.new
     c = rampa(nt, d[2], [(0, (.028, .115, .018)), (.5, (.065, .22, .025)), (1, (.20, .42, .05))])
     c = mezcla(nt, rampa(nt, d[1], [(.0, (.85,)*3), (.12, (0, 0, 0))]), c, (.34, .45, .13))
@@ -170,7 +172,7 @@ def m_hoja():
     q = nodo(nt, 'ShaderNodeMath', operation='MULTIPLY_ADD'); L(d[0], q.inputs[0]); q.inputs[1].default_value = 4.; L(d[1], q.inputs[2])
     L(q.outputs[0], cm.inputs[0]); L(cm.outputs[0], w.inputs['Vector'])
     L(c, b.inputs['Base Color']); b.inputs['Roughness'].default_value = .42
-    relieve(nt, b, (w.outputs['Fac'], .0012, .5))
+    if relieve_fino: relieve(nt, b, (w.outputs['Fac'], .0012, .5))
     tr = nt.nodes.new('ShaderNodeBsdfTranslucent'); L(mezcla(nt, 1., c, (1.7, 1.9, .7), 'MULTIPLY'), tr.inputs[0])
     mx = nodo(nt, 'ShaderNodeMixShader'); mx.inputs[0].default_value = .36
     L(b.outputs[0], mx.inputs[1]); L(tr.outputs[0], mx.inputs[2]); L(mx.outputs[0], nt.nodes['Material Output'].inputs['Surface']); return m
