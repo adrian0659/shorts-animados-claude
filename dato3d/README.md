@@ -99,6 +99,8 @@ export default async function crear(K) {
   `manzana({radio})`, `naranja`, `bolsaPapel` con `.cerrar(0..1)`, `frutero`.
 - **Cocina lista:** `cocina()` → `{ escena, SUP }` (altura de la barra; el personaje va en `z = -.72`).
 - **Huevo y agua:** `huevo({a, b, color, desde, hasta})` (entero o media cáscara), `vasoAgua()` con `.nivel`, `salpicadura().actualizar(t, t0)`.
+- **Manos con dedos:** `punoI`/`punoD` (0 abierta · .22 relajada · .5 agarrando · 1 puño), `dedo: 1` señala con el índice,
+  `pulgar: 1` hace 👍 (con `hDx: .55, cD: 1.3`), `palmaI`/`palmaD` giran la muñeca. Deja aire a los lados: la mano abierta ocupa más.
 - **Campo listo (serie de agricultura):** `campo()` → `{ escena, sol, hemi, CORTE, nubes }`. Suelo en `y = 0`, tierra en corte en
   `z = CORTE`; el personaje va en `z = -.5`, las plantas en `z ≈ .22` y las raíces en `z = CORTE + .012`.
 - **Plantas y subsuelo:** `jitomatera().actualizar(crece, mal, t)` (`mal` la pone amarilla), `cempasuchil().actualizar(crece, t)`,

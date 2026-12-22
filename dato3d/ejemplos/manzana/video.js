@@ -36,7 +36,7 @@ export default async function crear(K) {
     [3.6, { hIx: .9, cI: .6, hDx: .85, cD: .7 }],
     [3.95, { hDx: .95, cD: .45 }], [4.1, { hDx: .85, cD: .7 }], [4.35, { hDx: .95, cD: .45 }], [4.5, { hDx: .85, cD: .7 }],
     [5.2, { torsoX: .05, torsoZ: 0, hIx: .1, hIz: .12, cI: .25, hDx: .1, hDz: .12, cD: .25, cabezaX: 0, cabezaY: 0, pupX: 0, pupY: 0, cejas: .3 }, .5],
-    [5.6, { x: .0, hDx: .9, hDz: .5, cD: 1.9, dedo: 1, picara: 1, cejas: 0, boca: .6 }],
+    [5.6, { x: .0, hDx: .95, hDz: .12, cD: 1.9, dedo: 1, picara: 1, cejas: 0, boca: .6 }],
     [7.2, { hDx: .9, cD: 1.9 }],
     [7.6, { hDx: .1, hDz: .12, cD: .25, dedo: 0, picara: 0, x: -.1, torsoX: .3, torsoZ: .14, hIx: .9, hIz: .4, cI: .7, pupX: -.4, pupY: -.6, cabezaX: .2, cejas: .4 }],
     [8.1, { cejas: 1, abre: 1, boca: 0, pupY: -.2, cabezaX: .05, torsoX: .2 }],
@@ -56,7 +56,7 @@ export default async function crear(K) {
     [27.95, { hDx: .3, hDz: 2.5, cD: .6, dedo: 0, cejas: .6 }],
     [28.15, { salto: .1 }, .2], [28.4, { salto: 0 }, .25],
     [28.5, { cDz: .4 }], [28.75, { cDz: -.4 }],
-    [29.0, { hDx: 1.2, hDz: .3, cD: 1.4, cDz: 0, pulgar: 1, boca: 1, cejas: .8 }],
+    [29.0, { hDx: .55, hDz: .2, cD: 1.3, cDz: 0, pulgar: 1, boca: 1, cejas: .8 }],
   ]);
 
   // ============================================================ DENTRO DE LA BOLSA

@@ -40,7 +40,7 @@ export default async function crear(K) {
     // no acaba con todas
     [b7, { ...q0, x: 0, cejas: .1, picara: .9, boca: .3, hDx: 1.15, hDz: .25, cD: 1.65, dedo: 1, cDz: .25, cabezaY: .12 }],
     [b7 + .3, { cDz: -.25, cabezaY: -.12 }], [b7 + .6, { cDz: .25, cabezaY: .12 }], [b7 + .9, { cDz: -.25, cabezaY: -.12 }], [b7 + 1.2, { cDz: .2, cabezaY: 0 }], [b7 + 1.7, { cDz: 0 }],
-    [b7 + 2.1, { picara: 0, dedo: 0, pulgar: 1, cD: 1.35, cejas: .7, boca: 1, cabezaX: .1 }], [b7 + 2.4, { cabezaX: -.05 }], [b8 - .1, { cabezaX: .04 }],
+    [b7 + 2.1, { picara: 0, dedo: 0, pulgar: 1, hDx: .55, hDz: .2, cD: 1.3, cDz: 0, cejas: .7, boca: 1, cabezaX: .1 }], [b7 + 2.4, { cabezaX: -.05 }], [b8 - .1, { cabezaX: .04 }],
     // remate
     [b8, { ...q0, hIx: .75, hIz: .55, cI: .5, hDx: .75, hDz: .55, cD: .5, boca: 1, cejas: .6, pupY: -.4 }], [b8 + .8, { pupY: 0 }], [b8 + 1.1, { guino: 1, picara: 1, cabezaZ: .1 }], [b8 + 1.6, {}], [b9, { guino: 0, pupY: -.8 }],
     // despedida

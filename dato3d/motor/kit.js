@@ -150,16 +150,33 @@ export function cajaRedonda(w, h, d, r, m) {   // caja con esquinas redondeadas 
 //  hIx/hDx: brazo izq./der. (de pantalla) hacia adelante; hIz/hDz: hacia afuera; cI/cD: doblar codo; cDz: girar antebrazo der.
 //  cejas: -1 enojo · 0 normal · 1 sorpresa;  picara: una ceja arriba (0..1);  ojos: 1 abiertos · 0 cerrados;  guino: ojo der. cerrado
 //  pupX/pupY: hacia dónde mira;  boca: -1 triste · 0 recta · 1 sonrisa;  abre: boca en "o" (0..1)
+//  punoI/punoD: mano abierta 0 · relajada .22 · agarrando .5 · puño 1;  palmaI/palmaD: girar la muñeca
 //  dedo: índice der. levantado (0..1);  pulgar: pulgar der. arriba (0..1)
 export const POSE_BASE = { x: 0, y: 0, z: 0, giro: 0, salto: 0, torsoX: 0, torsoZ: 0, cabezaX: 0, cabezaY: 0, cabezaZ: 0,
   hIx: 0.1, hIz: 0.12, cI: 0.25, hDx: 0.1, hDz: 0.12, cD: 0.25, cDz: 0,
-  cejas: 0, picara: 0, ojos: 1, guino: 0, pupX: 0, pupY: 0, boca: 0.7, abre: 0, dedo: 0, pulgar: 0 };
+  cejas: 0, picara: 0, ojos: 1, guino: 0, pupX: 0, pupY: 0, boca: 0.7, abre: 0, dedo: 0, pulgar: 0, punoI: .22, punoD: .22, palmaI: 0, palmaD: 0 };
+
+// Mano con palma, cuatro dedos, pulgar y uñas. Los dedos salen hacia -y (siguen al antebrazo) y se cierran hacia -z (la palma).
+function crearMano(mano, s, M) {
+  const g = new THREE.Group(); g.scale.setScalar(1.16); mano.add(g);
+  const palma = esfera(.07, M.piel, .98, 1, .55); palma.position.y = -.012; g.add(palma);
+  const mun = esfera(.052, M.piel, 1, .9, .85); mun.position.y = .035; g.add(mun);
+  const segmento = (gr, l) => { const j = new THREE.Group(); const c = capsula(gr, l, M.piel); c.position.y = -l / 2; j.add(c); return j; };
+  const una = (gr) => { const u = esfera(gr * .72, M.una, 1, 1.25, .4); return u; };
+  const dedos = [[-.052, .044, .0182], [-.018, .050, .0190], [.017, .046, .0184], [.049, .035, .0165]].map(([x, l, gr], i) => {   // índice, medio, anular, meñique
+    const a = segmento(gr, l); a.position.set(s * x, -.055 + Math.abs(x) * .28, 0); const b = segmento(gr * .95, l * .9); b.position.y = -l; a.add(b);
+    const u = una(gr); u.position.set(0, -l * .95, gr * .74); b.add(u); g.add(a); return { a, b, abre: s * x * 3.2, i };
+  });
+  const pa = segmento(.0225, .034); pa.position.set(-s * .052, .004, -.008); const pb = segmento(.021, .03); pb.position.y = -.034; pa.add(pb);
+  const pu = una(.021); pu.position.set(0, -.028, .0155); pb.add(pu); g.add(pa);
+  return { gMano: g, dedos, pulgarA: pa, pulgarB: pb };
+}
 
 export function muneco(o = {}) {
   const c = { piel: '#b97a4e', pelo: '#1d1612', camisa: '#8fd6b4', delantal: '#f08a2c', pantalon: '#4a3326', zapato: '#f4f1ea', ...o.colores };
   const M = { piel: mat(c.piel, { rough: .6 }), pelo: mat(c.pelo, { rough: .7 }), camisa: mat(c.camisa, { rough: .75 }), delantal: mat(c.delantal, { rough: .7 }),
     pantalon: mat(c.pantalon, { rough: .8 }), zapato: mat(c.zapato, { rough: .5 }), blanco: brillo('#ffffff', { rough: .2 }), negro: brillo('#120c0a', { rough: .15 }),
-    boca: mat('#6b2a22', { rough: .6 }), nariz: mat(new THREE.Color(c.piel).multiplyScalar(.9), { rough: .55 }) };
+    boca: mat('#6b2a22', { rough: .6 }), nariz: mat(new THREE.Color(c.piel).multiplyScalar(.9), { rough: .55 }), una: mat(new THREE.Color(c.piel).lerp(new THREE.Color('#ffd2bd'), .38), { rough: .35 }) };
   const raiz = new THREE.Group(); const cuerpo = new THREE.Group(); raiz.add(cuerpo);
   // piernas
   const piernas = [];
@@ -240,10 +257,7 @@ export function muneco(o = {}) {
     const codo = new THREE.Group(); codo.position.y = -.25; h.add(codo);
     const ant = capsula(.055, .16, M.piel); ant.position.y = -.1; codo.add(ant);
     const mano = new THREE.Group(); mano.position.y = -.24; codo.add(mano);
-    mano.add(esfera(.07, M.piel, 1, 1.05, .85));
-    const dedo = capsula(.02, .06, M.piel); dedo.position.set(0, .03, .05); mano.add(dedo);
-    const pulgar = capsula(.022, .05, M.piel); pulgar.position.set(s * -.05, .05, .02); mano.add(pulgar);
-    brazos[lado] = { h, codo, mano, dedo, pulgar, s };
+    brazos[lado] = { h, codo, mano, s, ...crearMano(mano, s, M) };
   }
   sombra(raiz);
   for (const o of [...ojos, ...cejas]) o.traverse(m => { if (m.isMesh) m.castShadow = false; });
@@ -257,10 +271,13 @@ export function muneco(o = {}) {
     for (const [l, b] of Object.entries(brazos)) {
       const fx = l === 'I' ? P.hIx : P.hDx, fz = l === 'I' ? P.hIz : P.hDz, cc = l === 'I' ? P.cI : P.cD;
       b.h.rotation.set(-fx, 0, b.s * fz); b.codo.rotation.set(-cc, 0, l === 'D' ? P.cDz : 0);
-      b.dedo.visible = b.pulgar.visible = l === 'D';
+      // manos: puño 0 abierta · .3 relajada · 1 cerrada; `dedo` deja solo el índice y `pulgar` hace 👍 (mano derecha de pantalla)
+      const de = l === 'D' ? P.dedo : 0, pg = l === 'D' ? P.pulgar : 0, pu = Math.max(l === 'I' ? P.punoI : P.punoD, de, pg);
+      // al levantar el brazo de lado, la palma gira hacia la cámara; con el pulgar arriba, los nudillos ven al frente
+      b.gMano.rotation.y = (l === 'I' ? P.palmaI : P.palmaD) + Math.PI * b.s * suave(tramo(fz, 1.1, 1.9)) + b.s * pg * Math.PI / 2;
+      for (const d of b.dedos) { const c = d.i === 0 ? pu * (1 - de) : pu; d.a.rotation.set(c * 1.5, 0, d.abre * (1 - c) * (1 - .75 * de)); d.b.rotation.x = c * 1.75; }
+      const cp = Math.max(pu * (1 - pg), 0); b.pulgarA.rotation.set(cp * .9, 0, -b.s * lerp(lerp(.85, .25, cp), 1.75, pg)); b.pulgarB.rotation.set(cp * .5, 0, b.s * lerp(.25, .5, cp) * (1 - pg));
     }
-    const bd = brazos.D; bd.dedo.scale.setScalar(.35 + .65 * P.dedo); bd.dedo.position.y = .03 + .06 * P.dedo;
-    bd.pulgar.scale.setScalar(.4 + .6 * P.pulgar); bd.pulgar.rotation.z = -bd.s * (1 - P.pulgar) * 1.2; bd.pulgar.position.y = .05 + .05 * P.pulgar;
     const ab = P.ojos;
     ojos[0].scale.y = Math.max(.08, ab); ojos[1].scale.y = Math.max(.08, ab * (1 - P.guino));
     for (const p of pupilas) p.position.set(P.pupX * .022, P.pupY * .022, .03);

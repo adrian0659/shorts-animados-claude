@@ -37,7 +37,7 @@ export default async function crear(K) {
   const nico = K.muneco({ ropa: 'camisa', colores: { camisa: '#2f6fb3', pantalon: '#c9ad7f' } }); cocina.add(nico.grupo);
   const quieto = { hIx: .1, hIz: .12, cI: .25, hDx: .1, hDz: .12, cD: .25, cDz: 0, dedo: 0, pulgar: 0, torsoX: 0, torsoZ: 0, cabezaX: 0, cabezaY: 0, cabezaZ: 0, pupX: 0, pupY: 0, picara: 0, guino: 0, abre: 0, ojos: 1 };
   const pNico = K.pista([
-    [0, { ...quieto, x: 0, z: -.72, hIx: 1.95, hIz: 0, cI: .05, cabezaY: -.2, cabezaX: .12, pupX: -.6, pupY: -.5, boca: .8, cejas: .4 }],
+    [0, { ...quieto, x: 0, z: -.72, hIx: 1.95, hIz: .14, cI: .05, cabezaY: -.2, cabezaX: .12, pupX: -.6, pupY: -.5, boca: .8, cejas: .4 }],
     [.45, {}], [.85, { cejas: 1, abre: 1, hIx: 1.2, cI: 1.4, hIz: .35, hDx: 1.1, hDz: .3, cD: 1.6 }],
     [1.85, { abre: 1 }], [2.3, { ...quieto, abre: 0, boca: -.6, cejas: -.2, pupX: -.6, pupY: -.7, cabezaX: .15, cabezaZ: .1 }],
     [3.05, {}],
@@ -54,14 +54,14 @@ export default async function crear(K) {
     [23.35, { cDz: -.25, cabezaY: -.15 }], [23.6, { cDz: .25, cabezaY: .15 }], [23.85, { cDz: -.25, cabezaY: -.15 }], [24.1, { cDz: .2, cabezaY: 0 }], [24.65, { cDz: 0 }],
     // romper y oler
     [24.7, { ...quieto, hIx: 1.15, cI: .5, hIz: -.3, hDx: 1.15, cD: .5, hDz: -.3, torsoX: .05, cabezaX: .25, pupY: -.8, boca: .5, cejas: .2 }],
-    [25.0, {}], [25.2, { hIz: .02, hDz: .02 }], [25.5, {}],
-    [25.8, { torsoX: .4, cabezaX: .05, hIz: .3, hDz: .3, ojos: 0, boca: .3, cejas: .4 }], [26.1, { torsoX: .34, cabezaX: -.08, boca: 1 }], [26.45, { torsoX: .4, cabezaX: .05 }],
+    [25.0, { punoI: .5, punoD: .5 }], [25.2, { hIz: .02, hDz: .02 }], [25.5, {}],
+    [25.8, { punoI: .22, punoD: .22, torsoX: .4, cabezaX: .05, hIz: .3, hDz: .3, ojos: 0, boca: .3, cejas: .4 }], [26.1, { torsoX: .34, cabezaX: -.08, boca: 1 }], [26.45, { torsoX: .4, cabezaX: .05 }],
     // remate
     [26.52, { ...quieto, x: 0, hDx: 1.2, hDz: .1, cD: 1.35, cabezaY: .25, pupX: .7, pupY: -.4, boca: .1, cejas: .4 }], [27.4, { cabezaZ: .1 }], [28.2, {}],
     [28.7, { cabezaY: -.2, cabezaZ: 0, pupX: -.7, pupY: -.6, hIx: 1.0, hIz: -.05, cI: .5, boca: .8 }], [29.05, {}],
     [29.3, { cabezaY: 0, pupX: 0, pupY: 0, guino: 1, picara: 1, boca: 1 }], [29.75, {}], [29.95, { guino: 0 }],
     // despedida
-    [30.02, { ...quieto, x: 0, hDx: .3, hDz: 2.8, cD: .4, cejas: .6, boca: 1 }], [30.2, { salto: .09 }], [30.42, { salto: 0, cDz: .4 }], [30.65, { cDz: -.4 }], [30.9, { cDz: .4 }], [31.15, { cDz: -.4 }], [31.4, { cDz: .4 }], [31.65, { cDz: -.3 }], [32.0, { cDz: 0 }],
+    [30.02, { ...quieto, x: 0, hDx: .3, hDz: 2.45, cD: .4, cejas: .6, boca: 1 }], [30.2, { salto: .09 }], [30.42, { salto: 0, cDz: .4 }], [30.65, { cDz: -.4 }], [30.9, { cDz: .4 }], [31.15, { cDz: -.4 }], [31.4, { cDz: .4 }], [31.65, { cDz: -.3 }], [32.0, { cDz: 0 }],
   ], { parpadeo: 1.7, semilla: 12 });
 
   // ============================================================ CÁSCARA CON LUPA
@@ -120,14 +120,14 @@ export default async function crear(K) {
   const TOMAS = [
     T(0, 1.85, 'cocina', [-.08, 1.42, 2.1], [-.1, 1.36, -.5], [-.1, 1.42, 1.9], [-.12, 1.36, -.5]),
     T(1.85, 3.1, 'cocina', [-.14, 1.4, 1.75], [-.14, 1.38, -.5], [-.17, 1.38, 1.5], [-.17, 1.4, -.5]),
-    T(3.1, 5.46, 'cocina', [.08, 1.5, 1.3], [.08, 1.5, -.6], [.1, 1.5, 1.1], [.1, 1.5, -.6]),
+    T(3.1, 5.46, 'cocina', [.14, 1.5, 1.45], [.14, 1.5, -.6], [.16, 1.5, 1.25], [.16, 1.5, -.6]),
     T(5.46, 7.98, 'macro', [.2, .2, 7.4], [.05, .15, 0], [.1, .1, 6.3], [.05, .1, 0], 38),
     T(7.98, 12.0, 'corte', [.3, .25, 7.2], [0, .2, 0], [.1, .2, 6.4], [0, .2, 0], 38),
     T(12.0, 15.7, 'corte', [0, .6, 5.8], [0, .55, 0], [0, .65, 4.7], [0, .6, 0], 38),
     T(15.7, 18.05, 'cocina', [0, 1.4, 2.2], [0, 1.36, -.4], [-.03, 1.38, 2.05], [-.03, 1.36, -.4]),
     T(18.05, 20.3, 'cocina', [0, 1.36, 1.8], [0, 1.36, -.4], [0, 1.35, 1.65], [0, 1.37, -.4]),
     T(20.3, 22.05, 'cocina', [.03, 1.4, 2.1], [.02, 1.36, -.4], [.03, 1.38, 1.95], [.02, 1.37, -.4]),
-    T(22.05, 24.68, 'cocina', [0, 1.5, 1.6], [0, 1.53, -.6], [0, 1.5, 1.42], [0, 1.54, -.6]),
+    T(22.05, 24.68, 'cocina', [.1, 1.5, 1.95], [.1, 1.5, -.6], [.1, 1.5, 1.8], [.1, 1.51, -.6]),
     T(24.68, 26.5, 'cocina', [0, 1.6, 1.9], [0, 1.38, -.4], [0, 1.6, 1.75], [0, 1.38, -.4]),
     T(26.5, 30.0, 'cocina', [0, 1.44, 2.0], [0, 1.41, -.5], [-.01, 1.43, 1.8], [-.01, 1.41, -.5]),
     T(30.0, 32.4, 'cocina', [.08, 1.44, 2.35], [.08, 1.41, -.5], [.08, 1.44, 2.2], [.08, 1.41, -.5]),
@@ -164,8 +164,8 @@ export default async function crear(K) {
     // romper el huevo en el tazón
     tazon.visible = romper; mitI.grupo.visible = mitD.grupo.visible = romper && t < 25.62; yema.visible = clara.visible = romper && t > 25.06; olor.grupo.visible = romper && t > 25.4;
     if (romper) {
-      const mi = nico.mano('I'), md = nico.mano('D'); const c = mi.clone().add(md).multiplyScalar(.5).add(V(0, .03, .06)); const ab = suave(tramo(t, 25.0, 25.2));
-      mitI.grupo.position.copy(c).lerp(mi.clone().add(V(.09, .03, .05)), ab); mitD.grupo.position.copy(c).lerp(md.clone().add(V(-.09, .03, .05)), ab);
+      const mi = nico.mano('I'), md = nico.mano('D'); const c = mi.clone().add(md).multiplyScalar(.5).add(V(0, .0, .12)); const ab = suave(tramo(t, 25.0, 25.2));
+      mitI.grupo.position.copy(c).lerp(mi.clone().add(V(.075, .0, .13)), ab); mitD.grupo.position.copy(c).lerp(md.clone().add(V(-.075, .0, .13)), ab);
       mitI.grupo.rotation.z = Math.PI / 2 + .5 * ab; mitD.grupo.rotation.z = Math.PI / 2 - .5 * ab;
       const k = tramo(t, 25.06, 25.32), y = lerp(c.y - .03, SUP + .055, k * k), pl = salida(tramo(t, 25.32, 25.5));
       yema.position.set(0, y, -.17); yema.scale.set(1 + .15 * pl, 1 - .35 * pl, 1 + .15 * pl); clara.position.set(0, y - .01, -.17); clara.scale.set(1 + .9 * pl, 1.1 - .75 * pl, 1 + .9 * pl);
