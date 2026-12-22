@@ -4,7 +4,7 @@ Cómic: Invincible #62-63 (2009, arco «Conquest»), Robert Kirkman (guion), Rya
 Fuentes: PDF «Invincible 58-62» (Drive id `16p_QPaCt1U8Xp6QVIW99RAs4aVszFWe7`) → `paginas/aNNN.jpg`;
 PDF «Invincible 63-66» (Drive id `1q1VWmZzga9-KTiEcuXxBDVUQtoyFtXI-`) → `paginas/bNNN.jpg` (NNN = imagen del PDF, `pdfimages -j`).
 Imágenes: `paginas_suaves/` (sangre oscurecida con `comic/sin_sangre.py`).
-Vertical 9:16, ~50 s. Voz: «Cómics» (ElevenLabs). BORRADOR — falta aprobación.
+Vertical 9:16, 63.6 s. Voz: «Cómics» (ElevenLabs, eleven_v4), flow_id `VcxSkOAbvSKqanC8o3lP`, session_id `EtecnRDe79LHPZ7MgBjT`, generation_id `MhpUBRPebumwQdIBfCNp` → `voz.mp3`. Panel de Oliver de #63: `b006`.
 
 | Pág. | Narración |
 |---|---|

@@ -1,0 +1,182 @@
+{
+ "salida": "salida/oliver.mp4",
+ "voz": "voz.mp3",
+ "encuadre": "completo",
+ "tomas": [
+  {
+   "texto": "¿Sabías que el medio hermano de Invincible enfrentó a Conquest… siendo un niño?",
+   "img": "paginas_suaves/b006.jpg",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    0.57
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Oliver, el hijo de Omni-Man, vio la pelea de Mark en vivo por televisión.",
+   "img": "paginas_suaves/a122.jpg",
+   "caja_rel": [
+    0,
+    0.02,
+    1,
+    0.26
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "«¡Puedo ayudarlo!», gritó. Su madre le pidió que no fuera… pero ya había despegado.",
+   "vinetas": [
+    {
+     "img": "paginas_suaves/a122.jpg",
+     "caja_rel": [
+      0,
+      0.26,
+      1,
+      0.46
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas_suaves/a123.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.27
+     ],
+     "mov": "pan_izq"
+    }
+   ]
+  },
+  {
+   "texto": "Llegó con un puñetazo directo a la cara del viltrumita: «¡Pateada de trasero colosal a la orden!».",
+   "img": "paginas_suaves/a125.jpg",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    0.69
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Conquest le preguntó quién era… «para saber a quién voy a desmembrar». Oliver le contestó: «Tu aliento apesta a pies».",
+   "img": "paginas_suaves/a125.jpg",
+   "caja_rel": [
+    0,
+    0.69,
+    1,
+    1
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Mark lo agarró y le suplicó: «¡Oliver, aléjate de aquí! ¡Él te matará!».",
+   "vinetas": [
+    {
+     "img": "paginas_suaves/a126.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.26
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas_suaves/a126.jpg",
+     "caja_rel": [
+      0,
+      0.26,
+      1,
+      0.48
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Pero Oliver no se fue. «No puedes pelear solo contra él», le dijo. «Juntos podremos derrotarlo».",
+   "img": "paginas_suaves/b006.jpg",
+   "caja_rel": [
+    0.02,
+    0.57,
+    0.6,
+    0.98
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Conquest solo sonrió: «Voy a partirte en dos… y me comeré tu corazón».",
+   "img": "paginas_suaves/b006.jpg",
+   "caja_rel": [
+    0.58,
+    0.57,
+    1,
+    0.98
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Lo atrapó en el aire y empezó a estirarlo, disfrutando cada segundo.",
+   "img": "paginas_suaves/b007.jpg",
+   "caja_rel": [
+    0,
+    0.46,
+    1,
+    0.71
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Mark, malherido, se lanzó contra él para salvarlo.",
+   "img": "paginas_suaves/b008.jpg",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    0.32
+   ],
+   "mov": "pan_der",
+   "impacto": true
+  },
+  {
+   "texto": "Oliver quedó tirado entre los escombros…",
+   "img": "paginas_suaves/b008.jpg",
+   "caja_rel": [
+    0,
+    0.5,
+    1,
+    0.74
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "hasta que llegó un mensaje: «Díganle a su madre que aún está respirando».",
+   "img": "paginas_suaves/b008.jpg",
+   "caja_rel": [
+    0,
+    0.73,
+    0.5,
+    1
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "¿Crees que Oliver es más valiente que Invincible?",
+   "img": "paginas_suaves/a125.jpg",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    0.69
+   ],
+   "mov": "zoom_out"
+  }
+ ]
+}
