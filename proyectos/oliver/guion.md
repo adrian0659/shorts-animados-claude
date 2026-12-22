@@ -11,11 +11,10 @@ Vertical 9:16, ~50 s. Voz: «Cómics» (ElevenLabs). BORRADOR — falta aprobaci
 | b005 | ¿Sabías que el medio hermano de Invincible enfrentó a Conquest… siendo un niño? |
 | a122 | Oliver, el hijo de Omni-Man, vio la pelea de Mark en vivo por televisión. |
 | a122 | «¡Puedo ayudarlo!», gritó. Su madre le pidió que no fuera… pero ya había despegado. |
-| a125 | Llegó con una patada directa a la cara del viltrumita. |
-| a126 | Mark le suplicó: «¡Oliver, aléjate! ¡Él te matará!». |
-| a126 | Y Conquest lo mandó a volar de un solo golpe. |
-| b005 | Pero Oliver regresó. |
-| b005 | «No puedes pelear solo», le dijo a su hermano. «Juntos podremos derrotarlo». |
+| a125 | Llegó con un puñetazo directo a la cara del viltrumita: «¡Pateada de trasero colosal a la orden!». |
+| a125 | Conquest le preguntó quién era… «para saber a quién voy a desmembrar». Oliver le contestó: «Tu aliento apesta a pies». |
+| a126 | Mark lo agarró y le suplicó: «¡Oliver, aléjate de aquí! ¡Él te matará!». |
+| b005 | Pero Oliver no se fue. «No puedes pelear solo contra él», le dijo. «Juntos podremos derrotarlo». |
 | b005 | Conquest solo sonrió: «Voy a partirte en dos… y me comeré tu corazón». |
 | b007 | Lo atrapó en el aire y empezó a estirarlo, disfrutando cada segundo. |
 | b008 | Mark, malherido, se lanzó contra él para salvarlo. |
