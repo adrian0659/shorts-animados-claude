@@ -47,7 +47,7 @@ window.iniciar = async ({ W, H, proyecto }) => {
     if (!vis.length) return;
     const piezas = vis.map((p, i) => {
       const clave = claves.has(norm(p.text)); const sig = vis[i + 1]; const activa = t >= p.start - .04 && (!sig || t < sig.start - .04);
-      const pop = activa ? 1 + .14 * (1 - kit.salida(kit.tramo(t, p.start - .04, p.start + .12))) : 1;
+      const pop = activa ? 1 + .08 * (1 - kit.salida(kit.tramo(t, p.start - .04, p.start + .12))) : 1;
       return { txt: p.text, peso: clave ? 900 : 700, pop, activa, clave };
     });
     const medir = pz => { g.font = `${pz.peso} ${tam}px Montserrat`; return g.measureText(pz.txt).width; };

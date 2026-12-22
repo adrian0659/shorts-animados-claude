@@ -26,7 +26,7 @@ export default async function crear(K) {
   // ---------- tazón, huevo que se rompe y su contenido
   const tazon = new THREE.Group(); tazon.position.set(0, SUP, -.2); cocina.add(tazon);
   const pt = [[.001, .012], [.06, .012], [.12, .05], [.15, .11], [.158, .11], [.13, .045], [.07, 0], [.001, 0]].map(p => new THREE.Vector2(...p));
-  const mt = K.brillo('#4f9fc4', { rough: .3 }); mt.side = THREE.DoubleSide; tazon.add(new THREE.Mesh(new THREE.LatheGeometry(pt, 48), mt)); K.sombra(tazon);
+  const mt = K.brillo('#6dbb6a', { rough: .3 }); mt.side = THREE.DoubleSide; tazon.add(new THREE.Mesh(new THREE.LatheGeometry(pt, 48), mt)); K.sombra(tazon);
   const mitI = K.huevo({ color: TONOS[2], desde: 0, hasta: Math.PI / 2 }), mitD = K.huevo({ color: TONOS[2], desde: Math.PI / 2, hasta: Math.PI });
   mitI.grupo.rotation.z = mitD.grupo.rotation.z = Math.PI / 2; cocina.add(mitI.grupo, mitD.grupo);
   const yema = K.esfera(.042, K.brillo('#ffab1f', { rough: .2 })); cocina.add(yema);
@@ -34,7 +34,7 @@ export default async function crear(K) {
   const olor = K.nubeGas({ n: 16, color: '#fff3c4', semilla: 5 }); cocina.add(olor.grupo);
 
   // ---------- Nico
-  const nico = K.muneco(); cocina.add(nico.grupo);
+  const nico = K.muneco({ ropa: 'camisa', colores: { camisa: '#2f6fb3', pantalon: '#c9ad7f' } }); cocina.add(nico.grupo);
   const quieto = { hIx: .1, hIz: .12, cI: .25, hDx: .1, hDz: .12, cD: .25, cDz: 0, dedo: 0, pulgar: 0, torsoX: 0, torsoZ: 0, cabezaX: 0, cabezaY: 0, cabezaZ: 0, pupX: 0, pupY: 0, picara: 0, guino: 0, abre: 0, ojos: 1 };
   const pNico = K.pista([
     [0, { ...quieto, x: 0, z: -.72, hIx: 1.95, hIz: 0, cI: .05, cabezaY: -.2, cabezaX: .12, pupX: -.6, pupY: -.5, boca: .8, cejas: .4 }],

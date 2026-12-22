@@ -158,11 +158,20 @@ export function muneco(o = {}) {
   const torso = new THREE.Group(); torso.position.y = .72; cuerpo.add(torso);
   const pecho = capsula(.22, .3, M.camisa); pecho.position.y = .32; pecho.scale.set(1.05, 1, .85); torso.add(pecho);
   const cadera = esfera(.215, M.pantalon, 1.05, .55, .85); cadera.position.y = .05; torso.add(cadera);
-  const del = new THREE.Mesh(new THREE.CylinderGeometry(.228, .23, .52, 32, 1, true, -Math.PI * .38, Math.PI * .76), M.delantal);
-  del.position.y = .2; del.scale.z = .87; torso.add(del);
-  const peto = cajaRedonda(.2, .16, .03, .012, M.delantal); peto.position.set(0, .48, .18); peto.rotation.x = -.12; torso.add(peto);
-  const tira = new THREE.Mesh(new THREE.TorusGeometry(.13, .014, 8, 32, Math.PI), M.delantal); tira.position.set(0, .56, .1); tira.rotation.x = -1.2; tira.scale.set(.9, 1, 1); torso.add(tira);
-  const bolsillo = cajaRedonda(.13, .08, .02, .008, mat('#e27820')); bolsillo.position.set(0, .14, .205); torso.add(bolsillo);
+  if ((o.ropa ?? 'delantal') === 'delantal') {
+    const del = new THREE.Mesh(new THREE.CylinderGeometry(.228, .23, .52, 32, 1, true, -Math.PI * .38, Math.PI * .76), M.delantal);
+    del.position.y = .2; del.scale.z = .87; torso.add(del);
+    const peto = cajaRedonda(.2, .16, .03, .012, M.delantal); peto.position.set(0, .48, .18); peto.rotation.x = -.12; torso.add(peto);
+    const tira = new THREE.Mesh(new THREE.TorusGeometry(.13, .014, 8, 32, Math.PI), M.delantal); tira.position.set(0, .56, .1); tira.rotation.x = -1.2; tira.scale.set(.9, 1, 1); torso.add(tira);
+    const bolsillo = cajaRedonda(.13, .08, .02, .008, mat('#e27820')); bolsillo.position.set(0, .14, .205); torso.add(bolsillo);
+  } else {      // ropa: 'camisa' → camisa de vestir con cuello, botones y bolsillo
+    const sup = (x, y) => { const e = Math.max(0, Math.abs(y - .32) - .15); const r = Math.sqrt(Math.max(0, .22 * .22 - e * e)); return .85 * Math.sqrt(Math.max(0, r * r - (x / 1.05) ** 2)); };  // z de la superficie del pecho
+    const mD = mat(c.detalle ?? '#f4efe4', { rough: .6 }), mOsc = mat(new THREE.Color(c.camisa).multiplyScalar(.72), { rough: .8 });
+    const linea = tuboCurvo(Array.from({ length: 9 }, (_, i) => { const y = .1 + i * .052; return new THREE.Vector3(0, y, sup(0, y)); }), () => .006, 24, 8, mOsc); linea.scale.x = 3; torso.add(linea);
+    for (const y of [.16, .26, .36, .455]) { const bo = esfera(.013, mD, 1, 1, .5); bo.position.set(0, y, sup(0, y) + .008); torso.add(bo); }
+    for (const s of [-1, 1]) { const cu = cajaRedonda(.12, .06, .024, .01, mD); cu.position.set(s * .062, .535, .15); cu.rotation.set(-.6, s * .35, s * -.5); torso.add(cu); }
+    const bol = cajaRedonda(.085, .09, .014, .006, mOsc); bol.position.set(.105, .37, sup(.105, .37) + .002); bol.rotation.y = .5; torso.add(bol);
+  }
   // cabeza
   const cuello = new THREE.Group(); cuello.position.y = .6; torso.add(cuello);
   const cab = new THREE.Group(); cab.position.y = .25; cuello.add(cab);

@@ -53,7 +53,7 @@ pip install numpy
    que el subtítulo no tape lo importante.
 7. **Render:** `node motor/render.mjs ejemplos/mi-dato` → `salida/imagen.mp4` (1080x1920, 30 fps, sin audio).
    Unos 0.5 s por cuadro en una computadora normal (≈8 min para 30 s). Para probar más rápido:
-   `--escala 0.6667` (720x1280) o un tramo: `--desde 10 --hasta 20 --salida tramo.mp4`.
+   `--escala 0.6667` (720x1280). También puedes renderizar por partes al mismo tiempo y unirlas con ffmpeg: `--desde 10 --hasta 20 --salida tramo.mp4`.
 8. **Sonido y video final:** `python3 motor/sonido.py ejemplos/mi-dato` → `salida/final.mp4`.
    Efectos y música se sintetizan (libres de derechos). La música entra desde el inicio y se corta en el remate.
 
@@ -86,6 +86,8 @@ export default async function crear(K) {
 - **Personaje:** `muneco({colores})` crea un personaje de cabeza grande con ojos, cejas, nariz, bigote, boca,
   delantal y brazos articulados. Cambia los colores (`piel`, `pelo`, `camisa`, `delantal`, `pantalon`, `zapato`)
   para hacer personajes distintos.
+  - Ropa: `ropa: 'delantal'` (por defecto) o `ropa: 'camisa'` (cuello, botones y bolsillo; `detalle` es el color del
+    cuello y los botones). Ejemplo: `muneco({ ropa: 'camisa', colores: { camisa: '#2f6fb3' } })`.
   - `pista([[t, {cambios}], ...])`: cada llave hereda la anterior y se mezcla suave hasta la siguiente; un tercer
     valor opcional da la duración de la transición. Agrega parpadeo y respiración solos.
   - Pose: `x, z, salto, giro, torsoX, torsoZ, cabezaX/Y/Z`, brazos `hIx/hIz/cI` (izquierda de la pantalla) y
