@@ -7,7 +7,7 @@ Lee:   <proyecto>/voz.mp3 (o voz.wav), <proyecto>/salida/sonidos.json (lo escrib
 Crea:  <proyecto>/salida/mezcla.wav y <proyecto>/salida/final.mp4
 
 Niveles: voz al frente; música 16 dB abajo de la voz; efectos unos 9 dB abajo; final a -14 LUFS con pico de -1 dB.
-Tipos de efecto: pop, papel, toc, swish, whoosh, soplo, brillo, bip, boing, ting, squish, grave.
+Tipos de efecto: pop, papel, toc, swish, whoosh, soplo, brillo, bip, boing, ting, squish, grave, agua, gota, crac.
 """
 import json, subprocess, sys, os
 import numpy as np
@@ -74,6 +74,12 @@ def efecto(tipo):
         d = .3; x = lp(ruido(d), 500) * 1.5; t = t_(d); return (x + np.sin(2 * np.pi * np.cumsum(140 - 80 * t / d) / SR) * .4) * env(len(t), .02, .18)
     if tipo == 'grave':   # golpe grave del remate
         d = 1.4; t = t_(d); return (np.sin(2 * np.pi * np.cumsum(70 * np.exp(-t * 1.2) + 35) / SR) + lp(ruido(d), 120) * .5) * env(len(t), .004, .7, 3)
+    if tipo == 'agua':    # chapuzón corto
+        d = .5; t = t_(d); return (lp(ruido(d), 2200) * 1.4 * env(len(t), .004, .12) + barrido(d, 380, 900) * env(len(t), .06, .12) * .5)
+    if tipo == 'gota':
+        d = .12; return barrido(d, 700, 1500) * env(int(d * SR), .002, .05)
+    if tipo == 'crac':
+        d = .2; x = ruido(d) * (r.random(int(d * SR)) < .05) * 4 + ruido(d) * .3; return (x - lp(x, 1200)) * env(int(d * SR), .001, .06)
     raise ValueError('efecto desconocido: ' + tipo)
 
 

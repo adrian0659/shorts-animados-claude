@@ -5,32 +5,7 @@ export default async function crear(K) {
   const V = (...a) => new THREE.Vector3(...a);
 
   // ============================================================ COCINA
-  const C = K.escena({ fondo: '#f5e6cc', sol: '#ffe9c4', solFuerza: 2.6, solDir: [-2.2, 3.6, 2.6], hemi: .8, cielo: '#ffeedd', suelo: '#c08a5a', sombraTam: 1.6 });
-  const cocina = C.escena;
-  const pared = new THREE.Mesh(new THREE.PlaneGeometry(6, 4), K.mat('#f6e7cf', { rough: .95 })); pared.position.set(0, 1.5, -1.1); cocina.add(pared);
-  const tAz = K.tex.azulejo(); tAz.repeat.set(6, 1.6);
-  const salpicadero = new THREE.Mesh(new THREE.PlaneGeometry(6, .8), K.mat('#ffffff', { rough: .35, map: tAz })); salpicadero.position.set(0, 1.3, -1.09); cocina.add(salpicadero);
-  // ventana con cielo y una planta de albahaca
-  const ventana = new THREE.Group(); ventana.position.set(-.42, 1.98, -1.08); cocina.add(ventana);
-  const vidrio = new THREE.Mesh(new THREE.PlaneGeometry(.62, .56), new THREE.MeshBasicMaterial({ map: K.tex.cielo() })); vidrio.position.z = .005; ventana.add(vidrio);
-  const mBlanco = K.mat('#fbf7f0', { rough: .5 });
-  for (const [w, h, x, y] of [[.72, .06, 0, .31], [.72, .06, 0, -.31], [.06, .68, -.34, 0], [.06, .68, .34, 0], [.03, .56, 0, 0], [.62, .03, 0, 0]]) { const b = K.caja(w, h, .05, mBlanco); b.position.set(x, y, .02); ventana.add(b); }
-  const repisa = K.caja(.84, .04, .16, mBlanco); repisa.position.set(0, -.35, .07); ventana.add(repisa);
-  const maceta = K.cilindro(.06, .045, .1, K.mat('#c8643c', { rough: .7 })); maceta.position.set(.18, -.28, .08); ventana.add(maceta);
-  const rH = K.azar(5); for (let i = 0; i < 16; i++) { const h = K.esfera(.035, K.mat(i % 2 ? '#4f9e3a' : '#5fb345', { rough: .6 }), 1.3, .6, 1); h.position.set(.18 + (rH() - .5) * .12, -.2 + rH() * .1, .08 + (rH() - .5) * .08); h.rotation.set(rH(), rH() * 3, rH()); ventana.add(h); }
-  // repisa con frascos a la derecha
-  const estante = K.caja(.7, .035, .18, K.mat('#c9925a', { rough: .6, map: K.tex.madera() })); estante.position.set(.48, 1.92, -1.0); cocina.add(estante);
-  [['#e9c46a', .07, .16, .25], ['#9ad1d4', .06, .2, .42], ['#f4a261', .065, .14, .6], ['#bde0a8', .055, .18, .74]].forEach(([c, r, h, x]) => {
-    const f = K.cilindro(r, r, h, K.brillo(c, { rough: .25 })); f.position.set(x, 1.94 + h / 2, -1.0); cocina.add(f);
-    const tapa = K.cilindro(r * 1.05, r * 1.05, .03, K.mat('#8a5a33')); tapa.position.set(x, 1.94 + h + .015, -1.0); cocina.add(tapa);
-  });
-  // barra de madera
-  const barra = new THREE.Group(); cocina.add(barra);
-  const tMad = K.tex.madera('#e0b07a', '#bf8550'); tMad.repeat.set(2, 1);
-  const cubierta = K.cajaRedonda(3.2, .06, .7, .02, K.mat('#ffffff', { rough: .45, map: tMad })); cubierta.position.set(0, .87, -.25); barra.add(cubierta);
-  const tMu = K.tex.mueble(); tMu.repeat.set(2, 1);
-  const frente = K.caja(3.1, .84, .62, K.mat('#ffffff', { rough: .7, map: tMu })); frente.position.set(0, .42, -.27); barra.add(frente);
-  K.sombra(barra); const piso = new THREE.Mesh(new THREE.PlaneGeometry(8, 8), K.mat('#d7b48a')); piso.rotation.x = -Math.PI / 2; piso.receiveShadow = true; cocina.add(piso);
+  const C = K.cocina(); const cocina = C.escena;
   const SUP = .9;   // altura de la cubierta
 
   // bolsa con plátanos verdes (izquierda) y frutero (derecha)
@@ -93,7 +68,8 @@ export default async function crear(K) {
   caja.position.set(0, 3.5, -2); caja.receiveShadow = true; bolsaDentro.add(caja);
   const luzB = new THREE.PointLight('#ffcf8a', 18, 12, 1.5); luzB.position.set(0, 4.5, 2); bolsaDentro.add(luzB);
   const manzB = K.manzana({ radio: .55 }); manzB.grupo.position.set(-.75, .5, -1.6); bolsaDentro.add(manzB.grupo);
-  const platB = K.racimo({ largo: 1.5 }); platB.grupo.rotation.set(0, .35, 0); platB.grupo.position.set(-.55, .02, .55); bolsaDentro.add(platB.grupo); K.sombra(platB.grupo);
+  const PISO = .52;   // la corona va arriba: la panza de los plátanos toca el piso
+  const platB = K.racimo({ largo: 1.5 }); platB.grupo.rotation.set(0, .35, 0); platB.grupo.position.set(-.55, PISO, .55); bolsaDentro.add(platB.grupo); K.sombra(platB.grupo);
   const gasB = K.nubeGas({ n: 70, color: '#c9ffb8', semilla: 8 }); bolsaDentro.add(gasB.grupo);
   const alarma = K.anillos({ n: 3, color: '#ff5340' }); alarma.grupo.position.set(.1, .4, .35); alarma.grupo.rotation.x = -Math.PI / 2 + .25; bolsaDentro.add(alarma.grupo);
   const motasB = K.destellos({ n: 18, semilla: 4 }); motasB.grupo.position.set(0, 1.6, 0); bolsaDentro.add(motasB.grupo);
@@ -173,7 +149,7 @@ export default async function crear(K) {
       gasB.actualizar(t, kG, V(-.75, .9, -1.6), V(.1, .5, .35), { tam: .42, dispersion: 1.0, opacidad: .38, apagar: tramo(t, 17.2, 18.6) * .85 });
       alarma.actualizar(t, 12.55, 13.95, 1.35);
       const salto = Math.max(0, Math.sin(Math.PI * tramo(t, 12.85, 13.15))) * .18 + Math.max(0, Math.sin(Math.PI * tramo(t, 13.2, 13.5))) * .12;
-      platB.grupo.position.y = .02 + salto; platB.grupo.rotation.z = Math.sin(t * 40) * .03 * pulso(t, 12.8, 13.6);
+      platB.grupo.position.y = PISO + salto; platB.grupo.rotation.z = Math.sin(t * 40) * .03 * pulso(t, 12.8, 13.6);
       const mad = suave(tramo(t, 17.1, 19.0)); platB.madurar(mad);
       const blando = suave(tramo(t, 19.3, 20.1)); platB.grupo.scale.set(1 + .03 * blando, 1 - .12 * blando, 1 + .03 * blando);
       motasB.actualizar(t, .35, 2.2, .12);

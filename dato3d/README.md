@@ -7,6 +7,7 @@ ventana, cuadro por cuadro, sincronizado con la voz. No usa IA de video.
 
 Ejemplo completo: [video de la manzana y los plátanos](../ejemplos/video-dato-manzana.mp4) ·
 [hoja de fotos](../ejemplos/dato-manzana-hoja.jpg) · código en `ejemplos/manzana/`.
+Segundo ejemplo: el huevo que flota, código en `ejemplos/huevo/`.
 
 ## El formato (medido de un reel viral de datos de 28 s)
 - **Duración:** 25–35 s. **Voz** de un solo narrador, cálida, a ~3 palabras por segundo, sin música encima.
@@ -93,6 +94,8 @@ export default async function crear(K) {
   - `nico.mano('I' | 'D')` da la posición de una mano para que sostenga objetos.
 - **Frutas y objetos:** `platano({largo})` y `racimo({n, largo})` con `.madurar(0..1)` (verde → amarillo con pecas),
   `manzana({radio})`, `naranja`, `bolsaPapel` con `.cerrar(0..1)`, `frutero`.
+- **Cocina lista:** `cocina()` → `{ escena, SUP }` (altura de la barra; el personaje va en `z = -.72`).
+- **Huevo y agua:** `huevo({a, b, color, desde, hasta})` (entero o media cáscara), `vasoAgua()` con `.nivel`, `salpicadura().actualizar(t, t0)`.
 - **Efectos:** `nubeGas` (bolitas de gas que viajan de un punto a otro), `anillos` (ondas de alarma),
   `destellos` (estrellitas). Para una vista en corte arma una escena aparte (ver el corte del plátano en el ejemplo).
 - **Cámara:** `camara().poner(de, a_, k, {t, vaiven, sacudir})`.
@@ -106,3 +109,7 @@ export default async function crear(K) {
 - **Los objetos que «salen» de una bolsa** deben asomarse de verdad (unos 5 cm) o no se entiende qué hay dentro.
 - **Vistas en corte:** cámara lo bastante lejos para ver el borde (la cáscara, la tierra), si no parece un plato.
 - **Revisa la hoja de fotos cada vez que cambies algo:** tarda segundos y ahorra renders completos.
+- **Subtítulo contra la cara:** apunta la cámara un poco más arriba para que el texto caiga en la pared, encima del pelo.
+- **Nada hundido en el piso:** revisa que cada objeto apoyado se vea completo; en el racimo, la corona va arriba
+  y la panza de los plátanos toca el piso.
+- **Parpadeo en el gancho:** usa `pista(llaves, { parpadeo: 1.7 })` para que el primero no caiga en la sorpresa.

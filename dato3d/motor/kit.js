@@ -247,7 +247,7 @@ export function muneco(o = {}) {
 export function pista(llaves, o = {}) {
   const res = []; let acc = { ...POSE_BASE };
   for (const [t, p, dur] of llaves) { acc = { ...acc, ...p }; res.push({ t, p: { ...acc }, dur }); }
-  const parpadeos = []; const r = azar(o.semilla ?? 4); for (let t = .8; t < 120; t += 1.8 + r() * 1.6) parpadeos.push(t);
+  const parpadeos = []; const r = azar(o.semilla ?? 4); for (let t = o.parpadeo ?? .8; t < 120; t += 1.8 + r() * 1.6) parpadeos.push(t);
   return t => {
     let i = res.findIndex(k => k.t > t); if (i === -1) i = res.length; const a = res[Math.max(0, i - 1)], b = res[i];
     let p;
@@ -288,8 +288,8 @@ export function platano(o = {}) {
   for (let i = 0; i < 14; i++) {
     const u = .15 + r() * .7, c = curva.getPointAt(u), a = r() * Math.PI * 2;
     const pe = esfera(R * (.08 + r() * .07), mat('#5a3a1c', { rough: .6 }), 1, 1, .4);
-    const n = new THREE.Vector3(Math.cos(a) * .5, Math.sin(a), Math.cos(a)).normalize();
-    pe.position.copy(c).addScaledVector(n, R * .93); pe.lookAt(c.clone().addScaledVector(n, 2)); g.add(pe); pecas.push(pe);
+    const tg = curva.getTangentAt(u), n = new THREE.Vector3(-tg.y, tg.x, 0).multiplyScalar(Math.sin(a)).add(new THREE.Vector3(0, 0, Math.cos(a))).normalize();
+    pe.position.copy(c).addScaledVector(n, (R * Math.pow(Math.sin(Math.PI * clamp(u * .92 + .04)), .55) + R * .08) * .83); pe.lookAt(c.clone().addScaledVector(n, 2)); g.add(pe); pecas.push(pe);
   }
   const verde = col('#6db33a'), amarillo = col('#f3cb3f');
   const yo = { grupo: sombra(g), madurar(k) { m.color.copy(verde).lerp(amarillo, suave(k)); const kk = clamp((k - .55) / .45); pecas.forEach((p, i) => p.scale.setScalar(clamp(kk * 1.6 - i * .05) + 1e-3)); } };
@@ -429,6 +429,65 @@ export function camara() {
     if (o.sacudir) { const a = o.sacudir; p.x += Math.sin((o.t ?? 0) * 63) * a; p.y += Math.cos((o.t ?? 0) * 71) * a; }
     c.position.copy(p); c.lookAt(m); c.fov = lerp(desde.fov ?? 35, hasta.fov ?? desde.fov ?? 35, k); c.updateProjectionMatrix(); return c;
   } };
+}
+
+// Cocina lista para usar: devuelve { escena, sol, SUP } (SUP = altura de la cubierta; el personaje va en z = -.72)
+export function cocina() {
+  const C = escena({ fondo: '#f5e6cc', sol: '#ffe9c4', solFuerza: 2.6, solDir: [-2.2, 3.6, 2.6], hemi: .8, cielo: '#ffeedd', suelo: '#c08a5a', sombraTam: 1.6 });
+  const s = C.escena;
+  const pared = new THREE.Mesh(new THREE.PlaneGeometry(6, 4), mat('#f6e7cf', { rough: .95 })); pared.position.set(0, 1.5, -1.1); s.add(pared);
+  const tAz = tex.azulejo(); tAz.repeat.set(6, 1.6);
+  const salpicadero = new THREE.Mesh(new THREE.PlaneGeometry(6, .8), mat('#ffffff', { rough: .35, map: tAz })); salpicadero.position.set(0, 1.3, -1.09); s.add(salpicadero);
+  // ventana con cielo y una planta de albahaca
+  const ventana = new THREE.Group(); ventana.position.set(-.42, 1.98, -1.08); s.add(ventana);
+  const vidrio = new THREE.Mesh(new THREE.PlaneGeometry(.62, .56), new THREE.MeshBasicMaterial({ map: tex.cielo() })); vidrio.position.z = .005; ventana.add(vidrio);
+  const mBlanco = mat('#fbf7f0', { rough: .5 });
+  for (const [w, h, x, y] of [[.72, .06, 0, .31], [.72, .06, 0, -.31], [.06, .68, -.34, 0], [.06, .68, .34, 0], [.03, .56, 0, 0], [.62, .03, 0, 0]]) { const b = caja(w, h, .05, mBlanco); b.position.set(x, y, .02); ventana.add(b); }
+  const repisa = caja(.84, .04, .16, mBlanco); repisa.position.set(0, -.35, .07); ventana.add(repisa);
+  const maceta = cilindro(.06, .045, .1, mat('#c8643c', { rough: .7 })); maceta.position.set(.18, -.28, .08); ventana.add(maceta);
+  const rH = azar(5); for (let i = 0; i < 16; i++) { const h = esfera(.035, mat(i % 2 ? '#4f9e3a' : '#5fb345', { rough: .6 }), 1.3, .6, 1); h.position.set(.18 + (rH() - .5) * .12, -.2 + rH() * .1, .08 + (rH() - .5) * .08); h.rotation.set(rH(), rH() * 3, rH()); ventana.add(h); }
+  // repisa con frascos a la derecha
+  const estante = caja(.7, .035, .18, mat('#c9925a', { rough: .6, map: tex.madera() })); estante.position.set(.48, 1.92, -1.0); s.add(estante);
+  [['#e9c46a', .07, .16, .25], ['#9ad1d4', .06, .2, .42], ['#f4a261', .065, .14, .6], ['#bde0a8', .055, .18, .74]].forEach(([c, r, h, x]) => {
+    const f = cilindro(r, r, h, brillo(c, { rough: .25 })); f.position.set(x, 1.94 + h / 2, -1.0); s.add(f);
+    const tapa = cilindro(r * 1.05, r * 1.05, .03, mat('#8a5a33')); tapa.position.set(x, 1.94 + h + .015, -1.0); s.add(tapa);
+  });
+  // barra de madera
+  const barra = new THREE.Group(); s.add(barra);
+  const tMad = tex.madera('#e0b07a', '#bf8550'); tMad.repeat.set(2, 1);
+  const cubierta = cajaRedonda(3.2, .06, .7, .02, mat('#ffffff', { rough: .45, map: tMad })); cubierta.position.set(0, .87, -.25); barra.add(cubierta);
+  const tMu = tex.mueble(); tMu.repeat.set(2, 1);
+  const frente = caja(3.1, .84, .62, mat('#ffffff', { rough: .7, map: tMu })); frente.position.set(0, .42, -.27); barra.add(frente);
+  sombra(barra); const piso = new THREE.Mesh(new THREE.PlaneGeometry(8, 8), mat('#d7b48a')); piso.rotation.x = -Math.PI / 2; piso.receiveShadow = true; s.add(piso);
+  return { escena: s, sol: C.sol, SUP: .9 };
+}
+
+// Huevo: punta redonda arriba (+y), punta fina abajo. a = medio alto, b = radio. desde/hasta: ángulo de la rebanada (0 arriba, PI abajo)
+export const perfilHuevo = (a, b, n = 40, desde = 0, hasta = Math.PI) => Array.from({ length: n + 1 }, (_, i) => { const f = lerp(desde, hasta, i / n); return new THREE.Vector2(Math.max(1e-4, b * Math.sin(f) * (1 + .1 * Math.cos(f))), a * Math.cos(f)); });
+export function huevo(o = {}) {
+  const m = o.material ?? brillo(o.color ?? '#e6b88c', { rough: .5, coat: .25 }); m.side = THREE.DoubleSide;
+  const g = new THREE.Group(); g.add(new THREE.Mesh(new THREE.LatheGeometry(perfilHuevo(o.a ?? .078, o.b ?? .06, 40, o.desde, o.hasta).reverse(), 48), m));
+  return { grupo: sombra(g), material: m };
+}
+
+// Vaso de vidrio con agua. Usa .nivel (altura del agua desde la base) para colocar lo que flota.
+export function vasoAgua(o = {}) {
+  const r = o.radio ?? .11, h = o.alto ?? .3, n = o.nivel ?? .22, g = new THREE.Group();
+  const tr = (c, op, x = {}) => new THREE.MeshPhysicalMaterial({ color: c, transparent: true, opacity: op, roughness: .08, depthWrite: false, side: THREE.DoubleSide, ...x });
+  const pared = new THREE.Mesh(new THREE.CylinderGeometry(r, r * .94, h, 48, 1, true), tr('#e8f7ff', .1)); pared.position.y = h / 2; g.add(pared);
+  const base = new THREE.Mesh(new THREE.CylinderGeometry(r * .94, r * .94, .014, 48), tr('#d5eefb', .5)); base.position.y = .007; g.add(base);
+  const agua = new THREE.Mesh(new THREE.CylinderGeometry(r * .96, r * .92, n, 48, 1, true), tr('#38a9ee', .15)); agua.position.y = n / 2 + .012; g.add(agua);
+  const sup = new THREE.Mesh(new THREE.CircleGeometry(r * .96, 48), tr('#a5e0ff', .4)); sup.rotation.x = -Math.PI / 2; sup.position.y = n + .012; g.add(sup);
+  const aro = new THREE.Mesh(new THREE.TorusGeometry(r, .004, 8, 48), tr('#ffffff', .75)); aro.rotation.x = Math.PI / 2; aro.position.y = h; g.add(aro);
+  const reflejo = new THREE.Mesh(new THREE.PlaneGeometry(.012, h * .7), new THREE.MeshBasicMaterial({ color: '#ffffff', transparent: true, opacity: .45, depthWrite: false })); reflejo.position.set(-r * .62, h * .5, r * .8); reflejo.rotation.y = -.6; g.add(reflejo);
+  return { grupo: g, nivel: n + .012, superficie: sup };
+}
+
+// Salpicadura: gotas que saltan en t0 desde un punto
+export function salpicadura(o = {}) {
+  const g = new THREE.Group(), r = azar(o.semilla ?? 6), l = [], m = brillo('#8fd6fb', { rough: .1 });
+  for (let i = 0; i < (o.n ?? 16); i++) { const e = esfera(.006 + r() * .008, m); const a = r() * 6.28, v = .12 + r() * .25; e.userData = { x: Math.cos(a) * v, z: Math.sin(a) * v, y: .8 + r() * .8 }; g.add(e); l.push(e); }
+  return { grupo: g, actualizar(t, t0) { const d = t - t0; g.visible = d > 0 && d < .45; for (const e of l) { const u = e.userData; e.position.set(u.x * d, u.y * d - 3.4 * d * d, u.z * d); e.scale.setScalar(Math.max(.01, 1 - d / .45)); } } };
 }
 
 export { THREE };
