@@ -7,6 +7,7 @@ ventana, cuadro por cuadro, sincronizado con la voz. No usa IA de video.
 
 Ejemplo completo: [video de la manzana y los plátanos](../ejemplos/video-dato-manzana.mp4) ·
 [hoja de fotos](../ejemplos/dato-manzana-hoja.jpg) · código en `ejemplos/manzana/`.
+Tercer ejemplo (campo): [el cempasúchil que pelea](../ejemplos/video-dato-cempasuchil.mp4) · [hoja](../ejemplos/dato-cempasuchil-hoja.jpg) · código en `ejemplos/cempasuchil/`.
 Segundo ejemplo: [el huevo que flota](../ejemplos/video-dato-huevo.mp4) · [hoja](../ejemplos/dato-huevo-hoja.jpg) · código en `ejemplos/huevo/`.
 
 ## El formato (medido de un reel viral de datos de 28 s)
@@ -86,7 +87,7 @@ export default async function crear(K) {
 - **Personaje:** `muneco({colores})` crea un personaje de cabeza grande con ojos, cejas, nariz, bigote, boca,
   delantal y brazos articulados. Cambia los colores (`piel`, `pelo`, `camisa`, `delantal`, `pantalon`, `zapato`)
   para hacer personajes distintos.
-  - Ropa: `ropa: 'delantal'` (por defecto) o `ropa: 'camisa'` (cuello, botones y bolsillo; `detalle` es el color del
+  - Ropa: `ropa: 'delantal'` (por defecto) o `ropa: 'campo'` (paliacate y cinturón; agrega `sombrero: true`) o `ropa: 'camisa'` (cuello, botones y bolsillo; `detalle` es el color del
     cuello y los botones). Ejemplo: `muneco({ ropa: 'camisa', colores: { camisa: '#2f6fb3' } })`.
   - `pista([[t, {cambios}], ...])`: cada llave hereda la anterior y se mezcla suave hasta la siguiente; un tercer
     valor opcional da la duración de la transición. Agrega parpadeo y respiración solos.
@@ -98,6 +99,10 @@ export default async function crear(K) {
   `manzana({radio})`, `naranja`, `bolsaPapel` con `.cerrar(0..1)`, `frutero`.
 - **Cocina lista:** `cocina()` → `{ escena, SUP }` (altura de la barra; el personaje va en `z = -.72`).
 - **Huevo y agua:** `huevo({a, b, color, desde, hasta})` (entero o media cáscara), `vasoAgua()` con `.nivel`, `salpicadura().actualizar(t, t0)`.
+- **Campo listo (serie de agricultura):** `campo()` → `{ escena, sol, hemi, CORTE, nubes }`. Suelo en `y = 0`, tierra en corte en
+  `z = CORTE`; el personaje va en `z = -.5`, las plantas en `z ≈ .22` y las raíces en `z = CORTE + .012`.
+- **Plantas y subsuelo:** `jitomatera().actualizar(crece, mal, t)` (`mal` la pone amarilla), `cempasuchil().actualizar(crece, t)`,
+  `raices().actualizar(k)` (crecen; `.ramas[i].curva` sirve para poner cosas encima), `gusano().actualizar(t, {x, y, giro, muerto, entra})`.
 - **Efectos:** `nubeGas` (bolitas de gas que viajan de un punto a otro), `anillos` (ondas de alarma),
   `destellos` (estrellitas). Para una vista en corte arma una escena aparte (ver el corte del plátano en el ejemplo).
 - **Cámara:** `camara().poner(de, a_, k, {t, vaiven, sacudir})`.
@@ -111,6 +116,8 @@ export default async function crear(K) {
 - **Los objetos que «salen» de una bolsa** deben asomarse de verdad (unos 5 cm) o no se entiende qué hay dentro.
 - **Vistas en corte:** cámara lo bastante lejos para ver el borde (la cáscara, la tierra), si no parece un plato.
 - **Revisa la hoja de fotos cada vez que cambies algo:** tarda segundos y ahorra renders completos.
+- **Verifica el dato antes de grabar la voz:** en el del cempasúchil la fuente cambió el guion (se siembra dos meses antes,
+  no basta con ponerlo al lado). Si el dato tiene límites, dilo en una frase corta.
 - **Subtítulo contra la cara:** apunta la cámara un poco más arriba para que el texto caiga en la pared, encima del pelo.
 - **Nada hundido en el piso:** revisa que cada objeto apoyado se vea completo; en el racimo, la corona va arriba
   y la panza de los plátanos toca el piso.

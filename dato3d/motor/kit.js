@@ -98,6 +98,20 @@ export const tex = {
       }
     });
   },
+  palma(base = '#e8c987') {      // tejido de palma para sombreros
+    return lienzo(512, 512, (g, w, h) => {
+      g.fillStyle = base; g.fillRect(0, 0, w, h);
+      for (let y = 0; y < h; y += 32) for (let x = 0; x < w; x += 16) { g.fillStyle = ((x / 16 + y / 32) % 2) ? 'rgba(150,100,40,.28)' : 'rgba(255,245,205,.35)'; g.fillRect(x + 1, y + 2, 14, 28); }
+    });
+  },
+  tierra(base = '#6b4327', semilla = 9) {      // tierra en corte: grumos, piedritas y capas
+    const r = azar(semilla);
+    return lienzo(1024, 1024, (g, w, h) => {
+      g.fillStyle = base; g.fillRect(0, 0, w, h);
+      for (let i = 0; i < 1500; i++) { g.fillStyle = r() < .55 ? `rgba(45,24,12,${.08 + r() * .16})` : `rgba(190,135,85,${.06 + r() * .13})`; g.beginPath(); g.ellipse(r() * w, r() * h, 3 + r() * 17, 2 + r() * 10, r() * 3, 0, 7); g.fill(); }
+      for (let i = 0; i < 60; i++) { g.fillStyle = r() < .5 ? '#9c7a5c' : '#4a2e1b'; g.globalAlpha = .7; g.beginPath(); g.ellipse(r() * w, r() * h, 3 + r() * 8, 3 + r() * 5, r() * 3, 0, 7); g.fill(); } g.globalAlpha = 1;
+    });
+  },
   mancha(color = '#ffffff') {   // sprite redondo suave (gas, brillos, bokeh)
     const t = lienzo(128, 128, (g, w) => {
       const gr = g.createRadialGradient(w / 2, w / 2, 0, w / 2, w / 2, w / 2);
@@ -164,6 +178,14 @@ export function muneco(o = {}) {
     const peto = cajaRedonda(.2, .16, .03, .012, M.delantal); peto.position.set(0, .48, .18); peto.rotation.x = -.12; torso.add(peto);
     const tira = new THREE.Mesh(new THREE.TorusGeometry(.13, .014, 8, 32, Math.PI), M.delantal); tira.position.set(0, .56, .1); tira.rotation.x = -1.2; tira.scale.set(.9, 1, 1); torso.add(tira);
     const bolsillo = cajaRedonda(.13, .08, .02, .008, mat('#e27820')); bolsillo.position.set(0, .14, .205); torso.add(bolsillo);
+  } else if (o.ropa === 'campo') {      // camisa de manta con paliacate al cuello y cinturón
+    const mP = mat(c.paliacate ?? '#c8322b', { rough: .7 });
+    const pa = new THREE.Mesh(new THREE.TorusGeometry(.172, .036, 14, 48), mP); pa.rotation.x = Math.PI / 2 + .1; pa.scale.y = .9; pa.position.set(0, .59, .012); torso.add(pa);
+    const nudo = esfera(.034, mP); nudo.position.set(0, .56, .19); torso.add(nudo);
+    for (const s of [-1, 1]) { const pu = new THREE.Mesh(new THREE.ConeGeometry(.036, .13, 16), mP); pu.scale.z = .45; pu.position.set(s * .036, .49, .2); pu.rotation.set(-.1, 0, s * .42); torso.add(pu); }
+    for (const y of [.2, .3]) { const bo = esfera(.012, mat('#8a6a45'), 1, 1, .5); bo.position.set(0, y, .189); torso.add(bo); }
+    const cin = new THREE.Mesh(new THREE.TorusGeometry(.212, .024, 12, 48), mat('#5b3a22')); cin.rotation.x = Math.PI / 2; cin.scale.set(1.06, .87, 1); cin.position.y = .1; torso.add(cin);
+    const heb = cajaRedonda(.07, .055, .02, .008, brillo('#d9b45a')); heb.position.set(0, .1, .205); torso.add(heb);
   } else {      // ropa: 'camisa' → camisa de vestir con cuello, botones y bolsillo
     const sup = (x, y) => { const e = Math.max(0, Math.abs(y - .32) - .15); const r = Math.sqrt(Math.max(0, .22 * .22 - e * e)); return .85 * Math.sqrt(Math.max(0, r * r - (x / 1.05) ** 2)); };  // z de la superficie del pecho
     const mD = mat(c.detalle ?? '#f4efe4', { rough: .6 }), mOsc = mat(new THREE.Color(c.camisa).multiplyScalar(.72), { rough: .8 });
@@ -182,7 +204,15 @@ export function muneco(o = {}) {
     const a = r() * Math.PI * 2, e = .25 + r() * .95;
     const v = new THREE.Vector3(Math.cos(a) * Math.sin(e), Math.cos(e), Math.sin(a) * Math.sin(e));
     if (v.z > .55 && v.y < .8) continue;
+    if (o.sombrero && v.y > .5) continue;
     const b = esfera(.075 + r() * .03, M.pelo); b.position.copy(v.multiplyScalar(.245)); cab.add(b);
+  }
+  if (o.sombrero) {                    // sombrero de palma
+    const so = new THREE.Group(); so.position.set(0, .165, -.02); so.rotation.x = -.13; cab.add(so);
+    const tp = tex.palma(); const mS = mat('#ffffff', { rough: .85, map: tp }); mS.side = THREE.DoubleSide;
+    const ala = [[.2, .0], [.3, .005], [.4, .025], [.46, .062], [.468, .072], [.455, .074], [.4, .042], [.3, .022], [.2, .02]], copa = [[.262, 0], [.255, .1], [.235, .19], [.19, .235], [.1, .245], [.001, .235]];
+    for (const l of [ala, copa]) so.add(new THREE.Mesh(new THREE.LatheGeometry(l.map(p => new THREE.Vector2(...p)), 56), mS));
+    const cinta = new THREE.Mesh(new THREE.CylinderGeometry(.262, .268, .05, 48, 1, true), mat(c.paliacate ?? '#c8322b')); cinta.position.y = .045; so.add(cinta);
   }
   const ojos = [], pupilas = [];
   for (const s of [-1, 1]) {
@@ -497,6 +527,104 @@ export function salpicadura(o = {}) {
   const g = new THREE.Group(), r = azar(o.semilla ?? 6), l = [], m = brillo('#8fd6fb', { rough: .1 });
   for (let i = 0; i < (o.n ?? 16); i++) { const e = esfera(.006 + r() * .008, m); const a = r() * 6.28, v = .12 + r() * .25; e.userData = { x: Math.cos(a) * v, z: Math.sin(a) * v, y: .8 + r() * .8 }; g.add(e); l.push(e); }
   return { grupo: g, actualizar(t, t0) { const d = t - t0; g.visible = d > 0 && d < .45; for (const e of l) { const u = e.userData; e.position.set(u.x * d, u.y * d - 3.4 * d * d, u.z * d); e.scale.setScalar(Math.max(.01, 1 - d / .45)); } } };
+}
+
+// ---------------------------------------------------------------- campo, plantas y vida bajo la tierra
+// Campo con la tierra en corte: suelo en y = 0, cara del corte en z = CORTE. El personaje va en z = -.55.
+export function campo(o = {}) {
+  const CORTE = .32;
+  const C = escena({ fondo: '#a6d4f5', niebla: ['#cfe6ee', 9, 26], sol: '#ffeec8', solFuerza: 2.7, solDir: [-2.4, 4, 3.4], hemi: 1.0, cielo: '#d8ecff', suelo: '#9c7a4c', sombraTam: 2.3 }); const s = C.escena;
+  const cielo = new THREE.Mesh(new THREE.PlaneGeometry(60, 22), new THREE.ShaderMaterial({ depthWrite: false, vertexShader: 'varying vec2 v; void main(){ v = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
+    fragmentShader: 'varying vec2 v; void main(){ gl_FragColor = vec4(mix(vec3(.62,.83,.95), vec3(.16,.47,.80), smoothstep(.35,.85,v.y)), 1.); }' })); cielo.position.set(0, 3, -20); s.add(cielo);
+  const mN = new THREE.MeshBasicMaterial({ color: '#ffffff', fog: false, toneMapped: false }), nubes = [];
+  for (const [x, y, e] of [[-2.6, 6.1, 1], [2.4, 7.2, 1.2], [-2.7, 3.7, .6]]) { const n = new THREE.Group(); for (const [a, b, c2] of [[-.8, 0, .5], [-.2, .2, .7], [.5, .1, .6], [1, -.05, .4]]) { const e2 = esfera(c2, mN, 1, .75, .4); e2.position.set(a, b, 0); n.add(e2); } n.position.set(x, y, -18); n.scale.setScalar(e); s.add(n); nubes.push(n); }
+  for (const [x, z, R, c2] of [[-5, -15, 5, '#7fb36a'], [4.5, -16, 6, '#74a964'], [0, -12, 4, '#8fc06f']]) { const c3 = esfera(R, mat(c2, { rough: 1 }), 1.5, .42, .6); c3.position.set(x, -.2, z); s.add(c3); }
+  const tT = tex.tierra('#7d5232', 4); tT.repeat.set(5, 5);
+  const suelo = new THREE.Mesh(new THREE.PlaneGeometry(16, 14), mat('#ffffff', { rough: 1, map: tT })); suelo.rotation.x = -Math.PI / 2; suelo.position.set(0, 0, CORTE - 7); suelo.receiveShadow = true; s.add(suelo);
+  // surcos con milpitas al fondo
+  const geoS = new THREE.CapsuleGeometry(.16, 14, 6, 14), mS = mat('#8a5b38', { rough: 1 }), mV = mat('#5fa83f', { rough: .7 });
+  const hojas = new THREE.InstancedMesh(new THREE.SphereGeometry(.12, 10, 8), mV, 9 * 26 * 3), M4 = new THREE.Matrix4(), Q = new THREE.Quaternion(), r = azar(21); let k = 0;
+  for (let i = 0; i < 9; i++) { const z = -1.7 - i * .75; const b = new THREE.Mesh(geoS, mS); b.rotation.z = Math.PI / 2; b.position.set(0, -.03, z); b.receiveShadow = true; s.add(b);
+    for (let j = 0; j < 26; j++) for (let h = 0; h < 3; h++) { Q.setFromEuler(new THREE.Euler(r() * .6, r() * 6, .7 - h * .7)); M4.compose(new THREE.Vector3(-5 + j * .4 + (r() - .5) * .08, .2 + r() * .07, z), Q, new THREE.Vector3(.35, 1.5 + r() * .5, .6)); hojas.setMatrixAt(k++, M4); } }
+  hojas.castShadow = true; s.add(hojas);
+  // corte: capa oscura arriba y tierra más clara abajo, con piedras
+  const t1 = tex.tierra('#5a371f', 9), t2 = tex.tierra('#805432', 12); t1.repeat.set(4, .5); t2.repeat.set(4, 1);
+  const c1 = new THREE.Mesh(new THREE.PlaneGeometry(8, .95), mat('#ffffff', { rough: 1, map: t1 })); c1.position.set(0, -.475, CORTE); c1.receiveShadow = true; s.add(c1);
+  const c2 = new THREE.Mesh(new THREE.PlaneGeometry(8, 2), mat('#ffffff', { rough: 1, map: t2 })); c2.position.set(0, -1.95, CORTE); c2.receiveShadow = true; s.add(c2);
+  for (let i = 0; i < 60; i++) { const e = esfera(.035 + r() * .03, mS, 1.3, .7, 1); e.position.set(-2.4 + i * .082, 0, CORTE - .02); e.receiveShadow = true; s.add(e); }
+  for (let i = 0; i < 26; i++) { const e = esfera(.02 + r() * .05, mat(['#a08a74', '#8a7460', '#b9a48c'][i % 3], { rough: .9 }), 1.3, .8, .5); e.position.set((r() - .5) * 2.6, -.3 - r() * 1.5, CORTE); e.rotation.z = r() * 3; e.receiveShadow = true; s.add(e); }
+  return { escena: s, sol: C.sol, hemi: C.hemi, CORTE, nubes };
+}
+
+function hojaPlanta(m, largo = .16, ancho = .5) { const g = new THREE.Group(); const h = esfera(largo / 2, m, ancho, 1, .14); h.position.y = largo / 2; g.add(h); return g; }
+
+// Jitomatera. actualizar(crece 0..1, mal 0..1): mal = amarilla, marchita y sin frutos
+export function jitomatera(o = {}) {
+  const g = new THREE.Group(), r = azar(o.semilla ?? 2), H = o.alto ?? .62;
+  const mT = mat('#5f9a3c'), mH = mat('#3f9438', { rough: .6 }), mF = brillo('#e2321f', { rough: .22 }), mC = mat('#3f8a2e');
+  g.add(tuboCurvo([0, .3, .65, 1].map((k, i) => new THREE.Vector3((i % 2 ? .02 : -.012), k * H, 0)), k => .021 * (1 - k * .55), 20, 10, mT));
+  const ramas = [], frutos = [];
+  for (let i = 0; i < 8; i++) {
+    const ra = new THREE.Group(); ra.position.y = H * (.24 + i * .095); ra.rotation.y = i * 2.4 + .4; g.add(ra); const b = new THREE.Group(); ra.add(b); const L = .2 - i * .011;
+    const ta = capsula(.007, L, mT); ta.position.y = L / 2; b.add(ta);
+    for (const [y, z, l] of [[.4, 1.05, .11], [.4, -1.05, .11], [.75, .85, .13], [.75, -.85, .13], [1, 0, .16]]) { const h = hojaPlanta(mH, l, .55); h.position.y = L * y; h.rotation.z = z; b.add(h); }
+    ramas.push({ b, base: .95 + r() * .25 - i * .06 });
+  }
+  for (const [x, y, z, e] of [[.09, .33, .1, 1], [-.1, .43, .09, .9], [.05, .55, .1, .8], [-.05, .25, .11, 1], [.12, .47, .07, .85]]) { const f = new THREE.Group(); f.position.set(x, y * H / .62, z); f.add(esfera(.047 * e, mF, 1, .9, 1)); for (let j = 0; j < 5; j++) { const c = esfera(.018, mC, .35, .2, 1.1); c.position.set(Math.sin(j * 1.257) * .016, .041 * e, Math.cos(j * 1.257) * .016); c.rotation.y = j * 1.257; f.add(c); } g.add(f); frutos.push(f); }
+  sombra(g); const V1 = new THREE.Color('#3f9438'), V2 = new THREE.Color('#d9b22e'), T1 = new THREE.Color('#5f9a3c'), T2 = new THREE.Color('#a58a3a');
+  return { grupo: g, actualizar(crece = 1, mal = 0, t = 0) { const k = clamp(crece); g.visible = k > .01; g.scale.setScalar(Math.max(.01, k) * (1 - .12 * mal));
+    mH.color.copy(V1).lerp(V2, mal); mT.color.copy(T1).lerp(T2, mal);
+    ramas.forEach((q, i) => { q.b.rotation.x = q.base + mal * (1.05 - i * .03) + Math.sin(t * 1.6 + i) * .025; });
+    frutos.forEach((f, i) => f.scale.setScalar(Math.max(.01, rebote(tramo(k, .6 + i * .05, .8 + i * .05)) * (1 - mal)))); } };
+}
+
+// Flor de cempasúchil: pompón de pétalos en capas
+export function florCempasuchil(R = .085, semilla = 3) {
+  const g = new THREE.Group(), r = azar(semilla), N = 130; g.add(esfera(R * .72, mat('#d04c00', { rough: .8 }), 1, .8, 1));
+  const inst = new THREE.InstancedMesh(new THREE.SphereGeometry(1, 10, 7), mat('#ffffff', { rough: .65 }), N), m = new THREE.Matrix4(), q = new THREE.Quaternion(), c = new THREE.Color();
+  for (let i = 0; i < N; i++) { const y = 1 - i / N * 1.35, a = i * 2.39996, rr = Math.sqrt(Math.max(0, 1 - y * y)); const n = new THREE.Vector3(Math.cos(a) * rr, y, Math.sin(a) * rr);
+    q.setFromUnitVectors(new THREE.Vector3(0, 0, 1), n); q.multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1, 0, 0), .55 + r() * .4));
+    m.compose(n.clone().multiplyScalar(R * .8).multiply(new THREE.Vector3(1.05, .82, 1.05)), q, new THREE.Vector3(R * .3, R * .1, R * .3)); inst.setMatrixAt(i, m); inst.setColorAt(i, c.set(['#ff6a00', '#ff7d05', '#f05a00', '#ff9010'][Math.floor(r() * 4)])); }
+  inst.castShadow = true; g.add(inst); return g;
+}
+
+// Mata de cempasúchil con varias flores. actualizar(crece 0..1, t)
+export function cempasuchil(o = {}) {
+  const g = new THREE.Group(), r = azar(o.semilla ?? 5), H = o.alto ?? .5, mT = mat('#4c8f3a'), mH = mat('#3a8a3e', { rough: .65 }), flores = [];
+  const tallos = o.tallos ?? [[0, 1, 0], [-.13, .8, .05], [.13, .84, .04], [.03, .66, .13]];
+  for (const [x, h, z] of tallos) {
+    g.add(tuboCurvo([new THREE.Vector3(0, 0, 0), new THREE.Vector3(x * .35, H * h * .4, z * .4), new THREE.Vector3(x, H * h, z)], k => .015 * (1 - k * .3), 16, 8, mT));
+    for (let i = 0; i < 6; i++) { const k = .2 + i * .115, ra = new THREE.Group(); ra.position.set(x * k, H * h * k, z * k); ra.rotation.set(0, i * 2.4 + r(), 0); const b = new THREE.Group(); b.rotation.x = 1.0; ra.add(b); g.add(ra);
+      for (let j = 0; j < 4; j++) for (const sg of [-1, 1]) { const ho = hojaPlanta(mH, .055, .32); ho.position.y = .02 + j * .024; ho.rotation.z = sg * .9; b.add(ho); } const pu = hojaPlanta(mH, .06, .32); pu.position.y = .11; b.add(pu); }
+    const f = florCempasuchil(.092 * (.85 + r() * .25), 3 + flores.length); f.position.set(x, H * h + .02, z); f.rotation.set(.45, 0, -x * 1.2); g.add(f); flores.push(f);
+  }
+  sombra(g);
+  return { grupo: g, flores, actualizar(crece = 1, t = 0) { const k = clamp(crece, 0, 1.3); g.visible = k > .01; g.scale.setScalar(Math.max(.01, k)); g.rotation.z = Math.sin(t * 1.4 + (o.semilla ?? 5)) * .02;
+    flores.forEach((f, i) => f.scale.setScalar(Math.max(.01, rebote(tramo(k, .55 + i * .08, .8 + i * .08))))); } };
+}
+
+// Raíces en un plano (cara del corte). actualizar(k 0..1) las hace crecer. ramas: curvas, para poner cosas encima
+export function raices(o = {}) {
+  const g = new THREE.Group(), r = azar(o.semilla ?? 8), L = o.largo ?? .75, G = o.grueso ?? .024, m = o.material ?? mat(o.color ?? '#e0c39a', { rough: .7 }), ramas = [];
+  const hacer = (p, a, l, gr, ini, nivel) => {
+    const pts = [p.clone()]; let q = p.clone(), an = a; for (let i = 0; i < 6; i++) { an += (r() - .5) * .5; an = lerp(an, a, .3); q = q.clone().add(new THREE.Vector3(Math.sin(an) * l / 6, -Math.cos(an) * l / 6, 0)); pts.push(q); }
+    const curva = new THREE.CatmullRomCurve3(pts), malla = tuboCurvo(pts, k => gr * (1 - k * .8), 30, 10, m); malla.castShadow = true; g.add(malla); const total = malla.geometry.index.count; ramas.push({ curva, malla, total, ini, dur: .45, gr, nivel });
+    if (nivel < 2) for (let i = 0, n = nivel === 0 ? (o.n ?? 8) : 3; i < n; i++) { const k = .1 + (i + r() * .5) / n * .82; hacer(curva.getPointAt(k), a + (i % 2 ? 1 : -1) * (.75 + r() * .45), l * (nivel === 0 ? .62 - k * .25 : .42), gr * (1 - k * .8) * .62, ini + k * .4, nivel + 1); }
+  };
+  hacer(new THREE.Vector3(0, .02, 0), 0, L, G, 0, 0);
+  return { grupo: g, ramas, material: m, actualizar(k = 1) { for (const q of ramas) { const f = clamp((k * 1.3 - q.ini) / q.dur); q.malla.visible = f > .02; q.malla.geometry.setDrawRange(0, Math.floor(q.total * f / 60) * 60); } } };
+}
+
+// Gusanito (nematodo) de caricatura; largo ≈ 1. actualizar(t, {x, y, z, giro, muerto 0..1, entra 0..1: cuánto cuerpo ya se metió en la raíz})
+export function gusano(o = {}) {
+  const g = new THREE.Group(), n = 26, v = [], vivo = new THREE.Color(o.color ?? '#f3b9a8'), gris = new THREE.Color('#8f8a80'), m = brillo(vivo, { rough: .3 }), fase = o.fase ?? 0;
+  for (let i = 0; i < n; i++) { const k = i / (n - 1), e = esfera(.085 * (k < .12 ? .8 + k * 1.6 : 1 - Math.pow((k - .12) / .88, 2.2) * .8), m); e.castShadow = true; g.add(e); v.push(e); }
+  const cara = new THREE.Group(); g.add(cara); const ojos = [], cruces = []; const mB = brillo('#ffffff'), mN2 = brillo('#1a1210');
+  for (const s of [-1, 1]) { const oj = new THREE.Group(); oj.position.set(.012, s * .036, .068); oj.add(esfera(.034, mB, 1, 1, .6)); const p = esfera(.017, mN2); p.position.set(.012, 0, .018); oj.add(p); const ce = capsula(.007, .045, mN2); ce.position.set(-.004, s * .006, .03); cara.add(oj); ojos.push(oj);
+    const x = new THREE.Group(); x.position.set(.012, s * .036, .088); for (const a of [.8, -.8]) { const c = capsula(.007, .045, mN2); c.rotation.z = a; x.add(c); } cara.add(x); cruces.push(x); }
+  return { grupo: g, actualizar(t, p) { const mu = p.muerto ?? 0; g.position.set(p.x, p.y, p.z ?? 0); g.rotation.z = p.giro ?? 0; m.color.copy(vivo).lerp(gris, mu); const am = lerp(.075, .02, mu);
+    v.forEach((e, i) => { const k = i / (n - 1); const y = Math.sin(t * 9 * (1 - mu) + fase - k * 7) * am * (.35 + k); e.position.set(-k * .95, y, 0); e.visible = k >= (p.entra ?? 0); }); cara.position.set(v[0].position.x, v[0].position.y, 0); cara.visible = !(p.entra > 0);
+    ojos.forEach(e => { e.visible = mu < .5; }); cruces.forEach(e => { e.visible = mu >= .5; }); } };
 }
 
 export { THREE };
