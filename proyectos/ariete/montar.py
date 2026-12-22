@@ -91,12 +91,12 @@ def linea(d, y, tx, fu, c): d.text((W/2+3, y+5), tx, font=fu, fill=(0, 0, 0, 150
 memo = {}
 def capa(ti, su):
     if (ti, su) not in memo:
-        im = Image.new('RGBA', (W, H)); d = ImageDraw.Draw(im); a, b = TIT[ti]; linea(d, 200, a, f(700, 70), 'white'); linea(d, 285, b, f(800, 84), (120, 235, 90))
+        im = Image.new('RGBA', (W, H)); d = ImageDraw.Draw(im); a, b = TIT[ti]; linea(d, 138, a, f(700, 60), 'white'); linea(d, 212, b, f(800, 74), (120, 235, 90))
         if su: linea(d, 1540, su, f(600, 62), 'white')
         memo.clear(); memo[ti, su] = im
     return memo[ti, su]
 sal = 'salida/'+('ariete_borrador.mp4' if BORR else 'ariete_completo.mp4')
-p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', 'salida/mezcla.wav', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=7', '-ar', '44100', '-c:v', 'libx264', '-crf', '18', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', sal], stdin=subprocess.PIPE)
+p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', 'salida/mezcla.wav', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=7', '-ar', '44100', '-c:v', 'libx264', '-crf', '21', '-maxrate', '9M', '-bufsize', '18M', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', sal], stdin=subprocess.PIPE)
 for i in NF:
     for j in range(NF[i]):
         r = f'salida/e{i}/{j:04d}.png'
