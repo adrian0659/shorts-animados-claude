@@ -7,7 +7,7 @@ ventana, cuadro por cuadro, sincronizado con la voz. No usa IA de video.
 
 Ejemplo completo: [video de la manzana y los plátanos](../ejemplos/video-dato-manzana.mp4) ·
 [hoja de fotos](../ejemplos/dato-manzana-hoja.jpg) · código en `ejemplos/manzana/`.
-Segundo ejemplo: el huevo que flota, código en `ejemplos/huevo/`.
+Segundo ejemplo: [el huevo que flota](../ejemplos/video-dato-huevo.mp4) · [hoja](../ejemplos/dato-huevo-hoja.jpg) · código en `ejemplos/huevo/`.
 
 ## El formato (medido de un reel viral de datos de 28 s)
 - **Duración:** 25–35 s. **Voz** de un solo narrador, cálida, a ~3 palabras por segundo, sin música encima.
