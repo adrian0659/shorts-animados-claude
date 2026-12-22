@@ -6,3 +6,4 @@ proyectos/*/*.palabras.json
 proyectos/*/todas/
 proyectos/*/paginas*/
 __pycache__/
+proyectos/ariete/audio/final/*.wav

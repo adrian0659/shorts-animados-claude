@@ -5,15 +5,16 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 AQUI = os.path.dirname(os.path.abspath(__file__)); os.chdir(AQUI); FU = sys.argv[1]; BORR = '--borrador' in sys.argv; W, H, FPS, SR = 1080, 1920, 24, 44100
 TIT = [('SUBE AGUA', 'SIN LUZ NI GASOLINA'), ('EL TRUCO ES', 'UNA BOLSA DE AIRE')]
 def leer(i):
-    w = wave.open(f'audio/guia{i}.wav'); r = w.getframerate(); x = np.frombuffer(w.readframes(10**9), np.int16).astype(float)/32768; return x, r
+    w = wave.open(f'audio/guia{i}.wav' if isinstance(i, int) else f'audio/{i}.wav'); r = w.getframerate(); x = np.frombuffer(w.readframes(10**9), np.int16).astype(float)/32768; return x, r
 VO = {i: leer(i) for i in range(1, 9)}
 NF = {i: round((len(VO[i][0])/VO[i][1]+(.45 if i == 8 else .06))*FPS) for i in VO}; INI = {}; k = 0
 for i in NF: INI[i] = k/FPS; k += NF[i]
-TOTAL = k/FPS; print('duracion', round(TOTAL, 2), 's,', k, 'cuadros')
+TOTAL = k/FPS; FIN = os.path.exists('audio/final/8.wav')     # con voz definitiva (ajustar_voz.py) los tiempos de imagen no cambian
+print('duracion', round(TOTAL, 2), 's,', k, 'cuadros')
 
 # ---------- subtitulos ----------
 g = open('guion.md').read().split('## Voz')[1].split('## Escenas')[0]; FR = [re.sub(r'^\d+\. ', '', l) for l in g.strip().splitlines() if re.match(r'\d+\. ', l)]
-PAL = json.load(open('audio/palabras.json')); norm = lambda s: re.sub(r'\W', '', s.lower()); SUB = []
+PAL = json.load(open('audio/final/palabras.json' if FIN else 'audio/palabras.json')); norm = lambda s: re.sub(r'\W', '', s.lower()); SUB = []
 for i, fr in enumerate(FR, 1):
     p = fr.split(); w = PAL[str(i)]; D = NF[i]/FPS; ini = [None]*len(p)
     for a, b, n in difflib.SequenceMatcher(None, [norm(x) for x in p], [norm(x[0]) for x in w], autojunk=False).get_matching_blocks():
@@ -45,6 +46,7 @@ def pon(d, s, t, v=1.):
     if a < 0: s = s[-a:]; a = 0
     m = min(len(s), len(d)-a)
     if m > 0: d[a:a+m] += v*s[:m]
+if FIN: VO = {i: leer(f'final/{i}') for i in VO}
 for i, (x, r) in VO.items(): pon(voz, np.interp(np.arange(0, len(x)/r, 1/SR), np.arange(len(x))/r, x), INI[i])
 def filtro(x, lo, hi):   # pasabanda por FFT
     F = np.fft.rfft(x); f = np.fft.rfftfreq(len(x), 1/SR); return np.fft.irfft(F*np.clip((f/lo)**2, 0, 1)*(1/(1+(f/hi)**4)), len(x))
@@ -79,7 +81,7 @@ while q*be < TOTAL-1.2:
     q += 1
 fin = np.clip((TOTAL-T)/1.2, 0, 1); voz *= .16/np.sqrt((voz[np.abs(voz) > .02]**2).mean())
 env = np.convolve(np.abs(voz), np.ones(4410)/4410, 'same'); baja = 1-.45*np.clip(env/.06, 0, 1); mus *= .030/np.sqrt((mus**2).mean()+1e-9)
-mez = voz+(sfx*1.0+mus)*baja*fin; mez = np.tanh(mez*1.15)[:int(TOTAL*SR)]
+mez = voz+(sfx+(mus if '--musica' in sys.argv else 0))*baja*fin; mez = np.tanh(mez*1.15)[:int(TOTAL*SR)]
 os.makedirs('salida', exist_ok=True)
 with wave.open('salida/mezcla.wav', 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(mez, -1, 1)*32000).astype(np.int16).tobytes())
 for nm, x in (('voz', voz), ('efectos', sfx*baja), ('musica', mus*baja)): print(nm, 'dB', round(20*np.log10(np.sqrt((x**2).mean())+1e-9), 1))
