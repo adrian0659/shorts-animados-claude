@@ -14,7 +14,7 @@ def m_trans(nombre, c, alfa, luz=0.):
     return m
 M['burbuja'] = m_trans('burbuja', (.80, .95, .62), .62, .35); M['gas'] = m_trans('gas', (.72, .95, .50), .30, .35); M['jabon'] = m_trans('jabon', (.80, .92, 1.), .35, .15); M['humo'] = m_trans('humo', (.86, .90, .84), .30, .25)
 def llama_m(n, c, f): m, e = m_luz(n, c); e.inputs[1].default_value = f; return m
-M['azul'] = llama_m('azul', (.05, .22, 1.), 3.2); M['azul2'] = llama_m('azul2', (.35, .75, 1.), 4.); M['fuego'] = llama_m('fuego', (1., .25, .02), 3.5); M['fuego2'] = llama_m('fuego2', (1., .70, .12), 5.)
+M['azul'] = llama_m('azul', (.01, .10, .95), 1.0); M['azul2'] = llama_m('azul2', (.12, .50, 1.), 1.1); M['fuego'] = llama_m('fuego', (1., .16, .005), 1.0); M['fuego2'] = llama_m('fuego2', (1., .52, .03), 1.15)
 
 def cl(t, *ks):
     T_ = np.array([k[0] for k in ks], float); Y_ = np.array([np.atleast_1d(k[1]) for k in ks], float); i = int(np.clip(np.searchsorted(T_, t, 'right')-1, 0, len(T_)-2)); h = T_[i+1]-T_[i]; u = float(np.clip((t-T_[i])/h, 0, 1))
@@ -174,7 +174,7 @@ class Cocina:
     HM = .80      # alto del meson
     def __init__(s, solo_estufa=False):
         h = s.HM; caja((0, 1.0, -.05), (6, 4.4, .1), M['piso'], bis=.02)
-        for c, t in (((-1.75, 1.75, 1.4), (3.1, .12, 2.9)), ((2.35, 1.75, 1.4), (2.6, .12, 2.9)), ((.42, 1.75, .55), (1.3, .12, 1.1)), ((.42, 1.75, 2.55), (1.3, .12, .7))): caja(c, t, M['muro'], bis=.02)
+        for c, t in (((-1.75, 1.75, 1.4), (3.1, .12, 2.9)), ((2.35, 1.75, 1.4), (2.6, .12, 2.9)), ((.42, 1.752, .55), (1.27, .11, 1.1)), ((.42, 1.752, 2.55), (1.27, .11, .7))): caja(c, t, M['muro'], bis=.02)
         for c, t in (((.42, 1.70, 1.09), (1.10, .16, .06)), ((.42, 1.70, 2.21), (1.10, .14, .06)), ((-.16, 1.70, 1.65), (.06, .14, 1.10)), ((1.00, 1.70, 1.65), (.06, .14, 1.10))): caja(c, t, M['blanco'], bis=.1)
         s.hojas = [caja((0, 0, 0), (.55, .04, 1.06), M['madera'], bis=.1) for _ in (0, 1)]; s.lis = [caja((0, 0, 0), (.45, .05, .05), M['amarillo']) for _ in range(4)]
         caja((-1.05, 1.62, 1.72), (.95, .20, .05), M['madera'])
