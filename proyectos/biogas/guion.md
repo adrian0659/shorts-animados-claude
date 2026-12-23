@@ -1,10 +1,11 @@
 # Biogás: gas para cocinar con estiércol de vaca
 
-Título 1: GAS PARA COCINAR / CON ESTIÉRCOL DE VACA
+Título del gancho (escena 1): NO LO BOTES / ESTO ES GAS
+Título 1 (escenas 2 a 5): GAS PARA COCINAR / CON ESTIÉRCOL DE VACA
 Título 2 (desde la escena 6): LA TAPA TE DICE / CUÁNTO GAS QUEDA
 
 ## Voz
-1. Cuando echas el estiércol de tus vacas en este tanque, el gas levanta la tapa sola, y con eso cocinas sin comprar cilindro.
+1. Lo que acaba de soltar esta vaca prende tu estufa. Y no es broma: échalo en este tanque, el gas levanta la tapa sola, y cocinas sin comprar cilindro.
 2. Recoge el estiércol fresco, sin piedras ni tierra. Con unos veinticinco kilos al día, tienes más o menos dos horas de estufa.
 3. Mézclalo con la misma cantidad de agua, bate hasta que no queden grumos y échalo por este tubo, que llega hasta el fondo.
 4. Allá abajo no hay aire. Unas bacterias se comen la mezcla y sueltan burbujas de gas, que suben, quedan atrapadas y empujan la tapa.
@@ -16,7 +17,7 @@ Título 2 (desde la escena 6): LA TAPA TE DICE / CUÁNTO GAS QUEDA
 ## Escenas
 | # | Qué se ve | Quién aparece |
 |---|---|---|
-| 1 | La tapa sube sola y se enciende la estufa | Señora cocinando, vaca al fondo |
+| 1 | Vaca de cerca mirando a cámara, cae la plasta (¡plop!), ella se hace la loca; corte rápido a la llama azul; la tapa del tanque sube de golpe | Vaca, señora cocinando |
 | 2 | Recoge con la pala; aparece la marca de 25 kilos | Campesino y vaca |
 | 3 | Dos baldes iguales, bate y vierte por el tubo | Campesino, gallina curiosa |
 | 4 | Tanque cortado por la mitad: burbujas que suben y levantan la tapa | Bacterias de caricatura |
