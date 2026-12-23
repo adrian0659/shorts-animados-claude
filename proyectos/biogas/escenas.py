@@ -57,7 +57,7 @@ elif E in ('a2', 'a4', 'g2', 'h1'):
     k = Cocina(); s = Persona(M, 'senora') if E != 'a2' else None; X = equis()
     c = Campo(4.5, hx=6); c.adornos(500, 30, 40, None)
     if E == 'a2':
-        ch = bolita('chispa', .02, M['fuego2'], 3)
+        ch = bolita('chispa', .006, M['fuego2'], 3)
         def estado(t):
             f = sv(t, .20, .42); k.pon(t, (f*(1+.5*parp(t, .40)), sv(t, .62, .82)), 1, 1, False); ch.hide_render = not .10 < t < .26; ch.location = (-.20, -.06, k.HM+.14); ch.scale = (1+math.sin(t*90)*.5,)*3; a = .66-.10*t/D; camara(-.17, 0, k.HM+.15, a, -8+4*t/D, 16, 2.4)
     elif E == 'a4':
@@ -76,8 +76,8 @@ elif E in ('a2', 'a4', 'g2', 'h1'):
     else:
         def estado(t):
             ab = sv(t, .30, .80); f = sv(t, 1.15, 1.40); g = sv(t, 1.55, 1.80); k.pon(t, (g*(1+.4*parp(t, 1.7)), f*(1+.5*parp(t, 1.3))), 1, ab, False)
-            an = math.pi/2*(1-ab)-.1; ll = Vector((.73+.05*math.cos(an), .16+.05*math.sin(an), k.HM+.135)); su = sv(t, 1.0, 1.6); m = ll.lerp(Vector((.74, .42, 1.02)), su); ap = Vector((-.06, .37, .845))
-            actuar(s, .24, .66, 0, .05, 1, 1, (0, 0, 0), (.16-.12*su, 0, .1*(1-su)), (.12, 0, .30*(1-su)-.08*su), [(m, (0, .3, 1)), (ap, (0, 1, .1))], mira=(.12*(1-su), -.35), cierra=parp(t, .95, 2.5), cejas=.9*f, sonrie=.35+.65*f)
+            an = math.pi/2*(1-ab)-.1; ll = Vector((.73+.05*math.cos(an), .16+.05*math.sin(an), k.HM+.135)); su = sv(t, 1.0, 1.6); m = ll.lerp(Vector((.60, .37, .845)), su); ap = Vector((-.06, .37, .845))
+            actuar(s, .24, .66, 0, .05, 1, 1, (0, 0, 0), (.16-.12*su, 0, .1*(1-su)), (.12, 0, .30*(1-su)-.08*su), [(m, Vector((0, .3, 1)).lerp(Vector((0, 1, .1)), su)), (ap, (0, 1, .1))], mira=(.12*(1-su), -.35), cierra=parp(t, .95, 2.5), cejas=.9*f, sonrie=.35+.65*f)
             ce = sv(t, 1.5, 3.4); camara(.20-.12*ce, .1, 1.16-.06*ce, 2.15-.75*ce, -4+6*ce, 7+4*ce, 2.8)
 elif E in ('a3', 'c1', 'c2', 'c3', 'd'):
     c, tq, PT = corte(); quita_frente(); caj = Mezcla(); flu = Tubo('flujo', M['mezcla']); bu = Burbujas(46 if E == 'd' else 26, 3, [(x, z) for x, z in ((-.40, -1.10), (-.16, -1.20), (.10, -1.04), (.36, -1.18), (.42, -.88), (-.30, -.80), (.02, -.72))] if E == 'd' else None); camp = Campesino(M) if E != 'd' else None
