@@ -1,4 +1,4 @@
-# Desgranador de maíz con un tubo (tutorial) — BORRADOR, sin aprobar
+# Desgranador de maíz con un tubo (tutorial) — guion aprobado, voz lista
 
 Título del gancho (escena 1): DESGRANA MAÍZ / CON UN TUBO
 Título 1 (escenas 2 a 7): HAZ TU DESGRANADOR / CON TUBO Y TORNILLOS
