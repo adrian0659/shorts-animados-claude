@@ -177,13 +177,13 @@ class Campesino:
     def tronco(s, cadera, giro, torso):
         G = Matrix.Rotation(giro, 3, 'Z'); c = Matrix.Translation(cadera) @ (G @ eu(torso[0]*.35, torso[1]*.35, torso[2]*.15)).to_4x4() @ Matrix.Translation((0, 0, -.74))
         return c, c @ en_eje((0, 0, .86), eu(torso[0]*.65, torso[1]*.65, torso[2]*.85))
-    def posar(s, cadera, giro, torso, cabeza, pies, manos, mira=(0, 0), cierra=0., cejas=0., sonrie=0., raiz=None, cabezon=1.):
+    def posar(s, cadera, giro, torso, cabeza, pies, manos, mira=(0, 0), cierra=0., cejas=0., sonrie=0., raiz=None, cabezon=1., sentado=False, punta=(0, 0)):
         """cadera: posicion; giro: hacia donde mira; torso y cabeza: (agacha, ladea, gira); pies: [D, I] en el mundo; manos: [(punto, eje del mango)] D, I"""
         G = Matrix.Rotation(giro, 3, 'Z'); H = {}; H['cadera'] = Matrix.Translation(cadera) @ (G @ eu(torso[0]*.35, torso[1]*.35, torso[2]*.15)).to_4x4() @ Matrix.Translation((0, 0, -.74))
         H['pecho'] = H['cadera'] @ en_eje((0, 0, .86), eu(torso[0]*.65, torso[1]*.65, torso[2]*.85)); H['cabeza'] = H['pecho'] @ en_eje(s.CZ, eu(*cabeza)) @ Matrix.Translation(s.CZ) @ Matrix.Scale(cabezon, 4) @ Matrix.Translation(-Vector(s.CZ)); RZ = raiz or Matrix(); F = G @ Vector((0, -1, 0))
         for x, l, pie, (mano, eje) in ((1, 'D', pies[0], manos[0]), (-1, 'I', pies[1], manos[1])):
-            e = lambda p: Vector((p[0]*x, p[1], p[2])); a = H['cadera'] @ e(s.P1); tob = Vector(pie)+Vector((0, 0, .085)); r, tob = ik(a, tob, (s.R1-s.P1).dot(s.R1-s.P1)**.5, np.linalg.norm(s.T1-s.R1), F+G @ Vector((x*.35, 0, 0))); n0 = Vector((0, -1, 0)); nf = F
-            H['muslo'+l] = lleva(e(s.P1), e(s.R1)-e(s.P1), n0, a, r-a, nf); H['pierna'+l] = lleva(e(s.R1), e(s.T1)-e(s.R1), n0, r, tob-r, nf); H['pie'+l] = Matrix.Translation(tob) @ (G @ eu(0, 0, x*.35)).to_4x4() @ Matrix.Translation(-e(s.T1))
+            e = lambda p: Vector((p[0]*x, p[1], p[2])); a = H['cadera'] @ e(s.P1); tob = Vector(pie)+Vector((0, 0, .085)); r, tob = ik(a, tob, (s.R1-s.P1).dot(s.R1-s.P1)**.5, np.linalg.norm(s.T1-s.R1), F+G @ Vector((x*(.10 if sentado else .35), 0, 0))+Vector((0, 0, .6 if sentado else 0))); n0 = Vector((0, -1, 0)); nv = lambda v: v.cross(G @ Vector((1, 0, 0))) if sentado else F      # sentado: el muslo puede quedar horizontal
+            H['muslo'+l] = lleva(e(s.P1), e(s.R1)-e(s.P1), n0, a, r-a, nv(r-a)); H['pierna'+l] = lleva(e(s.R1), e(s.T1)-e(s.R1), n0, r, tob-r, nv(tob-r)); H['pie'+l] = Matrix.Translation(tob) @ (G @ eu(punta[0 if x > 0 else 1], 0, x*(.08 if sentado else .35))).to_4x4() @ Matrix.Translation(-e(s.T1))
             a = H['pecho'] @ e(s.H1); mano = Vector(mano); eje = Vector(eje).normalized(); zh = eje if eje.z > 0 else -eje; orto = lambda f: (f-zh*f.dot(zh)).normalized(); xh = orto(mano-a)
             polo = H['pecho'].to_3x3() @ Vector((1.25, .25, -.40) if x > 0 else (-.75, .55, -.55))
             for _ in range(8): c, mu = ik(a, mano-xh*s.MU, s.HO, s.CO, polo); xh = (xh+orto(mu-c)).normalized()
