@@ -42,3 +42,9 @@ Sentido común, sin fuente: largo de una cuarta, guantes, lijar bordes, ajustar 
 - Usa guantes y gafas al cortar y taladrar. No metas los dedos en el tubo.
 - Los niños, solo con un adulto.
 - No lo uses para la semilla: quiebra algunos granos.
+
+## Pendiente para las tomas (visto en la prueba del tubo)
+- Subir el encuadre: el puño toca el título al comienzo.
+- Granos del monton que atraviesan la pared del balde: radio mas chico.
+- Al recostarse, el olote roza los dedos: que caiga hacia el otro lado.
+- El último segundo queda quieto: meter otra mazorca.
