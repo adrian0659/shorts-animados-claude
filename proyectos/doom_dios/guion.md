@@ -14,7 +14,7 @@ Vertical 9:16, ~55 s + clip. Voz: «Cómics» (ElevenLabs). BORRADOR — falta a
 | sw3_022 | Lo construyó con los restos de los mundos muertos… y nadie recuerda que existieron otros. |
 | sw2_020 | Gobierna desde su trono, Yggdrasil, el árbol del mundo, con un ejército de Thors a su servicio. |
 | sw2_028 | Y quien lo traiciona paga caro: a un acusado le «decomisó» los ojos, la lengua, las manos y los pies. |
-| sw2_028 | Lo más perturbador: Sue Storm, la esposa de Reed Richards… ahora es su reina. |
+| sw2_028 | Lo más perturbador: Sue Storm, la esposa de Reed Richards… ahora es su esposa. |
 | sw3_014 | Cuando Johnny Storm se rebeló, Doom lo convirtió… en el sol. |
 | sw3_016 | Pero aun siendo dios, confiesa: «Todo este poder… y aun así no puedo curar mi rostro». |
 | sw3_023 | Ocho años después, Doctor Strange se lo revela a los últimos héroes: «Es Doom, Reed. Víctor nos salvó a todos». |
