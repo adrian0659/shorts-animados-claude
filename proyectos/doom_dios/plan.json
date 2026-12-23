@@ -1,0 +1,251 @@
+{
+ "salida": "salida/doom_dios.mp4",
+ "voz": "voz.mp3",
+ "encuadre": "completo",
+ "tomas": [
+  {
+   "texto": "¿Sabías que en los cómics, Doctor Doom se convirtió en Dios… y creó su propio planeta?",
+   "img": "paginas/sw2_020.jpg",
+   "caja_rel": [
+    0.42,
+    0.43,
+    0.99,
+    0.77
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Todo empezó en Secret Wars. Los universos comenzaron a chocar entre sí… y los héroes no pudieron detenerlo.",
+   "img": "paginas/sw1_035.jpg",
+   "caja_rel": [
+    0,
+    0.4,
+    1,
+    0.6
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "El último choque destruyó todo lo que existía.",
+   "img": "paginas/sw1_035.jpg",
+   "caja_rel": [
+    0,
+    0.6,
+    1,
+    0.8
+   ],
+   "mov": "pan_der",
+   "impacto": true
+  },
+  {
+   "texto": "No quedó nada. Pero en ese último instante, Doom, junto al Doctor Strange, salvó lo que pudo.",
+   "vinetas": [
+    {
+     "img": "paginas/sw2_010.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.25
+     ],
+     "mov": "quieto"
+    },
+    {
+     "img": "paginas/sw3_004.jpg",
+     "caja_rel": [
+      0.02,
+      0.24,
+      0.98,
+      0.5
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Con los restos de los mundos muertos creó uno nuevo: Battleworld.",
+   "img": "paginas/sw2_047.jpg",
+   "caja_rel": [
+    0.18,
+    0.1,
+    1,
+    1
+   ],
+   "mov": "zoom_out",
+   "impacto": true
+  },
+  {
+   "texto": "En ese mundo lo cuentan así: «El dios Doom… creó la luz». Hasta el cielo lo hizo con sus propias manos.",
+   "vinetas": [
+    {
+     "img": "paginas/sw2_010.jpg",
+     "caja_rel": [
+      0,
+      0.5,
+      1,
+      0.75
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/sw2_010.jpg",
+     "caja_rel": [
+      0,
+      0.75,
+      1,
+      1
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Y reescribió la historia: nadie recuerda que existieron otros mundos… solo este.",
+   "img": "paginas/sw3_022.jpg",
+   "caja_rel": [
+    0.63,
+    0.31,
+    0.97,
+    0.6
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Ahora gobierna desde Yggdrasil, el árbol del mundo, y un ejército de Thors ejecuta su justicia.",
+   "vinetas": [
+    {
+     "img": "paginas/sw2_020.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.43
+     ],
+     "mov": "pan_abajo"
+    },
+    {
+     "img": "paginas/sw2_020.jpg",
+     "caja_rel": [
+      0.02,
+      0.78,
+      0.99,
+      0.98
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Quien lo desafía paga caro: a un acusado le «decomisó» los ojos, la lengua, las manos y los pies.",
+   "img": "paginas/sw2_028.jpg",
+   "caja_rel": [
+    0.63,
+    0.29,
+    0.97,
+    0.57
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Sue Storm, la esposa de Reed Richards, ahora es su consorte real…",
+   "img": "paginas/sw2_028.jpg",
+   "caja_rel": [
+    0.02,
+    0.02,
+    0.98,
+    0.3
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "…y cuando Johnny Storm se rebeló, Doom lo convirtió en el sol.",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/sw3_014.jpg",
+     "caja_rel": [
+      0.02,
+      0.4,
+      0.49,
+      0.67
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/sw3_014.jpg",
+     "caja_rel": [
+      0.49,
+      0.4,
+      0.98,
+      0.67
+     ],
+     "mov": "zoom_out"
+    }
+   ]
+  },
+  {
+   "texto": "Pero hay un secreto: Strange le recuerda que él también pudo haber sido dios… y no quiso.",
+   "vinetas": [
+    {
+     "img": "paginas/sw3_004.jpg",
+     "caja_rel": [
+      0.51,
+      0.5,
+      0.98,
+      0.64
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/sw3_004.jpg",
+     "caja_rel": [
+      0,
+      0.65,
+      1,
+      1
+     ],
+     "mov": "zoom_out"
+    }
+   ]
+  },
+  {
+   "texto": "Y Doom, con todo ese poder, confiesa: «No puedo curar mi rostro».",
+   "vinetas": [
+    {
+     "img": "paginas/sw3_016.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.2
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/sw3_016.jpg",
+     "caja_rel": [
+      0,
+      0.6,
+      1,
+      1
+     ],
+     "mov": "zoom_in"
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "texto": "¿Crees que veremos al Dios Doom en Avengers: Secret Wars?",
+   "img": "paginas/sw2_020.jpg",
+   "caja_rel": [
+    0.42,
+    0.43,
+    0.99,
+    0.77
+   ],
+   "mov": "zoom_out"
+  }
+ ]
+}

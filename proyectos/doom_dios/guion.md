@@ -3,7 +3,7 @@
 Sin clip (el usuario decidió hacerlo solo con viñetas). Explica cómo Doom se vuelve dios en Secret Wars.
 Cómic: Secret Wars (2015) #1-3, Jonathan Hickman (guion), Esad Ribić (dibujo), Ive Svorcina (color). Edición en español.
 Fuente: marmota.me/comic/secret-wars-2015/secret-wars-N/ → `paginas/swN_NNN.jpg` (NNN = orden de la página en el capítulo, sin portadas variantes).
-Vertical 9:16, ~60 s. Voz: «Cómics» (ElevenLabs). BORRADOR — en revisión del usuario.
+Vertical 9:16, 78 s. Voz: «Cómics» (ElevenLabs, eleven_v4), flow_id `Gn4C4Kk4yXCMX0U918ex`, session_id `eZowfoeLHkQxdMKppf7i`, generation_id `xCMJOMAPvOCIXXPlgUzP` → `voz.mp3`. Aprobado por el usuario.
 
 | Pág. | Narración | Apoyo en el cómic |
 |---|---|---|
