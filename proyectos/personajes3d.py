@@ -165,9 +165,9 @@ class Campesino:
         s.boca = Pieza('boca', [C('cabeza', (-.045, -.172, 1.305), (0, -.188, 1.292), .009, .013), C('cabeza', (0, -.188, 1.292), (.045, -.172, 1.305), .013, .009)], M['oscuro'], .008, .004); s.piezas.append(s.boca)
         verde = tela('panuelo', (.06, .36, .05)); s.piezas.append(Pieza('panuelo', [S('pecho', (0, .0, 1.205), (.118, .115, .042)), S('pecho', (0, -.120, 1.150), (.058, .024, .062))], verde, .03, .007))
         paja = tela('paja', (.74, .54, .24), rug=.8); s.sombrero = torno('sombrero', [(.004, .205), (.05, .207), (.095, .198), (.125, .172), (.142, .120), (.176, .030), (.186, .008), (.23, .000), (.29, -.004), (.335, .002), (.342, .008), (.335, .013), (.29, .008), (.23, .012), (.190, .016)], paja, onda=.030)
-        s.cinta = torno('cinta', [(.1780, .002), (.1935, .004), (.1920, .028), (.1790, .066), (.1660, .068)], verde); T = Matrix.Translation((0, .012, 1.525)) @ eu(.10).to_4x4(); s.fijos = [(s.sombrero, 'cabeza', T), (s.cinta, 'cabeza', T)]
+        s.cinta = torno('cinta', [(.1780, .002), (.1935, .004), (.1920, .028), (.1790, .066), (.1660, .068)], verde); T = Matrix.Translation((0, .012, 1.534)) @ eu(.05).to_4x4(); s.fijos = [(s.sombrero, 'cabeza', T), (s.cinta, 'cabeza', T)]
         mo = dict(M, iris=liso('iris_c', (.13, .055, .02), .12, 1.), parpado=pi); s.ojos = [Ojo((x*.070, -.142, 1.455), .044, mo, x*.10, .60) for x in (-1, 1)]
-        s.cejas = [Pieza('ceja', [C('cabeza', (x*.040, -.182, 1.517), (x*.105, -.158, 1.520), .013, .009)], pelo, .01, .005) for x in (-1, 1)]
+        s.cejas = [Pieza('ceja', [C('cabeza', (x*.040, -.190, 1.503), (x*.105, -.166, 1.505), .011, .008)], pelo, .01, .005) for x in (-1, 1)]
         # mano cerrada: el mango pasa por el eje Z local, el antebrazo llega desde -X
         g = [S('m', (-.034, 0, 0), (.036, .034, .050)), C('m', (-.078, 0, 0), (-.045, 0, 0), .037, .036)]
         for k in range(4):
@@ -193,5 +193,5 @@ class Campesino:
         for p in s.piezas: p.posar(H)
         for o, h, m0 in s.fijos: o.matrix_world = H[h] @ m0
         for o in s.ojos: o.posar(H['cabeza'], mira, cierra, .25-.2*cejas)
-        for p in s.cejas: p.posar({'cabeza': H['cabeza'] @ Matrix.Translation((0, -.003*cejas, .020*cejas))})
+        for p in s.cejas: p.posar({'cabeza': H['cabeza'] @ Matrix.Translation((0, -.003*cejas, -.006+.010*cejas))})
         s.boca.posar({'cabeza': H['cabeza'] @ en_eje((0, -.18, 1.297), Matrix.Diagonal((1+.35*sonrie, 1, 1+1.3*sonrie)))}); return H
