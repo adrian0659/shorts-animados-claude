@@ -24,9 +24,9 @@ Título 2 (desde la escena 7): SI NO SUBE EL AGUA / REVISA ESTO
 | 4 | El tubo acostado en el pasto: la cuerda entra, da la vuelta en la guía y sale | 2 · PASA LA CUERDA | Campesino, gallina curiosa |
 | 5 | Pozo cortado por la mitad: baja el tubo y la guía entra al agua | 3 · BAJO EL AGUA | Campesino, señora |
 | 6 | La rueda de cerca: se forra con goma, la cuerda se acomoda y se unen las puntas | 4 · FORRA EL RIN | Campesino |
-| 7 | Corte del pozo: los discos suben empujando el agua azul hasta el balde | 5 · ¡PEDALEA! | Niño, vaca con sed |
+| 7 | Corte del pozo: los discos suben empujando el agua azul hasta el balde | 5 · ¡PEDALEA! | Niño |
 | 8 | Dos tubos lado a lado: el disco flojo deja caer el agua, el apretado se traba | FLOJO ✗ / APRETADO ✗ | — |
-| 9 | La rueda gira al revés y el niño la suelta; tapa sobre el pozo; olla hirviendo; la familia toma agua | TAPA EL POZO | Familia, vaca, perro |
+| 9 | La rueda gira al revés y el niño la suelta; tapa sobre el pozo; olla hirviendo; la familia toma agua | TAPA EL POZO | Familia, perro, gallina |
 
 ## De dónde salen los datos
 Leído completo: Rope Pump Construction Manual, Universidad de Twente (wot.colo.utwente.nl).
