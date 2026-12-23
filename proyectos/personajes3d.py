@@ -177,10 +177,10 @@ class Campesino:
     def tronco(s, cadera, giro, torso):
         G = Matrix.Rotation(giro, 3, 'Z'); c = Matrix.Translation(cadera) @ (G @ eu(torso[0]*.35, torso[1]*.35, torso[2]*.15)).to_4x4() @ Matrix.Translation((0, 0, -.74))
         return c, c @ en_eje((0, 0, .86), eu(torso[0]*.65, torso[1]*.65, torso[2]*.85))
-    def posar(s, cadera, giro, torso, cabeza, pies, manos, mira=(0, 0), cierra=0., cejas=0., sonrie=0., base_giro=0.):
+    def posar(s, cadera, giro, torso, cabeza, pies, manos, mira=(0, 0), cierra=0., cejas=0., sonrie=0., raiz=None, cabezon=1.):
         """cadera: posicion; giro: hacia donde mira; torso y cabeza: (agacha, ladea, gira); pies: [D, I] en el mundo; manos: [(punto, eje del mango)] D, I"""
         G = Matrix.Rotation(giro, 3, 'Z'); H = {}; H['cadera'] = Matrix.Translation(cadera) @ (G @ eu(torso[0]*.35, torso[1]*.35, torso[2]*.15)).to_4x4() @ Matrix.Translation((0, 0, -.74))
-        H['pecho'] = H['cadera'] @ en_eje((0, 0, .86), eu(torso[0]*.65, torso[1]*.65, torso[2]*.85)); H['cabeza'] = H['pecho'] @ en_eje(s.CZ, eu(*cabeza)); F = G @ Vector((0, -1, 0))
+        H['pecho'] = H['cadera'] @ en_eje((0, 0, .86), eu(torso[0]*.65, torso[1]*.65, torso[2]*.85)); H['cabeza'] = H['pecho'] @ en_eje(s.CZ, eu(*cabeza)) @ Matrix.Translation(s.CZ) @ Matrix.Scale(cabezon, 4) @ Matrix.Translation(-Vector(s.CZ)); RZ = raiz or Matrix(); F = G @ Vector((0, -1, 0))
         for x, l, pie, (mano, eje) in ((1, 'D', pies[0], manos[0]), (-1, 'I', pies[1], manos[1])):
             e = lambda p: Vector((p[0]*x, p[1], p[2])); a = H['cadera'] @ e(s.P1); tob = Vector(pie)+Vector((0, 0, .085)); r, tob = ik(a, tob, (s.R1-s.P1).dot(s.R1-s.P1)**.5, np.linalg.norm(s.T1-s.R1), F+G @ Vector((x*.35, 0, 0))); n0 = Vector((0, -1, 0)); nf = F
             H['muslo'+l] = lleva(e(s.P1), e(s.R1)-e(s.P1), n0, a, r-a, nf); H['pierna'+l] = lleva(e(s.R1), e(s.T1)-e(s.R1), n0, r, tob-r, nf); H['pie'+l] = Matrix.Translation(tob) @ (G @ eu(0, 0, x*.35)).to_4x4() @ Matrix.Translation(-e(s.T1))
@@ -189,9 +189,78 @@ class Campesino:
             for _ in range(8): c, mu = ik(a, mano-xh*s.MU, s.HO, s.CO, polo); xh = (xh+orto(mu-c)).normalized()
             c, mu = ik(a, mano-xh*s.MU, s.HO, s.CO, polo); n = polo; s.brazos[l] = (a, c, mu, H['pecho'].copy(), (mu-c).angle(xh))
             H['brazo'+l] = lleva(e(s.H1), e(s.K1)-e(s.H1), Vector((0, 1, 0)), a, c-a, n); H['ante'+l] = lleva(e(s.K1), e(s.W1)-e(s.K1), Vector((0, 1, 0)), c, mu-c, n)
-            yh = zh.cross(xh); Hm = Matrix((xh, yh, zh)).transposed().to_4x4(); Hm.translation = mu+xh*s.MU; s.manos[0 if x > 0 else 1].posar({'m': Hm @ (Matrix.Scale(-1, 4, (0, 1, 0)) if x > 0 else Matrix())})
+            yh = zh.cross(xh); Hm = Matrix((xh, yh, zh)).transposed().to_4x4(); Hm.translation = mu+xh*s.MU; s.manos[0 if x > 0 else 1].posar({'m': RZ @ Hm @ (Matrix.Scale(-1, 4, (0, 1, 0)) if x > 0 else Matrix())})
+        for h in H: H[h] = RZ @ H[h]
         for p in s.piezas: p.posar(H)
         for o, h, m0 in s.fijos: o.matrix_world = H[h] @ m0
         for o in s.ojos: o.posar(H['cabeza'], mira, cierra, .25-.2*cejas)
         for p in s.cejas: p.posar({'cabeza': H['cabeza'] @ Matrix.Translation((0, -.003*cejas, -.006+.010*cejas))})
-        s.boca.posar({'cabeza': H['cabeza'] @ en_eje((0, -.18, 1.297), Matrix.Diagonal((1+.35*sonrie, 1, 1+1.3*sonrie)))}); return H
+        if hasattr(s, 'labio'):
+            Q = {'cabeza': H['cabeza'] @ en_eje((0, -.18, 1.312), Matrix.Diagonal((.80+.25*sonrie, 1, .42+.63*sonrie)))}
+            for p in (s.boca, s.labio, s.dien): p.posar(Q)
+        else: s.boca.posar({'cabeza': H['cabeza'] @ en_eje((0, -.18, 1.297), Matrix.Diagonal((1+.35*sonrie, 1, 1+1.3*sonrie)))})
+        return H
+
+class Persona(Campesino):
+    """Senora, nino y nina: mismo esqueleto del campesino con otra ropa y peinado."""
+    def __init__(s, M, tipo, piel=(.60, .34, .20)):
+        s.brazos = {}; s.H1 = V3(.170, 0, 1.12); d = V3(.72, 0, -.69); d /= np.linalg.norm(d); s.K1 = s.H1+d*s.HO; s.W1 = s.K1+d*s.CO; s.dir = d; s.P1 = V3(.095, 0, .70); s.R1 = V3(.105, -.01, .385); s.T1 = V3(.110, 0, .085); s.CZ = V3(0, 0, 1.24)
+        esp = lambda p, x: (p[0]*x, p[1], p[2]); L = ((1, 'D'), (-1, 'I')); falda = tipo != 'nino'; pi = m_piel(piel, [((x*.095, -.165, 1.385), .080, (.74, .25, .18)) for x in (-1, 1)])
+        col = dict(senora=((.62, .055, .10), (.62, .055, .10)), nino=((.10, .42, .62), (.20, .15, .09)), nina=((.86, .62, .10), (.52, .16, .50)))[tipo]; ropa = tela('ropa', col[0], (.92, .88, .80), 7. if tipo == 'nino' else 0); baja = tela('baja', col[1])
+        tor = [C('pecho', (0, .01, .93), (0, .01, 1.09), .140, .142), S('pecho', (0, 0, 1.10), (.195, .125, .105)), S('cadera', (0, -.01, .84), (.165, .15, .13))]+([S('pecho', (x*.068, -.085, 1.055), (.078, .070, .072)) for x in (-1, 1)] if tipo == 'senora' else [])
+        mang = [C('brazo'+l, esp(s.H1, x), esp(s.H1+d*.155, x), .078, .080) for x, l in L]; s.piezas = [Pieza('blusa', tor+mang, ropa, .05, .010, None, .03)]
+        s.piezas.append(Pieza('brazos', [g for x, l in L for g in (C('brazo'+l, esp(s.H1+d*.165, x), esp(s.K1, x), .046, .046), C('ante'+l, esp(s.K1, x), esp(s.W1, x), .047, .037))], pi, .03, .008, None, .03))
+        if falda:
+            fa = [C('cadera', (0, -.005, .86), (0, -.005, .72), .155, .185), C('cadera', (0, -.005, .72), (0, -.01, .46), .185, .235)]; pl = lambda P, q: np.maximum(np.maximum(q-.010*np.sin(11*np.arctan2(P[:, 1], P[:, 0]))*np.clip((.8-P[:, 2])/.3, 0, 1), .40-P[:, 2]), P[:, 2]-.90)
+            s.piezas.append(Pieza('falda', fa, baja, .05, .011, pl, .05)); s.piezas.append(Pieza('piernas', [g for x, l in L for g in (C('muslo'+l, esp(s.P1, x), esp(s.R1, x), .075, .062), C('pierna'+l, esp(s.R1, x), esp(s.T1, x), .060, .045))], pi, .03, .009))
+        else: s.piezas.append(Pieza('pantalon', [S('cadera', (0, -.01, .80), (.175, .16, .13))]+[g for x, l in L for g in (C('muslo'+l, esp(s.P1, x), esp(s.R1, x), .098, .078), C('pierna'+l, esp(s.R1, x), esp(s.T1+V3(0, 0, .08), x), .076, .072))], baja, .035, .010, None, .03))
+        if tipo == 'senora':
+            def dela(P, q): a = np.abs(P[:, 0]); return np.maximum(np.maximum(q-.018, np.maximum(a-(.150+.05*np.clip(.8-P[:, 2], 0, 1)), P[:, 1]+.01)), np.maximum(.50-P[:, 2], P[:, 2]-.93))
+            s.piezas.append(Pieza('delantal', fa+[S('cadera', (0, -.01, .84), (.165, .15, .13))], tela('delantal', (.86, .83, .74)), .05, .009, dela, .05))
+        s.piezas.append(Pieza('zapatos', [S('pie'+l, esp(s.T1+V3(0, -.045, -.025), x), (.058, .115, .055)) for x, l in L]+[C('pie'+l, esp(s.T1+V3(0, .01, .03), x), esp(s.T1, x), .050, .050) for x, l in L], liso('zapato', (.16, .05, .03), .4, .3), .03, .009, lambda P, q: np.maximum(q, .004-P[:, 2])))
+        f = [S('cabeza', (0, .0, 1.44), (.178, .178, .183)), S('cabeza', (0, -.028, 1.345), (.138, .142, .105)), C('cabeza', (0, .02, 1.10), (0, .0, 1.28), .060, .064)]+[S('cabeza', (x*.090, -.115, 1.372), (.060, .060, .052)) for x in (-1, 1)]+[S('cabeza', (0, -.190, 1.400), (.028, .036, .026)), S('cabeza', (0, -.130, 1.268), (.048, .045, .036))]
+        s.fcara = f; s.piezas += [Pieza('cara', f, pi, .035, .007), Pieza('orejas', [S('cabeza', (x*.184, .010, 1.415), (.024, .036, .050)) for x in (-1, 1)], pi, .02, .006)]
+        pelo = liso('pelo_p', (.040, .020, .012), .45); lim = {'senora': 1.33, 'nina': 1.33, 'nino': 1.40}[tipo]; f = [S('cabeza', (0, .020, 1.455), (.200, .192, .200))]; ex = lambda P, q: np.maximum(q, np.maximum(np.minimum(-P[:, 1]-.055, 1.555-.35*np.abs(P[:, 0])-P[:, 2]), lim-P[:, 2]))
+        s.piezas.append(Pieza('cabello', f, pelo, .02, .008, ex))
+        if tipo == 'senora': s.piezas += [Pieza('mono', [S('cabeza', (0, .090, 1.655), (.092, .088, .080))], pelo, .02, .008), Pieza('aretes', [S('cabeza', (x*.200, -.005, 1.352), (.017,)*3) for x in (-1, 1)], liso('arete', (.85, .62, .15), .2), .005, .005)]
+        if tipo == 'nina': s.piezas += [Pieza('colitas', [g for x in (-1, 1) for g in (S('cabeza', (x*.235, .04, 1.47), (.060, .062, .066)), S('cabeza', (x*.275, .05, 1.385), (.052, .054, .080)))], pelo, .03, .008), Pieza('lazos', [S('cabeza', (x*.195, .035, 1.500), (.028, .040, .040)) for x in (-1, 1)], liso('lazo', (.80, .10, .16), .5), .01, .006)]
+        if tipo == 'nino': s.piezas.append(Pieza('copete', [C('cabeza', (.02, -.12, 1.60), (-.05, -.17, 1.635), .050, .022), C('cabeza', (.05, -.08, 1.63), (.03, -.10, 1.69), .040, .014)], pelo, .03, .007))
+        sup = lambda P: funde([q[1](P) for q in s.fcara], .035)
+        def zona(aw, z0, al, gr, marco=0.):      # franja de la piel entre dos arcos (sonrisa)
+            def g(P, q): u = P[:, 0]/aw; c = z0+3.2*P[:, 0]**2; return np.maximum(np.maximum(np.abs(sup(P))-gr, np.maximum(P[:, 2]-c-marco, c-al*np.clip(1-u*u, 0, 1)-marco-P[:, 2])), np.maximum(np.abs(P[:, 0])-aw-marco, P[:, 1]+.05))
+            return g
+        caj = [S('cabeza', (0, -.16, 1.315), .075)]; labio = liso('labio', (.60, .07, .08), .4) if tipo == 'senora' else liso('labio_n', (.42, .13, .09), .5)
+        s.boca = Pieza('boca', caj, M['oscuro'], .01, .0032, zona(.052, 1.316, .036, .0050)); s.labio = Pieza('labio', caj, labio, .01, .0032, zona(.052, 1.316, .036, .0034, .0065)); s.dien = Pieza('dientes', caj, M['blanco_ojo'], .01, .0030, zona(.043, 1.3145, .012, .0066))
+        mo = dict(M, iris=liso('iris_p', (.15, .065, .025), .12, 1.), parpado=pi); s.ojos = [Ojo((x*.068, -.140, 1.450), .047, mo, x*.10, .64) for x in (-1, 1)]; s.fijos = []
+        s.cejas = [Pieza('ceja', [C('cabeza', (x*.042, -.178, 1.520), (x*.100, -.156, 1.522), .008, .006)], pelo, .01, .0045) for x in (-1, 1)]
+        if tipo == 'senora': s.piezas.append(Pieza('pestanas', [C('cabeza', (x*.108, -.158, 1.470), (x*.128, -.160, 1.488), .0055, .003) for x in (-1, 1)], pelo, .004, .003))
+        g = [S('m', (-.034, 0, 0), (.036, .034, .050)), C('m', (-.078, 0, 0), (-.045, 0, 0), .037, .036)]
+        for k in range(4):
+            z = (k-1.5)*.025; an = np.radians([165, 95, 25, -45, -110]); p = [(.034*math.cos(a)*1.1, .034*math.sin(a), z) for a in an]; g += [C('m', p[i], p[i+1], .0145, .0135) for i in range(4)]
+        g += [C('m', (-.040, -.022, .030), (-.005, -.046, .048), .016, .015), C('m', (-.005, -.046, .048), (.026, -.040, .040), .015, .013), C('m', (-.01, 0, -.030), (-.01, 0, .030), .028, .028)]; s.manos = [Pieza('mano', g, m_piel(piel), .010, .0045) for _ in (0, 1)]
+
+class Perro:
+    def __init__(s, M):
+        pe = m_piel((.60, .34, .13), [((0, -.50, .53), .16, (.90, .84, .72)), ((0, -.26, .30), .19, (.90, .84, .72))]+[((x*.08, y, .02), .12, (.90, .84, .72)) for x in (-1, 1) for y in (-.17, .22)])
+        f = [C('cuerpo', (0, .20, .37), (0, -.15, .39), .108, .125), S('cuerpo', (0, -.21, .40), (.105, .09, .13)), C('cabeza', (0, -.20, .46), (0, -.29, .58), .090, .095), S('cabeza', (0, -.33, .63), (.130, .120, .118)), C('cabeza', (0, -.39, .59), (0, -.51, .565), .074, .056)]
+        for x in (-1, 1):
+            for q, y in (('d', -.17), ('t', .20)): f += [C(f'{q}{x}', (x*.078, y, .32), (x*.078, y+(.02 if q == 't' else 0), .05), .056 if q == 'd' else .066, .040), S(f'{q}{x}', (x*.078, y-.025, .035), (.046, .062, .036))]
+        s.piezas = [Pieza('perro', f, pe, .05, .010, lambda P, q: np.maximum(q, .002-P[:, 2]), .035), Pieza('cola_p', [C('cola', (0, .28, .42), (0, .38, .54), .034, .030), C('cola', (0, .38, .54), (0, .37, .66), .030, .016)], pe, .03, .008), Pieza('orejas_p', [g for x in (-1, 1) for g in (S(f'oreja{x}', (x*.130, -.300, .665), (.030, .055, .050)), S(f'oreja{x}', (x*.155, -.305, .580), (.024, .050, .085)))], liso('oreja_p', (.24, .11, .04), .7), .03, .008), Pieza('collar', [S('cabeza', (0, -.232, .497), (.128, .126, .026), eu(.64))], liso('collar', (.06, .40, .06), .5), .01, .006), Pieza('lengua', [S('cabeza', (.0, -.525, .515), (.026, .034, .012), eu(.5))], M['rosa'], .01, .004)]
+        s.nariz = bolita('nariz', (.030, .024, .022), M['pupila'], 3); s.ojos = [Ojo((x*.058, -.425, .665), .034, dict(M, iris=liso('iris_d', (.10, .04, .015), .12, 1.), parpado=pe), x*.2, .72) for x in (-1, 1)]
+    def posar(s, raiz, t, cabeza=(0, 0, 0), mira=(0, 0), cierra=0., feliz=1.):
+        H = {k: raiz for k in ('cuerpo', 'd1', 'd-1', 't1', 't-1')}; H['cuerpo'] = raiz @ Matrix.Translation((0, 0, .004*math.sin(t*9))); H['cabeza'] = H['cuerpo'] @ en_eje((0, -.20, .46), eu(*cabeza)); H['cola'] = H['cuerpo'] @ en_eje((0, .27, .41), eu(0, .55*feliz*math.sin(t*17), 0))
+        for x in (-1, 1): H[f'oreja{x}'] = H['cabeza'] @ en_eje((x*.12, -.30, .70), eu(0, x*(-.06+.08*math.sin(t*9+x)), 0))
+        for p in s.piezas: p.posar(H)
+        s.nariz.matrix_world = H['cabeza'] @ Matrix.Translation((0, -.563, .592))
+        for o in s.ojos: o.posar(H['cabeza'], mira, cierra, .2)
+
+class Gallina:
+    def __init__(s, M, col=(.50, .15, .03)):
+        pl = tela('pluma', col); cr = liso('cresta', (.72, .03, .03), .45); na = liso('pico', (.90, .48, .05), .4)
+        s.piezas = [Pieza('gallina', [S('cuerpo', (0, .02, .215), (.110, .150, .110)), C('cuerpo', (0, .12, .25), (0, .22, .38), .070, .030), C('cuerpo', (0, .12, .24), (0, .25, .32), .060, .026), C('cabeza', (0, -.08, .265), (0, -.125, .385), .066, .046), S('cabeza', (0, -.13, .405), (.052, .055, .052))], pl, .05, .008, None, .03), Pieza('alas', [S('cuerpo', (x*.100, .040, .225), (.026, .105, .066), eu(.25)) for x in (-1, 1)], tela('ala', tuple(.6*c for c in col)), .02, .007),
+                    Pieza('cresta', [S('cabeza', (0, -.155+.035*k, .462+.010*(k == 1)), (.012, .022, .026)) for k in range(3)]+[S('cabeza', (0, -.178, .358), (.012, .014, .026))], cr, .012, .005), Pieza('pico', [C('cabeza', (0, -.175, .402), (0, -.220, .392), .018, .004)], na, .005, .004), Pieza('patas', [g for x in (-1, 1) for g in ([C('patas', (x*.045, .01, .13), (x*.045, .01, .015), .011, .009)]+[C('patas', (x*.045, .01, .012), (x*.045+dx, -.055, .008), .008, .005) for dx in (-.03, 0, .03)])], na, .008, .005)]
+        s.ojos = [Ojo((x*.043, -.160, .418), .015, dict(M, iris=M['pupila'], parpado=pl), x*1.0, .7) for x in (-1, 1)]
+    def posar(s, raiz, t, pica=0., gira=0.):
+        H = {'patas': raiz, 'cuerpo': raiz @ en_eje((0, .02, .15), eu(.75*pica))}; H['cabeza'] = H['cuerpo'] @ en_eje((0, -.06, .26), eu(.95*pica, 0, gira))
+        for p in s.piezas: p.posar(H)
+        for o in s.ojos: o.posar(H['cabeza'], (0, 0), 0., .1)
