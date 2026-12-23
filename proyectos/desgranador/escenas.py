@@ -33,10 +33,10 @@ def mesa(y=.10, L=1.5, A_=.60):
     for x in (-L/2+.08, L/2-.08):
         for q in (y-A_/2+.06, y+A_/2-.06): caja((x, q, (TM-.05)/2), (.07, .07, TM-.05), M['madera'])
 # ---------- puesto del nino: cajon, balde y tubo ----------
-EN, YT, ZC, EB = .74, -.32, .24, .75; ZTB = .535; PB = ZC+.188; RBB = radio_balde(EB, .188)
+EN, YT, ZC, EB = .74, -.32, .165, .75; ZTB = .46; PB = ZC+.188; RBB = radio_balde(EB, .188)
 class Puesto:
     def __init__(s, lleno=True, K0=None, NG=5, entra=1.0, dur=None):
-        caja((0, YT, ZC/2), (.46, .36, ZC-.02), M['madera'], bis=.06); [caja((0, YT-.185, z), (.48, .02, .06), M['mango'], bis=.15) for z in (.05, .19)]
+        caja((0, YT, ZC/2), (.46, .36, ZC-.02), M['madera'], bis=.06); [caja((0, YT-.185, z), (.48, .02, .06), M['mango'], bis=.15) for z in (.04, ZC-.045)]
         s.ba = Balde(M['balde']); s.mo = monton(0, 0, 0, RBB, 800, e=1.5) if lleno else []; s.mb = [o.matrix_basis.copy() for o in s.mo]; s.tu = Tubo_(False); s.ni = Persona(M, 'nino'); enguanta(s.ni, .0165, RE/EN-.006); gira_muneca(s.ni); s.de = Desgrane(0, YT, ZTB, PB, RBB, K0, NG, dur or D, entra=entra, eg=1.5, desde=(.27, .04, .02)) if K0 is not None else None
     def balde(s, x=0., z=0.):
         s.ba.pon(T3(x, YT, ZC+z) @ Matrix.Scale(EB, 4))
@@ -67,7 +67,7 @@ if E in ('a1', 'i4'):      # con los dedos: duele  /  la semilla, a mano y con c
 elif E == 'a2':      # el nino lo hace en segundos
     campo_llano(); p = Puesto(K0=vz(4.85), NG=5, entra=1.25); do = Perro(M)
     def estado(t):
-        s = sv(t, vz(5.7), vz(6.2)); p.pon(t, cab=(.16-.14*s, 0, 0), mira=(0, -.32*(1-s)), cierra=parp(t, .6, 2.4, 4.1), cejas=.4+.6*s, sonrie=.6+.5*s); do.posar(T3(-.62, .30, 0) @ Matrix.Rotation(.75, 4, 'Z'), t, (.02, .12*math.sin(t*4)*s, .15), (.1, 0), parp(t, .9, 3.1), 1.+.4*s); u = sv(t, vz(4.6), vz(6.0)); camara(0, YT, .865-.055*u, 1.38-.18*u, 6-8*t/D, 8, 3.)
+        s = sv(t, vz(5.7), vz(6.2)); p.pon(t, cab=(.16-.14*s, 0, 0), mira=(0, -.32*(1-s)), cierra=parp(t, .6, 2.4, 4.1), cejas=.4+.6*s, sonrie=.6+.5*s); do.posar(T3(-.62, .30, 0) @ Matrix.Rotation(.75, 4, 'Z'), t, (.02, .12*math.sin(t*4)*s, .15), (.1, 0), parp(t, .9, 3.1), 1.+.4*s); u = sv(t, vz(4.6), vz(6.0)); camara(0, YT, .840-.09*u, 1.38-.06*u, 6-8*t/D, 8, 3.)
 elif E == 'a3':      # es solo un pedazo de tubo
     campo_llano(); ni = Persona(M, 'nino'); enguanta(ni, .0165, RE/EN-.006); tu = Tubo_(False)
     def estado(t):
@@ -104,7 +104,7 @@ elif E in ('d1', 'd2'):      # puntos y huecos alrededor del tubo
         lp = Junto(barra((.016, 0, 0), (.21, 0, 0), .0042, M['amarillo']), barra((0, 0, 0), (.016, 0, 0), .0008, M['mango'], .0042), barra((-.0002, 0, 0), (.004, 0, 0), .0004, M['negro'], .0012), barra((.21, 0, 0), (.22, 0, 0), .0045, M['rosa'])); m1 = brazo(.0095)
         def estado(t):
             i = int(np.searchsorted(TT, t, 'right'))-1; u = t-TT[i] if i >= 0 else 0; P = TT[1]-TT[0]; e = sv(u, .10, P-.03) if 0 <= i < 7 else (sv(u, .3, 1.2)*2.2 if i == 7 else 0); th = -(max(i, 0)+e)*math.pi/4; tu.pon(T3(0, YP, ZR1) @ Matrix.Rotation(th, 4, 'Z')); marcas(th, lambda j: t >= TT[j]); ar.hide_render = t < vz(26.5); ar.matrix_world = T3(*C0)
-            w = -math.radians(45)*(e if 0 <= i < 7 else 0)+math.radians(45)*(sv(u, 0, .10) if 0 < i < 8 else 0)*0; mueve(m2, T3(0, YP, ZR1-LT+.062) @ Matrix.Rotation(math.radians(38)+w*.5, 4, 'Z')); lej = min(abs(t-x) for x in TT); s = .016*min(lej/.12, 1)+.12*sv(t, TT[7]+.12, TT[7]+.6)+.10*(1-sv(t, TT[0]-.6, TT[0]-.12)); W = Matrix.Translation(C0+d*(RE+.0006+s)) @ Matrix.Rotation(PH, 4, 'Z') @ Matrix.Rotation(-.30, 4, 'Y'); lp.pon(W); mueve(m1, W @ T3(.140, 0, 0) @ RY @ Matrix.Rotation(math.radians(-115), 4, 'Z')); camara(.03, YP, 1.0, .46-.07*sv(t, 0, 2.5), 2, 21, 5.)
+            w = -math.radians(45)*(e if 0 <= i < 7 else 0)+math.radians(45)*(sv(u, 0, .10) if 0 < i < 8 else 0)*0; mueve(m2, T3(0, YP, ZR1-LT+.062) @ Matrix.Rotation(math.radians(38)+w*.5, 4, 'Z')); lej = min(abs(t-x) for x in TT); s = .016*min(lej/.12, 1)+.12*sv(t, TT[7]+.12, TT[7]+.6)+.10*(1-sv(t, TT[0]-.6, TT[0]-.12)); W = Matrix.Translation(C0+d*(RE+.0006+s)) @ Matrix.Rotation(PH, 4, 'Z') @ Matrix.Rotation(-.30, 4, 'Y'); lp.pon(W); mueve(m1, W @ T3(.140, 0, 0) @ RY @ Matrix.Rotation(math.radians(-115), 4, 'Z')); camara(.03, YP, 1.0, .46-.05*sv(t, 0, 2.5)-.04*t/D, 5-6*t/D, 21, 5.)
     else:
         ta = taladro(); m1 = brazo(.024); vi = Caen(22, polvo(.0022, 'blanco')); t1, t2 = .0, .66
         def estado(t):
@@ -122,7 +122,7 @@ elif E in ('e1', 'e2'):      # la boca del tubo, muy de cerca
 elif E == 'f':      # balde abajo, mazorca adentro, y a girar
     campo_llano(); p = Puesto(K0=vz(41.65), NG=5, entra=1.75); ga = Gallina(M)
     def estado(t):
-        k = sv(t, vz(38.45), vz(39.05)); s = sv(t, vz(41.9), vz(42.5)); ta_ = sv(t, vz(39.6), vz(40.4)); p.pon(t, .75*(1-k), .03*math.sin(math.pi*k), cab=(.20-.14*s, 0, .10*(1-k)), mira=(.05, -.34*(1-s)), cierra=parp(t, .5, 2.3, 4.6), cejas=.5+.4*s, sonrie=.5+.5*s); ga.posar(T3(-.60, -.10, 0) @ Matrix.Rotation(.7, 4, 'Z') @ Matrix.Scale(1.2, 4), t, .8*max(math.sin(t*3.1), 0), .3*math.sin(t*2)); u = sv(t, vz(41.2), vz(42.4)); camara(.02, YT, .865-.055*u, 1.38-.18*u, -8+8*t/D, 8, 3.)
+        k = sv(t, vz(38.45), vz(39.05)); s = sv(t, vz(41.9), vz(42.5)); ta_ = sv(t, vz(39.6), vz(40.4)); p.pon(t, .75*(1-k), .03*math.sin(math.pi*k), cab=(.20-.14*s, 0, .10*(1-k)), mira=(.05, -.34*(1-s)), cierra=parp(t, .5, 2.3, 4.6), cejas=.5+.4*s, sonrie=.5+.5*s); ga.posar(T3(-.60, -.10, 0) @ Matrix.Rotation(.7, 4, 'Z') @ Matrix.Scale(1.2, 4), t, .8*max(math.sin(t*3.1), 0), .3*math.sin(t*2)); u = sv(t, vz(41.2), vz(42.4)); camara(.02, YT, .840-.09*u, 1.38-.06*u, -8+8*t/D, 8, 3.)
 elif E == 'g1':      # asi funciona por dentro
     c = Cerca(); d1 = Desgrane(0, YP, ZB1, c.PI, c.RB, -2.10, 8, D, sem=3); d2 = Desgrane(0, YP, ZB1, c.PI, c.RB, 4.05, 8, D, sem=5, entra=.75)
     def estado(t):
@@ -134,7 +134,7 @@ elif E == 'g2':      # pocos kilos contra 8 a 15
     def estado(t):
         k1 = .25+.75*sv(t, vz(48.6), vz(50.6)); k2 = sv(t, vz(51.0), vz(53.6)); s = sv(t, vz(51.3), vz(51.8))
         for P, B, x, k in ((P1, B1, -.30, k1), (P2, B2, .24, max(k2, .02))):
-            for i, (o, b) in enumerate(zip(P, B)): o.hide_render = k < .05; o.matrix_world = T3(x, -.02, TM+.004) @ T3(b.translation.x*k**.5, b.translation.y*k**.5, b.translation.z*k) @ T3(-b.translation.x, -b.translation.y, -b.translation.z) @ b @ (Matrix.Scale(max(k**.5, .05), 4) if i == len(P)-1 else Matrix())
+            for i, (o, b) in enumerate(zip(P, B)): o.hide_render = k < .05 or (i < len(P)-1 and i > (.12+.88*k)*len(P)); o.matrix_world = T3(x, -.02, TM+.004) @ T3(b.translation.x*k**.5, b.translation.y*k**.5, b.translation.z*k) @ T3(-b.translation.x, -b.translation.y, -b.translation.z) @ b @ (Matrix.Diagonal((max(k**.5, .05)*.93, max(k**.5, .05)*.93, max(k, .05)*.93, 1)) if i == len(P)-1 else Matrix())
         q = sv(t, .5, 1.0)*(1-s); actuar(se, -.28, .52, 0, .12, 1, 1.02, (0, 0, -.015*q), (.06+.06*q, .03*math.sin(t*2), 0), (.10*q, .10*q, .10+.35*s), [(Vector((-.17, .16, 1.56)) if 0 else Vector((-.06, .22, .92)), (0, 1, .1)), (Vector((-.54, .22, .92)), (0, 1, .1))], mira=(.15*s, -.25*(1-s)), cierra=max(parp(t, 1.0, 4.2), .45*q), cejas=-.6*q+.9*s, sonrie=-.2*q+.7*s)
         z = 1.20+.10*s*abs(math.sin(t*7)); actuar(ni, .30, .50, .28, -.12, EN, 1.1, (0, 0, .01*s*abs(math.sin(t*7))), (0, 0, 0), (.02, .06*math.sin(t*4), .15), [(Vector((.52, .20, 1.02+(z-1.02)*s)), (0, -.3, 1)), (Vector((.10, .20, 1.02+(z-1.02)*s)), (0, -.3, 1))], mira=(-.05, -.22*(1-s)), cierra=parp(t, .6, 2.9, 5.0), cejas=.5+.5*s, sonrie=.5+.6*s); camara(0, 0, 1.16, 1.86-.10*t/D, -3+6*t/D, 12, 3.)
 elif E in ('h1', 'h2'):      # se traba / quedan granos
@@ -146,12 +146,12 @@ elif E in ('h1', 'h2'):      # se traba / quedan granos
             s = sv(t, vz(55.25), vz(55.65)); f = sv(t, vz(55.75), vz(56.3)); j = 1-s; m = .16*math.sin(t*40)*j; z = c.ZR+ZTO-.058+.15*s; W = T3(.0012*math.sin(t*61)*j, YP, z) @ Matrix.Rotation(m, 4, 'Z'); mz.pon(W, mz.z < .052); c.tu.pon(T3(0, YP, c.ZR), .0075*f); c.der(W @ Vector((0, 0, LG+CABO+.002)), m*2); c.izq(m); X((.095, YP-.12, c.ZR+.075), .075, sv(t, .15, .35)*(1-s)); flechas(sv(t, vz(55.6), vz(55.8)), 1, t); camara(0, YP, 1.215, .66-.08*t/D, 4-3*t/D, 15, 5.)
     else:
         def estado(t):
-            s = sv(t, vz(57.85), vz(58.2)); f = .0075*(1-sv(t, vz(58.25), vz(59.05))); z = c.ZR+.035+.25*s; W = T3(0, YP-.01, z) @ Matrix.Rotation(1.6*math.sin(t*1.8), 4, 'Z'); mz.pon(W, ran > .24); c.tu.pon(T3(0, YP, c.ZR), f); c.der(W @ Vector((0, 0, LG+CABO+.002)), .4*math.sin(t*1.8)); c.izq(); X((.095, YP-.12, c.ZR+.125), .075, sv(t, vz(57.2), vz(57.4))*(1-s)); flechas(sv(t, vz(58.1), vz(58.3)), -1, t); camara(0, YP, 1.27-.07*s, .66-.12*s, 3-3*t/D, 15, 5.)
+            s = sv(t, vz(57.85), vz(58.2)); f = .0075*(1-sv(t, vz(58.25), vz(59.05))); z = c.ZR+.035+.25*s; W = T3(0, YP-.01, z) @ Matrix.Rotation(1.6*math.sin(t*1.8), 4, 'Z'); mz.pon(W, ran > .24); c.tu.pon(T3(0, YP, c.ZR), f); c.der(W @ Vector((0, 0, LG+CABO+.002)), .4*math.sin(t*1.8)); c.izq(); X((.095, YP-.12, c.ZR+.125), .075, sv(t, vz(57.2), vz(57.4))*(1-s)); flechas(sv(t, vz(58.1), vz(58.3)), -1, t); camara(0, YP, 1.30-.09*s, .68-.13*s, 3-3*t/D, 15, 5.)
 elif E == 'h3':      # secar las mazorcas al sol
     campo_llano(-1.3); caja((0, -.10, .012), (.95, .80, .018), M['petate'], .05); ga = Gallina(M); ms = [Mazorca(10+i) for i in range(7)]; se = Persona(M, 'senora')
     for i, m_ in enumerate(ms): x, y = [(-.30, -.32), (.0, -.35), (.29, -.31), (-.17, -.08), (.15, -.06), (-.32, .14), (.02, .17)][i]; m_.pon(T3(x-.12, y, .052) @ Matrix.Rotation(.25*math.sin(i*2.3), 4, 'Z') @ RY @ Matrix.Scale(1.35, 4))
     def estado(t):
-        ga.posar(T3(.56, -.05, 0) @ Matrix.Rotation(-.9, 4, 'Z') @ Matrix.Scale(1.2, 4), t, .8*max(math.sin(t*4), 0)); actuar(se, -.04, .62, 0, 0, 1, 1, (0, 0, -.02), (.34, 0, 0), (.12, .05*math.sin(t*3), 0), [(Vector((.26, .32, .66)), (0, 1, .1)), (Vector((-.34, .32, .66)), (0, 1, .1))], mira=(0, -.36), cierra=parp(t, 1.1), cejas=.7, sonrie=.6); camara(.02, 0, .80, 2.14-.14*t/D, 5-6*t/D, 20, 3.4)
+        ga.posar(T3(.56, -.05, 0) @ Matrix.Rotation(-.9, 4, 'Z') @ Matrix.Scale(1.2, 4), t, .8*max(math.sin(t*4), 0)); actuar(se, -.04, .62, 0, 0, 1, 1, (0, 0, -.02), (.34, 0, 0), (.12, .05*math.sin(t*3), 0), [(Vector((.26, .32, .66)), (0, 1, .1)), (Vector((-.34, .32, .66)), (0, 1, .1))], mira=(0, -.36), cierra=parp(t, 1.1), cejas=.7, sonrie=.6); camara(.02, 0, .88, 2.20-.14*t/D, 5-6*t/D, 20, 3.4)
 elif E == 'i1':      # usa guantes
     campo_llano(); ni = Persona(M, 'nino')
     for i in (0, 1): bpy.data.objects.remove(ni.manos[i].o); ni.manos[i] = abierta()
