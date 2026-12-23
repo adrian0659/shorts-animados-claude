@@ -13,9 +13,9 @@ w = json.load(open('audio/palabras.json')); norm = lambda s: re.sub(r'\W', '', s
 for a, b, n in difflib.SequenceMatcher(None, [norm(x) for x in p], [norm(x[0]) for x in w], autojunk=False).get_matching_blocks():
     for q in range(n): ini[a+q] = w[b+q][1]
 ini[0] = 0.; ok = [j for j in range(len(p)) if ini[j] is not None]; cum = np.cumsum([0]+[len(x)+1 for x in p]); ini = np.interp(cum[:-1], np.r_[cum[ok], cum[-1]], [ini[j] for j in ok]+[w[-1][2]])
-FLOJA = set('el la los las un una unos unas de del con por y que a en ese esa este esta tu tus se te le su porque hasta como al no ni más dos sin lo mira'.split()); SUB = []; ib = 0
+FLOJA = set('el la los las un una unos unas de del con por y que a en ese esa este esta tu tus se te le su porque hasta como al no ni o más dos sin lo mira'.split()); SUB = []; ib = 0
 for j in range(len(p)):
-    if j < len(p)-1 and not re.search(r'[.,:;]$', p[j]): continue
+    if j < len(p)-1 and not re.search(r'[.,:;!?]$', p[j]): continue
     idx = list(range(ib, j+1)); m = len(idx); mejor = [(0, 0)]+[(1e9, 0)]*m; ib = j+1
     for y in range(1, m+1):
         for x in range(y):

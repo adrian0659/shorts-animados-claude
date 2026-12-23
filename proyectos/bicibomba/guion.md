@@ -7,10 +7,10 @@ Título 2 (desde la escena 7): SI NO SUBE EL AGUA / REVISA ESTO
 ## Voz
 1. Esta bicicleta vieja saca agua del pozo. Sin motor, sin luz y sin gasolina. Y la puedes armar tú: mira.
 2. Necesitas la bicicleta, una cuerda de nailon, tubo de PVC y discos de goma. Si tu pozo tiene hasta diez metros, usa tubo de una pulgada.
-3. Paso uno: corta los discos un milímetro más angostos que el tubo por dentro. Pon uno más o menos cada metro, con un nudo a cada lado.
+3. Paso uno: corta los discos un milímetro más angostos que el tubo por dentro. Pon uno, más o menos cada metro, con un nudo a cada lado.
 4. Paso dos: pasa la cuerda por el tubo. Abajo ponle una guía redonda, para que dé la vuelta sin trabarse.
 5. Paso tres: baja todo al pozo, hasta que la guía quede bien metida en el agua.
-6. Paso cuatro: fija la bicicleta, quítale la llanta de atrás y forra el rin con goma vieja, para que la cuerda no resbale. Pásala por encima y une las puntas.
+6. Paso cuatro: fija la bicicleta, quítale la llanta de atrás, y forra el rin con goma vieja, para que la cuerda no resbale. Pásala por encima y une las puntas.
 7. Paso cinco: ¡pedalea! Cada disco empuja el agua que tiene encima, hasta que sale por arriba.
 8. ¿No sube? Si los discos quedan flojos, el agua se devuelve. Si quedan apretados, se traban.
 9. Ojo al parar: el agua que baja devuelve la rueda con fuerza. Tapa el pozo, y trata el agua antes de tomarla. Ahora sí: ¡a pedalear!
