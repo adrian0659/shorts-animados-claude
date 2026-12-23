@@ -3,7 +3,7 @@ import sys, os, wave, subprocess
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 os.chdir(os.path.dirname(os.path.abspath(__file__))); FU = sys.argv[1]; W, H, FPS, N, SR = 1080, 1920, 24, 168, 44100
-SUB = [(0, 'Dale pasto a tu vaca'), (1.15, 'Recoge el estiércol fresco'), (2.55, 'Sin piedras ni tierra'), (3.6, 'Échalo en un balde'), (5.1, 'Y ella te mira así')]
+SUB = [(0, 'Dale pasto a tu vaca'), (1.15, 'Recoge el estiércol fresco'), (2.2, 'Sin piedras ni tierra'), (3.0, 'Échalo en un balde'), (5.1, 'Y ella te mira así')]
 faltan = [i for i in range(N) if not os.path.exists(f'salida/prueba/{i:04d}.png')]; assert not faltan, f'faltan {len(faltan)} cuadros'
 # sonido
 n = N*SR//FPS; T = np.arange(n)/SR; x = np.zeros(n); rng = np.random.default_rng(2)
@@ -16,11 +16,11 @@ for k in range(12):                                    # masticar
     if 1.2 < t < 1.9 or 5.3 < t < 6.5 or t > 6.7: continue
     pon(soplo(.16, 900, 4200, .6), t, .016)
 pon(soplo(.42, 500, 3800, .7), 1.12, .06); pon(soplo(.30, 200, 1200), 1.62, .035)      # pala en la tierra
-pon(soplo(.55, 300, 1800), 2.75, .022)                                              # giro
-u = np.arange(int(.30*SR))/SR; plop = np.sin(2*np.pi*(150*u-210*u*u))*np.exp(-u*17)+.25*fil(rng.standard_normal(len(u)), 300, 1500)*np.exp(-u*25); pon(plop, 4.10, .40)
-u = np.arange(int(.22*SR))/SR; pon((np.sin(2*np.pi*620*u)+.5*np.sin(2*np.pi*1490*u))*np.exp(-u*24), 4.11, .035)                                       # balde
-u = np.arange(int(.12*SR))/SR; pon(np.sin(2*np.pi*95*u)*np.exp(-u*38), 5.28, .22)                                                                    # pala al piso
-u = np.arange(int(.25*SR))/SR; pon(np.sin(2*np.pi*(660+500*u)*u)*np.exp(-u*13), 5.62, .05)                                                          # miradas
+pon(soplo(.55, 300, 1800), 2.35, .022)                                              # giro
+u = np.arange(int(.30*SR))/SR; plop = np.sin(2*np.pi*(150*u-210*u*u))*np.exp(-u*17)+.25*fil(rng.standard_normal(len(u)), 300, 1500)*np.exp(-u*25); pon(plop, 3.68, .40)
+u = np.arange(int(.22*SR))/SR; pon((np.sin(2*np.pi*620*u)+.5*np.sin(2*np.pi*1490*u))*np.exp(-u*24), 3.69, .035)                                       # balde
+u = np.arange(int(.12*SR))/SR; pon(np.sin(2*np.pi*95*u)*np.exp(-u*38), 4.93, .22)                                                                    # pala al piso
+u = np.arange(int(.25*SR))/SR; pon(np.sin(2*np.pi*(660+500*u)*u)*np.exp(-u*13), 5.35, .05)                                                          # miradas
 x *= np.clip((N/FPS-T)/.25, 0, 1); x /= np.abs(x).max()/.6
 with wave.open('salida/prueba.wav', 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((x*32767).astype(np.int16).tobytes())
 def f(p, s): return ImageFont.truetype(f'{FU}/P{p}.ttf', s)

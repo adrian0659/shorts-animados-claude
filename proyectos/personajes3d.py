@@ -141,12 +141,12 @@ class Vaca:
 
 # ---------- campesino ----------
 class Campesino:
-    HO, CO, MU = .27, .26, .05            # largo de brazo y antebrazo
+    HO, CO, MU = .27, .26, .078            # largo de brazo y antebrazo
     def __init__(s, M, piel=(.56, .30, .17)):
-        s.H1 = V3(.185, 0, 1.13); d = V3(.72, 0, -.69); d /= np.linalg.norm(d); s.K1 = s.H1+d*s.HO; s.W1 = s.K1+d*s.CO; s.dir = d
+        s.brazos = {}; s.H1 = V3(.185, 0, 1.13); d = V3(.72, 0, -.69); d /= np.linalg.norm(d); s.K1 = s.H1+d*s.HO; s.W1 = s.K1+d*s.CO; s.dir = d
         s.P1 = V3(.105, 0, .70); s.R1 = V3(.120, -.01, .385); s.T1 = V3(.125, 0, .085)
         esp = lambda p, x: (p[0]*x, p[1], p[2]); s.tor = tor = [C('pecho', (0, .01, .93), (0, .01, 1.09), .165, .165), S('pecho', (0, .0, 1.10), (.215, .135, .115)), S('cadera', (0, -.015, .82), (.185, .165, .15))]
-        mang = [g for x, l in ((1, 'D'), (-1, 'I')) for g in (C('brazo'+l, esp(s.H1, x), esp(s.K1, x), .078, .064), C('ante'+l, esp(s.K1, x), esp(s.K1+d*s.CO*.86, x), .062, .056))]
+        mang = [g for x, l in ((1, 'D'), (-1, 'I')) for g in (C('brazo'+l, esp(s.H1, x), esp(s.K1, x), .078, .064), C('ante'+l, esp(s.K1, x), esp(s.K1+d*s.CO*.80, x), .062, .054))]
         camisa = tela('camisa', (.70, .33, .035), (.34, .10, .02), 11.); jean = tela('jean', (.055, .125, .27)); cuero = liso('bota', (.10, .042, .018), .38, .3); pi = m_piel(piel, [((x*.095, -.165, 1.385), .075, (.66, .22, .15)) for x in (-1, 1)]+[((0, -.225, 1.42), .06, (.66, .24, .16))])
         s.piezas = [Pieza('camisa', tor+mang, camisa, .05, .010, lambda P, d: np.maximum(d, .86-P[:, 2]), .03)]
         def peto(P, dd):       # overol: pantalon + pechera y tirantes que siguen el pecho
@@ -155,6 +155,7 @@ class Campesino:
             return np.minimum(np.minimum(np.minimum(dd, pech), np.minimum(tir, esc)), bajo)
         s.piezas.append(Pieza('overol', [S('cadera', (0, -.01, .79), (.198, .178, .145))]+[g for x, l in ((1, 'D'), (-1, 'I')) for g in (C('muslo'+l, esp(s.P1, x), esp(s.R1, x), .108, .082), C('pierna'+l, esp(s.R1, x), esp(s.T1+V3(0, 0, .10), x), .080, .078))]+[C('pecho', (0, .01, .95), (0, .01, 1.08), .13, .13)], jean, .035, .009, peto, .03, tor+[g for x, l in ((1, 'D'), (-1, 'I')) for g in (C('muslo'+l, esp(s.P1, x), esp(s.R1, x), .108, .082), C('pierna'+l, esp(s.R1, x), esp(s.T1+V3(0, 0, .10), x), .080, .078))]))
         s.piezas.append(Pieza('botas', [g for x, l in ((1, 'D'), (-1, 'I')) for g in (C('pie'+l, esp(s.T1+V3(0, .01, .16), x), esp(s.T1, x), .074, .066), S('pie'+l, esp(s.T1+V3(0, -.055, -.022), x), (.072, .135, .066)))], cuero, .04, .009, lambda P, d: np.maximum(d, .004-P[:, 2])))
+        s.piezas.append(Pieza('munecas', [C('ante'+l, esp(s.K1+d*s.CO*.6, x), esp(s.W1, x), .044, .037) for x, l in ((1, 'D'), (-1, 'I'))], m_piel(piel), .01, .007))
         s.piezas.append(Pieza('botones', [S('pecho', (x*.098, -.165, 1.085), (.017, .012, .017)) for x in (-1, 1)], liso('boton', (.75, .55, .18), .25), .005, .004))
         # cabeza
         s.CZ = V3(0, 0, 1.24); f = [S('cabeza', (0, .0, 1.44), (.180, .180, .185)), S('cabeza', (0, -.025, 1.345), (.150, .150, .115)), C('cabeza', (0, .02, 1.14), (0, .0, 1.28), .072, .075)]+[S('cabeza', (x*.095, -.115, 1.375), (.062, .062, .055)) for x in (-1, 1)]+[S('cabeza', (0, -.200, 1.405), (.050, .062, .046)), S('cabeza', (0, -.13, 1.275), (.060, .055, .045))]
@@ -164,11 +165,11 @@ class Campesino:
         s.boca = Pieza('boca', [C('cabeza', (-.045, -.172, 1.305), (0, -.188, 1.292), .009, .013), C('cabeza', (0, -.188, 1.292), (.045, -.172, 1.305), .013, .009)], M['oscuro'], .008, .004); s.piezas.append(s.boca)
         verde = tela('panuelo', (.06, .36, .05)); s.piezas.append(Pieza('panuelo', [S('pecho', (0, .0, 1.205), (.118, .115, .042)), S('pecho', (0, -.120, 1.150), (.058, .024, .062))], verde, .03, .007))
         paja = tela('paja', (.74, .54, .24), rug=.8); s.sombrero = torno('sombrero', [(.004, .205), (.05, .207), (.095, .198), (.125, .172), (.142, .120), (.176, .030), (.186, .008), (.23, .000), (.29, -.004), (.335, .002), (.342, .008), (.335, .013), (.29, .008), (.23, .012), (.190, .016)], paja, onda=.030)
-        s.cinta = torno('cinta', [(.1805, .030), (.1900, .026), (.1790, .066), (.1660, .068)], verde); T = Matrix.Translation((0, .012, 1.525)) @ eu(.10).to_4x4(); s.fijos = [(s.sombrero, 'cabeza', T), (s.cinta, 'cabeza', T)]
+        s.cinta = torno('cinta', [(.1780, .002), (.1935, .004), (.1920, .028), (.1790, .066), (.1660, .068)], verde); T = Matrix.Translation((0, .012, 1.525)) @ eu(.10).to_4x4(); s.fijos = [(s.sombrero, 'cabeza', T), (s.cinta, 'cabeza', T)]
         mo = dict(M, iris=liso('iris_c', (.13, .055, .02), .12, 1.), parpado=pi); s.ojos = [Ojo((x*.070, -.142, 1.455), .044, mo, x*.10, .60) for x in (-1, 1)]
         s.cejas = [Pieza('ceja', [C('cabeza', (x*.040, -.182, 1.517), (x*.105, -.158, 1.520), .013, .009)], pelo, .01, .005) for x in (-1, 1)]
         # mano cerrada: el mango pasa por el eje Z local, el antebrazo llega desde -X
-        g = [S('m', (-.034, 0, 0), (.036, .034, .050)), C('m', (-.085, 0, 0), (-.045, 0, 0), .037, .036)]
+        g = [S('m', (-.034, 0, 0), (.036, .034, .050)), C('m', (-.078, 0, 0), (-.045, 0, 0), .037, .036)]
         for k in range(4):
             z = (k-1.5)*.025; an = np.radians([165, 95, 25, -45, -110]); p = [(.034*math.cos(a)*1.1, .034*math.sin(a), z) for a in an]; g += [C('m', p[i], p[i+1], .0145, .0135) for i in range(4)]
         g += [C('m', (-.040, -.022, .030), (-.005, -.046, .048), .016, .015), C('m', (-.005, -.046, .048), (.026, -.040, .040), .015, .013)]
@@ -183,10 +184,12 @@ class Campesino:
         for x, l, pie, (mano, eje) in ((1, 'D', pies[0], manos[0]), (-1, 'I', pies[1], manos[1])):
             e = lambda p: Vector((p[0]*x, p[1], p[2])); a = H['cadera'] @ e(s.P1); tob = Vector(pie)+Vector((0, 0, .085)); r, tob = ik(a, tob, (s.R1-s.P1).dot(s.R1-s.P1)**.5, np.linalg.norm(s.T1-s.R1), F+G @ Vector((x*.35, 0, 0))); n0 = Vector((0, -1, 0)); nf = F
             H['muslo'+l] = lleva(e(s.P1), e(s.R1)-e(s.P1), n0, a, r-a, nf); H['pierna'+l] = lleva(e(s.R1), e(s.T1)-e(s.R1), n0, r, tob-r, nf); H['pie'+l] = Matrix.Translation(tob) @ (G @ eu(0, 0, x*.35)).to_4x4() @ Matrix.Translation(-e(s.T1))
-            a = H['pecho'] @ e(s.H1); mano = Vector(mano); eje = Vector(eje).normalized(); v = mano-a; v = v-eje*v.dot(eje); v.normalize(); mu = mano-v*s.MU
-            polo = H['pecho'].to_3x3() @ Vector((x*.75, .55, -.55)); c, mu2 = ik(a, mu, s.HO, s.CO, polo); n = polo
-            H['brazo'+l] = lleva(e(s.H1), e(s.K1)-e(s.H1), Vector((0, 1, 0)), a, c-a, n); H['ante'+l] = lleva(e(s.K1), e(s.W1)-e(s.K1), Vector((0, 1, 0)), c, mu2-c, n)
-            f = (mano-c); xh = (f-eje*f.dot(eje)).normalized(); zh = eje if eje.z > 0 else -eje; yh = zh.cross(xh); Hm = Matrix((xh, yh, zh)).transposed().to_4x4(); Hm.translation = mu2+(mano-mu); s.manos[0 if x > 0 else 1].posar({'m': Hm @ (Matrix.Scale(-1, 4, (0, 1, 0)) if x > 0 else Matrix())})
+            a = H['pecho'] @ e(s.H1); mano = Vector(mano); eje = Vector(eje).normalized(); zh = eje if eje.z > 0 else -eje; orto = lambda f: (f-zh*f.dot(zh)).normalized(); xh = orto(mano-a)
+            polo = H['pecho'].to_3x3() @ Vector((1.25, .25, -.40) if x > 0 else (-.75, .55, -.55))
+            for _ in range(8): c, mu = ik(a, mano-xh*s.MU, s.HO, s.CO, polo); xh = (xh+orto(mu-c)).normalized()
+            c, mu = ik(a, mano-xh*s.MU, s.HO, s.CO, polo); n = polo; s.brazos[l] = (a, c, mu, H['pecho'].copy(), (mu-c).angle(xh))
+            H['brazo'+l] = lleva(e(s.H1), e(s.K1)-e(s.H1), Vector((0, 1, 0)), a, c-a, n); H['ante'+l] = lleva(e(s.K1), e(s.W1)-e(s.K1), Vector((0, 1, 0)), c, mu-c, n)
+            yh = zh.cross(xh); Hm = Matrix((xh, yh, zh)).transposed().to_4x4(); Hm.translation = mu+xh*s.MU; s.manos[0 if x > 0 else 1].posar({'m': Hm @ (Matrix.Scale(-1, 4, (0, 1, 0)) if x > 0 else Matrix())})
         for p in s.piezas: p.posar(H)
         for o, h, m0 in s.fijos: o.matrix_world = H[h] @ m0
         for o in s.ojos: o.posar(H['cabeza'], mira, cierra, .25-.2*cejas)
