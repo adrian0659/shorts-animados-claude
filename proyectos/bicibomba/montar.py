@@ -4,9 +4,9 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from tomas import TOMAS, TOTAL, FPS
 os.chdir(os.path.dirname(os.path.abspath(__file__))); FU = sys.argv[1]; BORR = '--borrador' in sys.argv; W, H, SR = 1080, 1920, 44100; DUR = TOTAL/FPS
-TIT = [(0, 'NO TIRES ESA BICI', 'SACA AGUA'), (7.29, 'HAZ TU BOMBA DE AGUA', 'CON UNA BICICLETA'), (54.75, 'SI NO SUBE EL AGUA', 'REVISA ESTO')]
-AVISOS = [(3.15, 3.93, 'SIN MOTOR'), (4.10, 4.80, 'SIN LUZ'), (4.95, 6.04, 'SIN GASOLINA'), (14.3, 15.5, 'HASTA 10 METROS'), (15.9, 17.5, 'TUBO DE 1 PULGADA'), (19.8, 21.4, '1 MILÍMETRO MENOS'), (23.5, 26.42, 'UN DISCO CADA METRO'), (29.9, 32.0, 'GUÍA REDONDA'), (36.4, 38.62, 'BAJO EL AGUA'), (42.6, 44.3, 'GOMA VIEJA'), (56.4, 58.3, 'MUY FLOJO'), (58.75, 60.67, 'MUY APRETADO')]      # letrero verde
-PASOS = [(17.6, 26.42, '1'), (26.54, 33.29, '2'), (33.38, 38.62, '3'), (38.72, 48.58, '4'), (48.66, 54.75, '5')]      # numero grande
+TIT = [(0, 'NO TIRES ESA BICI', 'SACA AGUA'), (7.29, 'HAZ TU BOMBA DE AGUA', 'CON UNA BICICLETA'), (54.75, 'SI NO SUBE EL AGUA', 'REVISA ESTO'), (60.66, 'ANTES DE USARLA', 'OJO CON ESTO'), (67.91, 'AGUA SIN GASTAR', 'SOLO PEDALEANDO')]
+AVISOS = [(3.15, 3.93, 'SIN MOTOR'), (4.10, 4.80, 'SIN LUZ'), (4.95, 6.04, 'SIN GASOLINA'), (14.3, 15.46, 'HASTA 10 METROS'), (15.9, 17.5, 'TUBO DE 1 PULGADA'), (19.8, 21.4, '1 MILÍMETRO MENOS'), (23.5, 26.38, 'UN DISCO CADA METRO'), (29.9, 32.0, 'GUÍA REDONDA'), (36.4, 38.58, 'BAJO EL AGUA'), (42.6, 44.3, 'GOMA VIEJA'), (56.4, 58.3, 'MUY FLOJO'), (58.75, 60.64, 'MUY APRETADO')]      # letrero verde
+PASOS = [(17.6, 26.38, '1'), (26.54, 33.25, '2'), (33.38, 38.58, '3'), (38.72, 48.54, '4'), (48.66, 54.71, '5')]      # numero grande
 # ---------- subtitulos: reparto que respeta la puntuacion ----------
 g = open('guion.md').read().split('## Voz')[1].split('## Escenas')[0]; p = ' '.join(re.sub(r'^\d+\. ', '', l) for l in g.strip().splitlines() if re.match(r'\d+\. ', l)).split()
 w = json.load(open('audio/palabras.json')); norm = lambda s: re.sub(r'\W', '', s.lower()); ini = [None]*len(p)
@@ -25,7 +25,7 @@ for j in range(len(p)):
             if co < mejor[y][0]: mejor[y] = (co, x)
     y = m; l = []
     while y: x = mejor[y][1]; l.insert(0, idx[x:y]); y = x
-    for a in l: s = re.sub(r'[.,:;]+$', '', ' '.join(p[q] for q in a)); SUB.append((max(ini[a[0]]-.05, 0), s[0].upper()+s[1:]))
+    for a in l: s = re.sub(r'[.,:;]+$', '', ' '.join(p[q] for q in a)); SUB.append((max(ini[a[0]]-.05, 0), re.sub(r'^(\W*)(\w)', lambda m: m[1]+m[2].upper(), s)))
 print(' | '.join(f'{a:.1f} {s}' for a, s in SUB))
 # ---------- sonido ----------
 n = TOTAL*SR//FPS; T = np.arange(n)/SR; sfx = np.zeros(n); rng = np.random.default_rng(4)

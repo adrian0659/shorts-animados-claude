@@ -65,7 +65,7 @@ elif E in ('a2', 'a3', 'g1', 'g2', 'g3', 'i1', 'i4'):
             t1, t2 = .55, 1.05; a = 6+(2*math.pi*.7*(min(t, t1)+(.5*(t2-t1)*(1-(1-min(max(t-t1, 0)/(t2-t1), 1))**2)))); r = max(t-1.35, 0); vr = 2*math.pi*1.35; a -= vr*(r**2/1.2 if r < .6 else .3+r-.6)*(1-.0*r) if r > 0 else 0
             cae = sv(t, 1.35, 3.3); su = 9 if t < 1.35 else ZTE+(NA-ZTE)*cae; s = 1-sv(t, .6, 1.2); so = sv(t, 1.25, 1.6); as_ = sv(t, 1.3, 1.6)
             comun_(t, a, su, s, .19, fuerza=1-so, suelta=so, cabeza=(.05+.12*as_, .06*math.sin(t*9)*as_, -1.1), mira=(-.05, -.30*as_*(1-sv(t, 2.9, 3.3))), cierra=parp(t, .4, 1.4, 3.1), cejas=1.*as_+.3, sonrie=.5+.25*sv(t, 3.0, 3.4)-.35*as_, tor=-.10*as_)
-            camara(-.03, YB, .50, 3.1-.35*sv(t, 1.0, 2.2), 6-4*t/D, 6.5)
+            camara(-.03, YB, .62, 3.15-.28*sv(t, 1.0, 2.2), 6-4*t/D, 6.5)
     else:      # final: toda la familia
         camp = Campesino(M); se = Persona(M, 'senora'); na = Persona(M, 'nina'); do = Perro(M); ga = Gallina(M); v1, v2 = vaso(), vaso()
         def estado(t):
@@ -100,7 +100,7 @@ elif E == 'b2':      # hasta diez metros
     terreno(); Pozo(); camp = Campesino(M); md = Medida(ZTP-ZFP, .016); dg = Perro(M)
     def estado(t):
         k = sv(t, .15, .75); md.pon((XW-RMP-.17, YC-.10, (ZTP+ZFP)/2+(1-k)*(ZTP-ZFP)/2), k, True); actuar(camp, XW, .30, 0, 0, 1, 1, (0, 0, -.06), (.36, 0, 0), (.08, .06*math.sin(t*3), 0), [(Vector((XW+.36, .10, .74)), (0, 1, .1)), (Vector((XW-.36, .10, .74)), (0, 1, .1))], mira=(0, -.35), cierra=parp(t, 1.1), cejas=.8, sonrie=.4)
-        dg.posar(T3(.55, .18, 0) @ Matrix.Rotation(-.75, 4, 'Z'), t, (.30, 0, -.2), (0, -.3), parp(t, .6), .8); camara(-.06, YB, .32, 3.35-.15*t/D, 4, 7)
+        dg.posar(T3(.55, .18, 0) @ Matrix.Rotation(-.75, 4, 'Z'), t, (.30, 0, -.2), (0, -.3), parp(t, .6), .8); camara(-.06, YB, .47, 3.45-.15*t/D, 4, 7)
 elif E in ('b3', 'c1'):      # la boca del tubo, muy de cerca
     c = Campo(-1.6, llano=2.4, patio=1.2); c.adornos(1500); c.casa(-2.6, 12.); R1, R2 = .148, .166; Z = 1.0; giro('pvc', [(R1, 0), (R2, 0), (R2, 1.3), (R1, 1.3)], M['pvc'], n=96).matrix_world = T3(0, 0, Z) @ Matrix.Rotation(-math.pi/2, 4, 'X')
     for y in (.35, 1.05): caja((0, y, (Z-R2)/2-.02), (.30, .10, Z-R2), M['madera']); [caja((g*.15, y, Z-R2+.02), (.06, .10, .14), M['madera']) for g in (-1, 1)]
@@ -117,7 +117,7 @@ elif E in ('b3', 'c1'):      # la boca del tubo, muy de cerca
             for i, (a_, b_) in enumerate(fl):      # cuatro flechas senalan el huequito
                 an = math.pi/4+i*math.pi/2; q = Vector((math.cos(an), 0, math.sin(an)))*(R1+.045+.012*math.sin(t*9))+Vector((0, -.05, Z)); W = Matrix.Translation(q) @ Vector((-math.cos(an), 0, -math.sin(an))).to_track_quat('Z', 'Y').to_matrix().to_4x4() @ Matrix.Scale(max(k, .001), 4)
                 for o in (a_, b_): o.hide_render = k < .03; o.matrix_world = W
-            camara(-.10*(1-va), -.05, Z+.005, 1.12-.24*sv(t, vz(19.6), vz(20.6))+.10*de, 18-4*t/D, 9, 3.6)
+            camara(-.27*(1-va), -.05, Z+.005, 1.12+.42*(1-va)-.24*sv(t, vz(19.6), vz(20.6))+.10*de, 18-4*t/D, 9, 3.6)
 elif E == 'c2':      # un disco cada metro, con sus nudos
     campo_llano(-.95); camp = Campesino(M); Z = 1.02; cu = barra((-1.5, 0, Z), (1.5, 0, Z), .0145, M['cuerda'], n=10); di = [giro('disco', [(0, -.013), (.075, -.013), (.075, .013), (0, .013)], M['disco'], n=48) for _ in (0, 1)]; nu = [[bolita('nudo', (.026, .034, .034), M['cuerda'], 4) for _ in (0, 1)] for _ in (0, 1)]
     for l in nu:
@@ -147,7 +147,7 @@ elif E == 'e':      # todo baja al pozo
         sa.pon((GUIA[0], YB-.06, NA), (0, -.05, .75), t-tc, 1. if tc < t < tc+.45 else 0, .45, .35)
         actuar(camp, XW+.25, .28, 0, -.25, 1, 1, (0, 0, -.03), (.28, 0, 0), (.22, .04*math.sin(t*3), 0), [(r+Vector((0, 0, w)), (0, -.15, 1)), (q+Vector((0, 0, -w)), (0, -.15, 1))], mira=(0, -.38), cierra=parp(t, 1.0, 3.3), cejas=.3, sonrie=.3)
         actuar(no, .77, .12, 0, -.65, .74, 1.1, (0, 0, 0), (.34, 0, 0), (.22, 0, 0), None, mira=(-.1, -.35), cierra=parp(t, 1.7, 4.), cejas=1., sonrie=.6); do.posar(T3(-.84, .22, 0) @ Matrix.Rotation(.85, 4, 'Z'), t, (.22, 0, .1), (0, -.3), parp(t, .8, 3.), 1.)
-        camara(-.05, YB, cl(t, (0, .46), (vz(34.5), .44), (D, .22)), cl(t, (0, 3.35), (D, 3.15)), 4-3*t/D, 6.5)
+        camara(-.05, YB, cl(t, (0, .46), (vz(34.5), .50), (D, .45)), cl(t, (0, 3.45), (D, 3.45)), 4-3*t/D, 6.5)
 elif E in ('f1', 'f2', 'f3'):
     terreno(); Pozo(); soporte(); camp = Campesino(M); bo = Bomba(); QJ = float(np.interp(-.24, -bo.P[100:155, 1], bo.Lq[100:155])); QA = float(np.interp(ZTE+.07, bo.P[:60, 1], bo.Lq[:60])); RZ_ = Matrix.Rotation(math.pi/2, 4, 'X')
     def quieta_():
@@ -157,7 +157,7 @@ elif E in ('f1', 'f2', 'f3'):
     if E == 'f1':
         def estado(t):
             quieta_(); bo.traza(QJ, bo.L+QA); bo.discos(.05); c = min(t/.42, 1); z = .30*(1-c*c)+(.035*abs(math.sin(math.pi*(t-.42)/.2)) if .42 < t < .62 else 0); em = .014*math.sin((t-1.2)*22)*sv(t, 1.15, 1.3)*(1-sv(t, 1.75, 2.0)); G = T3(0, 0, z) @ Matrix.Translation((X0, YB, .2)) @ Matrix.Rotation(em, 4, 'X') @ T3(-X0, -YB, -.2); bi.pon(2.2, 0., G); a_ = G @ W_(-.19, -.03, .80); b_ = G @ W_(.345, .13, .985)
-            actuar(camp, X0-.02, .36, 0, 0, 1, 1, (0, 0, -.02), (.20+.10*z, 0, 0), (.12-.10*sv(t, 1.9, 2.2), 0, .10), [(b_, (1, 0, .02)), (a_, (0, 1, .1))], mira=(0, -.35*(1-sv(t, 1.9, 2.2))), cierra=parp(t, .5, 1.9), cejas=.4+.5*sv(t, 1.9, 2.2), sonrie=.3+.5*sv(t, 1.9, 2.2)); camara(.02, YB, .62, 2.85-.15*t/D, 6-4*t/D, 7)
+            actuar(camp, X0-.02, .36, 0, 0, 1, 1, (0, 0, -.02), (.20+.10*z, 0, 0), (.12-.10*sv(t, 1.9, 2.2), 0, .10), [(b_, (1, 0, .02)), (a_, (0, 1, .1))], mira=(0, -.35*(1-sv(t, 1.9, 2.2))), cierra=parp(t, .5, 1.9), cejas=.4+.5*sv(t, 1.9, 2.2), sonrie=.3+.5*sv(t, 1.9, 2.2)); camara(.02, YB, .74, 2.95-.15*t/D, 6-4*t/D, 7)
     elif E == 'f2':
         a = np.linspace(0, 2*math.pi, 14, endpoint=False); ll = giro('llanta', [((RR+.018+.026*math.cos(q))*E_, .026*math.sin(q)*E_) for q in a], M['goma'], n=90); bi.ra.o[1].hide_render = True; C0 = Vector((XW, YB, ZE)); RF = (RR+.004)*E_; tira = caja((0, 0, 0), (1, .052, .010), M['goma'], bis=.1); X = [None]; cam_y = YB
         def estado(t):
@@ -168,12 +168,12 @@ elif E in ('f1', 'f2', 'f3'):
             if th > .03: X[0] = giro('forro', pf, M['goma'], math.pi/2, math.pi/2+min(th, 2*math.pi-1e-3), 90); X[0].matrix_world = Matrix.Translation(C0) @ Matrix.Rotation(gi, 4, 'Y') @ RZ_
             qt = 1-th/(2*math.pi); L = .16+.30*qt; es = sv(t, vz(42.0), vz(42.5)); ti = es > .02 and th < 2*math.pi-.05; tira.hide_render = not ti; P = C0+Vector((0, 0, RF)); d = Vector((-1, 0, .42)).normalized(); A_ = P+d*(.5*(1-es)); tira.matrix_world = Matrix.Translation(A_+d*L/2) @ Matrix.Rotation(math.atan2(.42, 1), 4, 'Y') @ Matrix.Diagonal((L, 1, 1, 1))
             m = A_+d*L if ti else C0+Vector((-.36, .10, .32)); su = sv(t, vz(44.3), vz(44.8)); m = m.lerp(Vector((XW-.40, .10, .95)), su); m1 = C0+Vector((.20, .16, .42))
-            actuar(camp, XW-.02, .42, 0, 0, 1, 1, (0, 0, -.14), (.30, 0, 0), (.18-.12*su, 0, -.10), [(m1, (0, 1, .1)), (m, (0, 1, .3))], mira=(-.05, -.42*(1-su)), cierra=parp(t, 1.1, 3.4), cejas=.4+.5*su, sonrie=.3+.5*su, pies=((.16, .05, 0), (-.16, .05, 0))); camara(XW-.0, YB, .76, 2.12-.12*sv(t, .8, 1.6), 5-3*t/D, 7, 3.)
+            actuar(camp, XW-.02, .42, 0, 0, 1, 1, (0, 0, -.14), (.30, 0, 0), (.18-.12*su, 0, -.10), [(m1, (0, 1, .1)), (m, (0, 1, .3))], mira=(-.05, -.42*(1-su)), cierra=parp(t, 1.1, 3.4), cejas=.4+.5*su, sonrie=.3+.5*su, pies=((.16, .05, 0), (-.16, .05, 0))); camara(XW-.0, YB, .82, 2.16-.12*sv(t, .8, 1.6), 5-3*t/D, 7, 3.)
     else:
         nu = bolita('union', (.030, .026, .030), M['cuerda'], 4); [setattr(v, 'co', v.co*(1+.2*math.sin(v.co.z*300+v.co.x*170))) for v in nu.data.vertices]; PJ = Vector((bo.en(QJ)[0], YB, bo.en(QJ)[1]))
         def estado(t):
             quieta_(); f = cl(t, (0, QA), (.12, QA+.02), (vz(47.0), QJ-.16), (vz(47.65), QJ-.002), (9, QJ-.002)); bo.traza(QJ, bo.L+f); bo.discos(.05); bi.pon(2.2, 0.); k = sv(t, vz(47.65), vz(47.85)); nu.hide_render = k < .03; nu.matrix_world = Matrix.Translation(PJ) @ Matrix.Scale(max(k*(1+.6*math.sin(k*math.pi)), .01), 4); x, z = bo.en(f); m = Vector((x, YB, z+.01)); su = sv(t, vz(47.95), vz(48.4)); m = m.lerp(Vector((XW+.42, .05, 1.0)), su); m2 = Vector((XW-.30, .16, .80)).lerp(PJ+Vector((.03, .02, -.05)), 0)
-            actuar(camp, XW+.05, .36, 0, 0, 1, 1, (0, 0, -.14), (.34-.12*su, 0, 0), (.15-.12*su, 0, .05), [(m, (0, 1, .2)), (m2, (0, 1, .1))], mira=(.05, -.42*(1-su)), cierra=parp(t, .9, 2.2), cejas=.4+.5*su, sonrie=.35+.5*su, pies=((.16, .05, 0), (-.16, .05, 0))); camara(XW+.04, YB, .75, 2.10-.08*t/D, -2+5*t/D, 7, 3.)
+            actuar(camp, XW+.05, .36, 0, 0, 1, 1, (0, 0, -.14), (.34-.12*su, 0, 0), (.15-.12*su, 0, .05), [(m, (0, 1, .2)), (m2, (0, 1, .1))], mira=(.05, -.42*(1-su)), cierra=parp(t, .9, 2.2), cejas=.4+.5*su, sonrie=.35+.5*su, pies=((.16, .05, 0), (-.16, .05, 0))); camara(XW+.04, YB, .81, 2.14-.08*t/D, -2+5*t/D, 7, 3.)
 elif E == 'h':      # disco flojo y disco apretado
     c = Campo(-1.9, llano=2.6, patio=1.2); c.adornos(1500); c.casa(-2.8, 12.); R_ = .135; ZA, ZB = .42, 1.62; caja((0, .12, ZA-.06), (1.0, .42, .10), M['madera'], bis=.1); caja((0, .12, .18), (.80, .30, .36), M['madera'], bis=.05); XT_ = (-.24, .24); X = equis(.05)
     for x in XT_: medio_tubo([[x, 0, z] for z in np.linspace(ZA, ZB, 6)], R_, M['tubo'], .016); [giro('aro', [(R_+.012, z-.02), (R_+.030, z-.02), (R_+.030, z+.02), (R_+.012, z+.02)], M['pvc'], 0., math.pi).__setattr__('location', (x, 0, 0)) for z in (ZA+.02, ZB-.02)]; barra((x, 0, ZA-.02), (x, 0, 2.6), .012, M['cuerda'])
@@ -188,14 +188,14 @@ elif E == 'h':      # disco flojo y disco apretado
         for i, (o, a_, f, r) in enumerate(go): u = (t*1.9+f) % 1; o.hide_render = not fl; an = a_ if math.sin(a_) < .3 else -a_; o.scale = (r*.8, r*.8, r*1.5); o.location = (XT_[0]+.112*math.cos(an), .112*math.sin(an)*.8, z1-.02-dz*u**1.6)
         for i, h_ in enumerate(hil): an = math.pi+math.pi*(i+.5)/7; h_.o.hide_render = not fl; q = np.linspace(0, 1, 12); h_.pon(np.stack([XT_[0]+.114*math.cos(an)+.004*np.sin(q*9+t*30+i), .114*math.sin(an)+0*q, z1+.05-(.10+.55*dz)*q], 1), .011*(1-.75*q)*(1+.2*np.sin(q*12-t*40+i)))
         for i, o in enumerate(ch): an = [.35, 0, -.35, math.pi-.35, math.pi, math.pi+.35][i]; k = tr*(.6+.4*math.sin(t*30+i*2)); o.hide_render = tr < .05; o.matrix_world = T3(XT_[1]+(R_+.045)*math.cos(an)*1.0, -.03, z2+(R_+.045)*math.sin(an)) @ Vector((math.cos(an), 0, math.sin(an))).to_track_quat('Z', 'Y').to_matrix().to_4x4() @ Matrix.Scale(max(k, .01), 4)
-        pr = sv(t, vz(57.6), vz(58.2)); s2 = t > vz(58.35); k = sv(t, vz(57.5), vz(57.68)) if not s2 else sv(t, vz(59.85), vz(60.03)); X((XT_[1 if s2 else 0], -.24, (z2 if s2 else z1)+.40), .26, k if not (vz(58.2) < t < vz(58.35)) else 0); camara(cl(t, (0, 0), (.7, -.16), (vz(57.8), -.16), (vz(58.5), .18), (9, .18)), 0, cl(t, (0, .98), (9, .98)), cl(t, (0, 1.95), (.8, 1.50), (vz(57.8), 1.42), (vz(58.5), 1.42), (9, 1.36)), 3-5*t/D, 5, 3.4)
+        pr = sv(t, vz(57.6), vz(58.2)); s2 = t > vz(58.35); k = sv(t, vz(57.5), vz(57.68)) if not s2 else sv(t, vz(59.85), vz(60.03)); X((XT_[1 if s2 else 0], -.24, z2+.30 if s2 else z1-.26), .26, k if not (vz(58.2) < t < vz(58.35)) else 0); camara(cl(t, (0, 0), (.7, -.16), (vz(57.8), -.16), (vz(58.5), .18), (9, .18)), 0, cl(t, (0, .98), (9, .98)), cl(t, (0, 1.95), (.8, 1.50), (vz(57.8), 1.42), (vz(58.5), 1.42), (9, 1.36)), 3-5*t/D, 5, 3.4)
 elif E == 'i2':      # tapa del pozo
     c = Campo(-.95, llano=2.2, patio=1.4); c.adornos(3000, libre=lambda x, y: math.hypot(x, y-.05) < .55); c.casa(-3.0, 12.); camp = Campesino(M); Y0 = .05; giro('brocal', [(.34, -.1), (.46, -.1), (.46, .34), (.34, .34)], M['cemento']).location = (0, Y0, 0); giro('dentro', [(0, .02), (.34, .02), (.34, .03), (0, .03)], M['negro']).location = (0, Y0, 0); g = Grupo(); g.abre()
     for i in range(7): x = -.42+.14*i; w = 2*math.sqrt(max(.50**2-x*x, .02)); caja((x, 0, .022), (.132, w, .044), M['madera'], bis=.12)
     for y in (-.20, .20): caja((0, y, .060), (.84, .07, .035), M['madera'], bis=.1)
     g.cierra(); g.mov = set()
     def estado(t):
-        k = sv(t, .0, .42); z = .345+.42*(1-k*k)+(.02*abs(math.sin(math.pi*(t-.42)/.14)) if .42 < t < .56 else 0); W = T3(0, Y0+.05*(1-k), z) @ Matrix.Rotation(-.35*(1-k), 4, 'X'); g.mueve(W); f = sv(t, .5, .75); actuar(camp, 0, .78, 0, 0, 1, 1, (0, 0, -.16*k+.10*k*f), (.62*k+.15-.35*f, 0, 0), (.0, 0, 0), [((W @ Vector((.40, .18, .06))).lerp(Vector((.42, .55, .95)), f), (0, 1, .1)), ((W @ Vector((-.40, .18, .06))).lerp(Vector((-.42, .55, .95)), f), (0, 1, .1))], mira=(0, -.25*(1-f)), cejas=.5+.4*f, sonrie=.4+.4*f); camara(0, .2, .78, 2.45-.1*t/D, -4, 11, 2.8)
+        k = sv(t, .0, .42); z = .345+.42*(1-k*k)+(.02*abs(math.sin(math.pi*(t-.42)/.14)) if .42 < t < .56 else 0); W = T3(0, Y0+.05*(1-k), z) @ Matrix.Rotation(-.35*(1-k), 4, 'X'); g.mueve(W); f = sv(t, .5, .75); actuar(camp, 0, .78, 0, 0, 1, 1, (0, 0, -.16*k+.10*k*f), (.62*k+.15-.35*f, 0, 0), (.0, 0, 0), [((W @ Vector((.40, .18, .06))).lerp(Vector((.42, .55, .95)), f), (0, 1, .1)), ((W @ Vector((-.40, .18, .06))).lerp(Vector((-.42, .55, .95)), f), (0, 1, .1))], mira=(0, -.25*(1-f)), cejas=.5+.4*f, sonrie=.4+.4*f); camara(0, .2, .90, 2.55-.1*t/D, -4, 11, 2.8)
 elif E == 'i3':      # hervir el agua
     k = Cocina(); s = Persona(M, 'senora'); k.sopa.data.materials.clear(); k.sopa.data.materials.append(M['aguac']); bu = [bolita('hb', 1, M['aguac'], 3) for _ in range(14)]
     def estado(t):
