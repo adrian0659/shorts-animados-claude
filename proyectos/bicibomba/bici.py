@@ -1,7 +1,8 @@
 """Bicibomba: pozo en corte, bicicleta, cuerda con discos y nino pedaleando."""
 import os, sys
 AQUI_B = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(os.path.dirname(AQUI_B), 'biogas'))
-from comun import *
+import comun; from comun import *
+comun.CULTIVO = 'maiz'; M['espiga'] = m_liso('espiga', (.44, .38, .12), (.66, .55, .20), 30)
 # ---------- medidas (mundo) ----------
 YC, YB = -.30, -.17                 # plano del corte; plano de la bicicleta
 XW = -.12                           # centro del pozo = eje de la rueda de atras
@@ -45,8 +46,17 @@ class Rueda:
         W = Matrix.Translation(c) @ Matrix.Rotation(th, 4, 'Y') @ Matrix.Rotation(math.pi/2, 4, 'X')
         for o in s.o: o.matrix_world = W
         s.v.matrix_world = W @ T3(s.r*.62*E_, 0, .012)
-class Bici:
-    def __init__(s):
+class Grupo:
+    """Recuerda las piezas creadas entre abre() y cierra() para moverlas todas juntas con una matriz."""
+    def abre(s): s._a = set(sc.collection.objects)
+    def cierra(s): bpy.context.view_layer.update(); s.pz = [(o, o.matrix_world.copy()) for o in sc.collection.objects if o not in s._a]; s.nom = {o for o, _ in s.pz}
+    def mueve(s, G):      # fijas: desde su sitio; moviles: ya puestas en este cuadro
+        for o, m0 in s.pz: o.matrix_world = G @ (o.matrix_world if o in s.mov else m0)
+    def ver(s, si):
+        for o, _ in s.pz: o.hide_render = not si
+class Bici(Grupo):
+    def __init__(s, vieja=False):
+        s.abre()
         b = lambda p, q, r, ma='marco', r2=None: barra(W_(*p), W_(*q), r*E_, M[ma], r2 and r2*E_)
         SI, CB = (-.185, 0, .70), (.36, 0, .72)        # punta del tubo del asiento, cabeza de la direccion
         b((0, 0, HB), SI, .017); b((0, 0, HB), (.385, 0, .60), .021); b((-.165, 0, .655), CB, .018); b((.392, 0, .56), (.345, 0, .80), .023)
@@ -66,11 +76,11 @@ class Bici:
         P.append(P[0]); P = np.array(P); L = np.r_[0, np.cumsum(np.hypot(*np.diff(P, axis=0).T))]; s.LC = L[-1]; s.cad = lambda q: (np.interp(q % s.LC, L, P[:, 0]), np.interp(q % s.LC, L, P[:, 1]))
         s.esl = [caja((0, 0, 0), (.021, .010, .011), M['cadena'], bis=.2) for _ in range(46)]
         s.bie = [caja((0, 0, 0), (.024, .018, CK+.03), M['metal'], bis=.3) for _ in (0, 1)]; s.ped = [caja((0, 0, 0), (.075, .080, .020), M['goma']) for _ in (0, 1)]
-        s.ra, s.rd = Rueda(RR, False), Rueda(RL-.042, True)
+        s.ra, s.rd = (Rueda(RL-.042, True) if vieja else Rueda(RR, False)), Rueda(RL-.042, True); s.cierra(); s.mov = set(s.plato+[s.pin, s.ra.v, s.rd.v]+s.hp+s.esl+s.bie+s.ped+s.ra.o+s.rd.o)
     def pedal(s, a, g):      # g=-1 lado de la camara
         q = a+(0 if g < 0 else math.pi); return CK*math.sin(q), HB+CK*math.cos(q)
-    def pon(s, a):
-        th = a*REL; s.ra.pon(W_(FT, 0, RL), th); s.rd.pon(W_(FD, 0, RL), 0.35); LA = -.050
+    def pon(s, a, th=None, G=None):
+        th = a*REL if th is None else th; s.ra.pon(W_(FT, 0, RL), th); s.rd.pon(W_(FD, 0, RL), 0.35); LA = -.050
         F = lambda f, lat, h, an: RAIZ @ T3(lat, -f, h) @ Matrix.Rotation(math.pi/2, 4, 'Z') @ Matrix.Rotation(-an, 4, 'Y')      # x local = atras, y = lado
         for i, o in enumerate(s.plato): o.matrix_world = F(0, LA, HB, -a-i*math.pi/3) @ (Matrix.Rotation(math.pi/2, 4, 'X') if True else Matrix())
         s.pin.matrix_world = F(FT, LA, RL, -th) @ Matrix.Rotation(math.pi/2, 4, 'X')
@@ -79,30 +89,40 @@ class Bici:
         for i, o in enumerate(s.esl): q = i/n*s.LC-a*.076; f, h = s.cad(q); f2, h2 = s.cad(q+.004); o.matrix_world = F(f, LA, h, 0) @ Matrix.Rotation(math.atan2(h2-h, f2-f), 4, 'Y')
         for i, g in enumerate((1, -1)):
             f, h = s.pedal(a, g); q = a+(0 if g < 0 else math.pi); s.bie[i].matrix_world = RAIZ @ T3(g*.072, -f/2, (h+HB)/2) @ Matrix.Rotation(q, 4, 'X'); s.ped[i].matrix_world = RAIZ @ T3(g*.122, -f, h)
+        if G is not None: s.mueve(G)
 def soporte():
     for y in (-.105, .105):
         for x in (-1, 1): barra((XW, YB+y, ZE), (XW+x*.335, YB+y*.95, ZTP+.02), .014, M['verde'])
         barra((XW-.20, YB+y*1.2, ZTP+.02+.40*(ZE-ZTP)), (XW+.20, YB+y*1.2, ZTP+.02+.40*(ZE-ZTP)), .010, M['verde'])
     x = X0+E_*FD; caja((x, YB, LIFT/2), (.30, .19, LIFT), M['madera'], bis=.08)
     for g in (-1, 1): caja((x+g*.105, YB, LIFT+.025), (.05, .12, .06), M['madera'], bis=.1)
-class Bomba:
-    """Tubo en corte, guia, cuerda con discos y agua que sube."""
-    def __init__(s):
-        medio_tubo([[XS, YB, z] for z in np.linspace(GUIA[1]+.055, ZTE-.04, 6)], RP, M['tubo'], .011); medio_tubo([[XS, YB, z] for z in np.linspace(ZTE-.055, ZTE+.055, 4)], RP+.012, M['tubo'], .012)
-        m = Malla(); tubo(m, [(XS-.045, YB, ZTE), (XS-.13, YB, ZTE), (XS-.195, YB, ZTE-.002), (XS-.228, YB, ZTE-.014), (XS-.242, YB, ZTE-.040)], .032, 20); poner('salida', m.a_mesh('salida', M['pvc'])); s.boca = V3(XS-.242, YB, ZTE-.040)
+class Bomba(Grupo):
+    """Tubo en corte, guia, cuerda con discos y agua que sube. te: con salida arriba. ruta: 'rueda' (cerrada) o 'suelta' (entra por arriba, da la vuelta y vuelve)."""
+    def __init__(s, te=True, ruta='rueda'):
+        s.abre()
+        medio_tubo([[XS, YB, z] for z in np.linspace(GUIA[1]+.055, ZTE-.04, 6)], RP, M['tubo'], .011); te and medio_tubo([[XS, YB, z] for z in np.linspace(ZTE-.055, ZTE+.055, 4)], RP+.012, M['tubo'], .012)
+        m = Malla(); te and tubo(m, [(XS-.045, YB, ZTE), (XS-.13, YB, ZTE), (XS-.195, YB, ZTE-.002), (XS-.228, YB, ZTE-.014), (XS-.242, YB, ZTE-.040)], .032, 20); poner('salida', m.a_mesh('salida', M['pvc'])); s.boca = V3(XS-.242, YB, ZTE-.040)
         m = Malla(); u = np.linspace(0, 1, 8); tubo(m, np.stack([0*u+XS, 0*u+YB, GUIA[1]+.055-.05*u], 1), RP+.006+.022*u**2, 24); f = m.f[0]; m.f[0] = f[np.array([m.v[0][q][:, 1].mean() > YB for q in f])]; poner('campana', m.a_mesh('campana', M['pvc']))
         o = giro('botella', [(0, -.075), (.052, -.075), (.052, .075), (0, .075)], M['verde'], n=32); o.matrix_world = T3(GUIA[0], YB+.03, GUIA[1]) @ Matrix.Rotation(math.pi/2, 4, 'X'); caja((GUIA[0]-.01, YB+.13, GUIA[1]+.03), (.26, .035, .26), M['madera'], bis=.1)
         z0 = GUIA[1]; P = [(XS, z) for z in np.linspace(z0, ZE, 60)]+[(XW-RC*math.cos(a), ZE+RC*math.sin(a)) for a in np.linspace(0, math.pi, 40)[1:]]+[(XW+RC+(GUIA[0]+.075-XW-RC)*u, ZE+(z0-ZE)*u) for u in np.linspace(0, 1, 60)[1:]]+[(GUIA[0]+.075*math.cos(a), z0-.075*math.sin(a)) for a in np.linspace(0, math.pi, 24)[1:]]
-        P = np.array(P); L = np.r_[0, np.cumsum(np.hypot(*np.diff(P, axis=0).T))]; s.L = L[-1]; s.P = P; s.en = lambda q: (np.interp(q % s.L, L, P[:, 0]), np.interp(q % s.L, L, P[:, 1]))
-        m = Malla(); tubo(m, np.stack([P[:, 0], 0*P[:, 0]+YB, P[:, 1]], 1), .0075, 8); poner('cuerda', m.a_mesh('cuerda', M['cuerda'])); s.n = round(s.L/.19); s.d = [giro('disco', [(0, -.008), (RP-.005, -.008), (RP-.005, .008), (0, .008)], M['disco'], n=28) for _ in range(s.n)]; s.nu = [[bolita('nudo', .0135, M['cuerda'], 3) for _ in (0, 1)] for _ in range(s.n)]
+        if ruta == 'suelta': P = [(XS, z) for z in np.linspace(ZTE+.9, z0, 90)]+[(GUIA[0]-.075*math.cos(a), z0-.075*math.sin(a)) for a in np.linspace(0, math.pi, 24)[1:]]+[(GUIA[0]+.075+.075*u, z0+2.0*u) for u in np.linspace(0, 1, 60)[1:]]
+        P = np.array(P); L = np.r_[0, np.cumsum(np.hypot(*np.diff(P, axis=0).T))]; s.L = L[-1]; s.P = P; s.Lq = L; s.cerrada = ruta == 'rueda'; s.en = lambda q: (np.interp(q % s.L, L, P[:, 0]), np.interp(q % s.L, L, P[:, 1]))
+        s.cu = Tubo('cuerda', M['cuerda'], 8); s.traza(0, s.L); s.n = round(s.L/.19); s.d = [giro('disco', [(0, -.008), (RP-.005, -.008), (RP-.005, .008), (0, .008)], M['disco'], n=28) for _ in range(s.n)]; s.nu = [[bolita('nudo', .0135, M['cuerda'], 3) for _ in (0, 1)] for _ in range(s.n)]
         s.ag = giro('columna', [(0, 0), (RP-.003, 0), (RP-.003, 1), (0, 1)], M['aguat'], n=32); s.te = giro('agua_te', [(0, -.045), (RP+.009, -.045), (RP+.009, .012), (0, .012)], M['aguat'], n=32); s.te.location = (XS, YB, ZTE)
-        s.ch = Tubo('chorro', M['aguac'], 14); s.go = [bolita('gota', 1, M['aguac'], 2) for _ in range(16)]
+        s.ch = Tubo('chorro', M['aguac'], 14); s.go = [bolita('gota', 1, M['aguac'], 2) for _ in range(16)]; s.cierra(); s.mov = set(s.d+[k for x in s.nu for k in x]+[s.ag])
+    def traza(s, q0, q1):      # dibuja la cuerda de q0 a q1
+        q = np.linspace(q0, q1-1e-4, max(int((q1-q0)/.018), 3)); s.tr = (q0, q1); P = np.array([(s.en(x)[0], YB, s.en(x)[1]) for x in q]); s.cu.pon(P, .0075)
+    def discos(s, av, G=None, paso=None):      # discos solo donde hay cuerda
+        for i, o in enumerate(s.d):
+            q = (i*(paso or s.L/s.n)+av); q = q % s.L if s.cerrada else q; ok = any(s.tr[0]+.01 < q+k*s.L < s.tr[1]-.01 for k in ((0, 1) if s.cerrada else (0,))); q = min(max(q, 0), s.L-.005) if not s.cerrada else q; x, z = s.en(q); x2, z2 = s.en(q+.004); T_ = Vector((x2-x, 0, z2-z)).normalized(); R_ = T_.to_track_quat('Z', 'Y').to_matrix().to_4x4(); o.matrix_world = Matrix.Translation((x, YB, z)) @ R_; o.hide_render = not ok
+            for g, k in zip((-1, 1), s.nu[i]): k.matrix_world = Matrix.Translation(Vector((x, YB, z))+T_*g*.017); k.hide_render = not ok
+        if G is not None:
+            s.ag.hide_render = s.te.hide_render = s.ch.o.hide_render = True
+            for o in s.go: o.hide_render = True
+            s.mueve(G)
     def pon(s, a, sube, sale, t, ycae):
         """a: angulo de pedal; sube: altura del agua; sale: 0..1 fuerza del chorro; ycae: altura donde cae"""
-        av = a*REL*RC
-        for i, o in enumerate(s.d):
-            q = i/s.n*s.L+av; x, z = s.en(q); x2, z2 = s.en(q+.004); T_ = Vector((x2-x, 0, z2-z)).normalized(); R_ = T_.to_track_quat('Z', 'Y').to_matrix().to_4x4(); o.matrix_world = Matrix.Translation((x, YB, z)) @ R_
-            for g, k in zip((-1, 1), s.nu[i]): k.matrix_world = Matrix.Translation(Vector((x, YB, z))+T_*g*.017)
+        s.discos(a*REL*RC)
         z0 = GUIA[1]+.02; s.ag.matrix_world = T3(XS, YB, z0) @ Matrix.Diagonal((1, 1, max(min(sube, ZTE-.045)-z0, .01), 1)); s.te.hide_render = sube < ZTE-.03
         s.ch.o.hide_render = sale < .03; b = s.boca
         if sale >= .03:
@@ -113,12 +133,12 @@ class Bomba:
             if sale >= .75: o.scale = (.010*(1-.5*u),)*3; o.location = Vector(fin)+Vector((.045*u*math.cos(an), .045*u*math.sin(an), .22*u-.26*u*u))
 class Nino(Persona):
     def __init__(s): super().__init__(M, 'nino')
-    def pedalea(s, bici, a, fuerza=1., cabeza=(0, 0, 0), mira=(0, 0), cierra=0., cejas=.5, sonrie=.5, tor=0.):
+    def pedalea(s, bici, a, fuerza=1., cabeza=(0, 0, 0), mira=(0, 0), cierra=0., cejas=.5, sonrie=.5, tor=0., suelta=0.):
         k = fuerza; pies, pun = [], []
         for g in (1, -1):
             f, h = bici.pedal(a, g); q = a+(0 if g < 0 else math.pi); inc = .10+.22*math.sin(q-.6)      # talon arriba al subir, plano al empujar
             inc *= .4+.6*k; dy, dz = .065, -.085      # la planta delantera va sobre el pedal
-            v = Vector((0, dy, .085+.012)); v = Vector((0, .065*math.cos(inc)+.085*math.sin(inc)*.0, .097+.065*math.sin(inc))); pies.append(Vector((g*.122, -f+v.y, h+v.z-.097))); pun.append(inc)
+            v = Vector((0, dy, .085+.012)); v = Vector((0, .065*math.cos(inc)+.085*math.sin(inc)*.0, .097+.065*math.sin(inc))); pies.append(Vector((g*.122, -f+v.y, h+v.z-.097)).lerp(Vector((g*.24, -.34, HB+.20)), suelta)); pun.append(inc*(1-suelta)-.35*suelta)
         ba = math.sin(a); cad = (.010*ba*k, .165, .880+.004*math.cos(2*a)*k)
         t = (.40+tor+.025*k*math.cos(2*a), .045*k*ba, .05*k*ba); m = [bici.mano[1], bici.mano[-1]]
         return s.posar(cad, 0, t, (cabeza[0]-.24-.03*k*math.cos(2*a), cabeza[1]-.03*k*ba, cabeza[2]), pies, m, mira, cierra, cejas, sonrie, raiz=RAIZ, cabezon=1.06, sentado=True, punta=pun)

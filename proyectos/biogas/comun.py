@@ -98,11 +98,13 @@ class Campo:
             for q in r0: q.co = q.co*(1+.30*noise.noise(q.co*1.7+c)+.22*noise.noise(q.co*5+c)+.16*noise.noise(q.co*13+c))+c
         bm.to_mesh(ic); bm.free(); ic.shade_smooth(); ic.materials.append(m_liso('copa', (.030, .085, .022), (.10, .19, .045), 6, .8))
         for _ in range(arboles): y = rg.uniform(20, 58); x = rg.uniform(-.5, .5)*y; o = poner('arbol', ic); o.location = (x, y, s.zs(x, y)-.3); o.scale = (rg.uniform(.4, .8),)*3; o.rotation_euler[2] = rg.uniform(0, 6)
-        var = []
+        var = []; mz = globals().get('CULTIVO') == 'maiz'
         for k in range(3):
             a, p, h = Malla(), Malla(), Malla()
-            for j in range(2): planta(a, p, h, (0, 0, 0), .75+.12*k, 1., 80+k*3+j, 18, .21, r0=.014, inc=(.3*(1-2*j), .1))
-            var.append((a.a_mesh('vt', M['tallo']), p.a_mesh('vp', M['pec']), h.a_mesh('vh', M['hoja'])))
+            for j in range(2 if not mz else 3):
+                if mz: maiz(a, p, h, (.26*(j-1), .10*math.sin(j*2+k), 0), 1.30+.12*((k+j) % 3), 80+k*3+j); continue
+                planta(a, p, h, (0, 0, 0), .75+.12*k, 1., 80+k*3+j, 18, .21, r0=.014, inc=(.3*(1-2*j), .1))
+            var.append((a.a_mesh('vt', M['tallo']), p.a_mesh('vp', M['espiga' if mz else 'pec']), h.a_mesh('vh', M['hoja'])))
         for _ in range(yuca):
             y = rg.uniform(3.7, 9); x = rg.uniform(-1, 1)*(1.0+.40*y); e = rg.uniform(.8, 1.35); r = rg.uniform(0, 6.28); v = var[rg.randrange(3)]
             if libre(x, y): continue

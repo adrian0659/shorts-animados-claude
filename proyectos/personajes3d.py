@@ -208,7 +208,7 @@ class Persona(Campesino):
         esp = lambda p, x: (p[0]*x, p[1], p[2]); L = ((1, 'D'), (-1, 'I')); falda = tipo != 'nino'; pi = m_piel(piel, [((x*.095, -.165, 1.385), .080, (.74, .25, .18)) for x in (-1, 1)])
         col = dict(senora=((.62, .055, .10), (.62, .055, .10)), nino=((.10, .42, .62), (.20, .15, .09)), nina=((.86, .62, .10), (.52, .16, .50)))[tipo]; ropa = tela('ropa', col[0], (.92, .88, .80), 7. if tipo == 'nino' else 0); baja = tela('baja', col[1])
         tor = [C('pecho', (0, .01, .93), (0, .01, 1.09), .140, .142), S('pecho', (0, 0, 1.10), (.195, .125, .105)), S('cadera', (0, -.01, .84), (.165, .15, .13))]+([S('pecho', (x*.068, -.085, 1.055), (.078, .070, .072)) for x in (-1, 1)] if tipo == 'senora' else [])
-        mang = [C('brazo'+l, esp(s.H1, x), esp(s.H1+d*.155, x), .078, .080) for x, l in L]; s.piezas = [Pieza('blusa', tor+mang, ropa, .05, .010, None, .03)]
+        mang = [C('brazo'+l, esp(s.H1, x), esp(s.H1+d*.155, x), .078, .080) for x, l in L]; s.piezas = [Pieza('blusa', tor+mang, ropa, .05, .010, (lambda P, q: np.maximum(q, .845-P[:, 2])) if tipo == 'nino' else None, .03)]
         s.piezas.append(Pieza('brazos', [g for x, l in L for g in (C('brazo'+l, esp(s.H1+d*.165, x), esp(s.K1, x), .046, .046), C('ante'+l, esp(s.K1, x), esp(s.W1, x), .047, .037))], pi, .03, .008, None, .03))
         if falda:
             fa = [C('cadera', (0, -.005, .86), (0, -.005, .72), .155, .185), C('cadera', (0, -.005, .72), (0, -.01, .46), .185, .235)]; pl = lambda P, q: np.maximum(np.maximum(q-.010*np.sin(11*np.arctan2(P[:, 1], P[:, 0]))*np.clip((.8-P[:, 2])/.3, 0, 1), .40-P[:, 2]), P[:, 2]-.90)

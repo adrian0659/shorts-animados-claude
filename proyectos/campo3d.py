@@ -85,6 +85,19 @@ def planta(tallo, pec, hojas, base, H, edad, sem, n=16, tam=.17, t=0., r0=.011, 
         D = HD.copy(); D[:, 2] = .5*rg.random()+.5*(1-tm if edad < 1 else fr*.6)
         hojas.mas(V+pp[-1], HF, D)
 
+def maiz(tallo, espiga, hojas, base, H, sem, n=11):
+    """Mata de maiz: tallo recto, hojas largas que se doblan, espiga arriba y una mazorca."""
+    rg = random.Random(sem); b = np.array(base, float); inc = np.array([rg.uniform(-.05, .05), rg.uniform(-.05, .05), 1.]); eje = lambda z: b+inc*z
+    zz = np.linspace(0, H, 12); tubo(tallo, np.array([eje(z) for z in zz]), .017*(1-.55*zz/H), 9); giro0 = rg.uniform(0, 3.14)
+    for i in range(n):
+        f = (i+.8)/n; p = eje(H*(.10+.84*f)); az = giro0+math.pi*i+rg.uniform(-.45, .45); L = H*(.36+.20*math.sin(math.pi*f))*rg.uniform(.85, 1.1); s = np.linspace(0, 1, 13); el = 1.15-.15*f; c = rg.uniform(1.0, 1.5)
+        r = L*s*math.cos(el*.75); z = L*(math.sin(el)*s-c*.62*s**2); d = np.array([math.cos(az), math.sin(az), 0]); q = np.array([-math.sin(az), math.cos(az), 0]); w = .030*(H/1.5)*np.clip(s*7+.45, 0, 1)*(1-s**2.4)**.8+.0008; V, D = [], []; tw = rg.uniform(-.5, .5); tono = rg.uniform(.25, .75)
+        for l in (-1, 0, 1): a = tw*s; V.append(p+r[:, None]*d+z[:, None]*V_Z+(l*w)[:, None]*(np.cos(a)[:, None]*q+np.sin(a)[:, None]*V_Z)+(abs(l)*w*.35)[:, None]*V_Z); D.append(np.stack([s, np.full(13, abs(l)*1.), np.full(13, tono)], 1))
+        g = np.arange(12); hojas.mas(np.concatenate(V), np.concatenate([np.stack([l*13+g, l*13+g+1, (l+1)*13+g+1, (l+1)*13+g], 1) for l in (0, 1)]), np.concatenate(D))
+    for k in range(7): a = k*2.4; u = np.linspace(0, 1, 6)[:, None]; tubo(espiga, eje(H)+u*np.array([.07*math.cos(a)*(k > 0), .07*math.sin(a)*(k > 0), .20-.05*(k > 0)])*(H/1.5), .0065*(1-.6*u[:, 0]), 6)
+    a = giro0+.8; u = np.linspace(0, 1, 9)[:, None]; tubo(espiga, eje(H*.50)+u*np.array([.09*math.cos(a), .09*math.sin(a), .19])*(H/1.5), .027*np.sin(np.pi*(.12+.84*u[:, 0]))**.7*(H/1.5), 9)
+V_Z = np.array([0., 0., 1.])
+
 # ---------- materiales ----------
 def mat(nombre):
     m = bpy.data.materials.new(nombre); m.use_nodes = True; nt = m.node_tree
