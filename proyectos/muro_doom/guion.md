@@ -2,7 +2,7 @@
 
 Cómic: Secret Wars (2015) #2, Jonathan Hickman (guion), Esad Ribić (dibujo), Ive Svorcina (color). Edición en español.
 Fuente: marmota.me/comic/secret-wars-2015/secret-wars-2/ → `paginas/sw2_NNN.jpg` (NNN = orden de la página en el capítulo).
-Vertical 9:16, ~60-70 s. Voz: «Cómics» (ElevenLabs). BORRADOR — en revisión del usuario.
+Vertical 9:16, 73 s. Voz: «Cómics» (ElevenLabs, eleven_v4), flow_id `hRD1cXSm7EbuKB8H2bMQ`, session_id `bxki9Xega6oVPjQnJZjD`, generation_id `b0JODKNihdUhOmCf7f7N` → `voz.mp3`. Aprobado; los encuadres evitan el globo con «bastardos».
 
 | Pág. | Narración | Apoyo en el cómic |
 |---|---|---|
@@ -15,7 +15,7 @@ Vertical 9:16, ~60-70 s. Voz: «Cómics» (ElevenLabs). BORRADOR — en revisió
 | sw2_037 | …y lo peor: Ultron. Máquinas que se replican solas y que, generación tras generación, intentan romper el muro. | «Autómatas auto-replicantes… intentan romper su contención cada generación» |
 | sw2_037 | Los Thors y los Centinelas lo vigilan… y han perdido a muchos defendiéndolo. | «Nosotros, y los centinelas que guardan el escudo. Hemos perdido a muchos» |
 | sw2_030 | Pero el muro también es un castigo. Cuando un barón traicionó a Doom, su sentencia fue: «Tú recibirás el Escudo». | Doom a Braddock |
-| sw2_034 | Lo subieron a lo alto del muro, le dieron una espada… y un Thor le dijo: «Salta… y llévate contigo a tantos bastardos como puedas». | Cita literal |
+| sw2_034 | Lo subieron a lo alto del muro, le dieron una espada… y un Thor le dijo: «Salta… y llévate contigo a tantos enemigos como puedas». (Original: «bastardos»; cambiado a pedido del usuario.) | Cita literal |
 | sw2_034 | Y saltó. | Viñeta del salto |
 | sw2_035 | Abajo lo esperaban los zombis… y hasta un Venom zombi que le dijo: «Yo me quedo con tu cerebro». | Cita literal |
 | sw2_036 | ¿Tú habrías saltado… o te habrías quedado arriba? | — |

@@ -1,0 +1,211 @@
+{
+ "salida": "salida/muro_doom.mp4",
+ "voz": "voz.mp3",
+ "encuadre": "completo",
+ "tomas": [
+  {
+   "texto": "¿Sabías que Doctor Doom construyó un muro gigante… para encerrar zombis y Ultrons?",
+   "vinetas": [
+    {
+     "img": "paginas/sw2_037.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.25
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/sw2_037.jpg",
+     "caja_rel": [
+      0,
+      0.5,
+      1,
+      0.76
+     ],
+     "mov": "zoom_in"
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "texto": "En Secret Wars, Doom gobierna Battleworld como un dios. Y en su planeta levantó una muralla: El Escudo.",
+   "vinetas": [
+    {
+     "img": "paginas/sw2_020.jpg",
+     "caja_rel": [
+      0.42,
+      0.43,
+      0.99,
+      0.77
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/sw2_033.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.41
+     ],
+     "mov": "zoom_out"
+    }
+   ]
+  },
+  {
+   "texto": "Setenta y cinco metros de alto y veinticinco mil kilómetros de largo… todo hecho por las propias manos de Doom.",
+   "img": "paginas/sw2_033.jpg",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    0.41
+   ],
+   "mov": "pan_izq"
+  },
+  {
+   "texto": "¿Para qué? Para contener «el horror que yace más allá del muro»: los Yermos Muertos.",
+   "img": "paginas/sw2_036.jpg",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Allí vive una horda interminable de zombis…",
+   "img": "paginas/sw2_037.jpg",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    0.25
+   ],
+   "mov": "pan_izq"
+  },
+  {
+   "texto": "…la Ola de Aniquilación, un ejército de insectos que migra cada temporada…",
+   "img": "paginas/sw2_037.jpg",
+   "caja_rel": [
+    0,
+    0.25,
+    1,
+    0.5
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "…y lo peor: Ultron. Máquinas que se replican solas y que, generación tras generación, intentan romper el muro.",
+   "img": "paginas/sw2_037.jpg",
+   "caja_rel": [
+    0,
+    0.5,
+    1,
+    0.76
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Los Thors y los Centinelas lo vigilan… y han perdido a muchos defendiéndolo.",
+   "img": "paginas/sw2_037.jpg",
+   "caja_rel": [
+    0,
+    0.76,
+    1,
+    1
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "Pero el muro también es un castigo. Cuando un barón traicionó a Doom, su sentencia fue: «Tú recibirás el Escudo».",
+   "img": "paginas/sw2_030.jpg",
+   "caja_rel": [
+    0.38,
+    0.31,
+    0.98,
+    0.7
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Lo subieron a lo alto del muro, le dieron una espada… y un Thor le dijo: «Salta… y llévate contigo a tantos enemigos como puedas».",
+   "vinetas": [
+    {
+     "img": "paginas/sw2_033.jpg",
+     "caja_rel": [
+      0.03,
+      0.41,
+      0.97,
+      0.66
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/sw2_034.jpg",
+     "caja_rel": [
+      0.36,
+      0.02,
+      0.66,
+      0.35
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Y saltó.",
+   "img": "paginas/sw2_034.jpg",
+   "caja_rel": [
+    0,
+    0.35,
+    0.66,
+    0.8
+   ],
+   "mov": "zoom_out",
+   "impacto": true
+  },
+  {
+   "texto": "Abajo lo esperaban los zombis… y hasta un Venom zombi que le dijo: «Yo me quedo con tu cerebro».",
+   "vinetas": [
+    {
+     "img": "paginas/sw2_035.jpg",
+     "caja_rel": [
+      0,
+      0.4,
+      1,
+      0.6
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/sw2_035.jpg",
+     "caja_rel": [
+      0,
+      0.8,
+      1,
+      1
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "¿Tú habrías saltado… o te habrías quedado arriba?",
+   "img": "paginas/sw2_036.jpg",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "mov": "zoom_out"
+  }
+ ]
+}
