@@ -4,8 +4,8 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from tomas import TOMAS, TOTAL, FPS
 os.chdir(os.path.dirname(os.path.abspath(__file__))); FU = sys.argv[1]; BORR = '--borrador' in sys.argv; W, H, SR = 1080, 1920, 44100; DUR = TOTAL/FPS
-TIT = [(0, 'DESGRANA MAÍZ', 'CON UN TUBO'), (9.5, 'HAZ TU DESGRANADOR', 'CON TUBO Y TORNILLOS'), (54.33, 'SI SE TRABA', 'REVISA ESTO')]
-AVISOS = [(10.7, 12.45, 'TUBO DE 3 PULGADAS'), (18.8, 20.38, 'UNA CUARTA DE LARGO'), (26.5, 28.1, 'A LA MISMA DISTANCIA'), (34.1, 35.1, 'QUE PASE EL OLOTE'), (35.7, 37.15, 'CON GRANOS, NO'), (39.95, 41.75, 'GIRA Y EMPUJA'), (52.5, 54.25, 'DE 8 A 15 KILOS POR HORA'), (54.45, 55.3, 'TRABADO'), (57.1, 58.1, 'QUEDAN GRANOS'), (60.9, 62.25, 'MAÍZ SECO'), (63.2, 64.2, 'USA GUANTES'), (68.4, 70.35, 'LA SEMILLA, A MANO')]      # letrero verde
+TIT = [(0, 'DESGRANA MAÍZ', 'CON UN TUBO'), (9.5, 'HAZ TU DESGRANADOR', 'CON TUBO Y TORNILLOS'), (54.33, 'SI SE TRABA', 'REVISA ESTO'), (62.29, 'ANTES DE USARLO', 'OJO CON ESTO')]
+AVISOS = [(10.7, 12.45, 'TUBO DE 3 PULGADAS'), (18.8, 20.38, 'UNA CUARTA DE LARGO'), (26.5, 28.1, 'A LA MISMA DISTANCIA'), (34.1, 35.1, 'QUE PASE EL OLOTE'), (35.7, 37.15, 'CON GRANOS, NO'), (39.95, 41.75, 'GIRA Y EMPUJA'), (52.5, 54.25, 'HERRAMIENTAS DE MANO: 8 A 15 KILOS'), (54.45, 55.3, 'TRABADO'), (57.1, 58.1, 'QUEDAN GRANOS'), (60.9, 62.25, 'MAÍZ SECO'), (63.2, 64.2, 'USA GUANTES'), (68.4, 70.35, 'LA SEMILLA, A MANO')]      # letrero verde
 PASOS = [(16.44, 22.15, '1'), (22.36, 29.45, '2'), (29.64, 37.17, '3'), (37.34, 43.45, '4')]      # numero grande
 # ---------- subtitulos: reparto que respeta la puntuacion ----------
 g = open('guion.md').read().split('## Voz')[1].split('## Escenas')[0]; p = ' '.join(re.sub(r'^\d+\. ', '', l) for l in g.strip().splitlines() if re.match(r'\d+\. ', l)).split()

@@ -2,7 +2,8 @@
 
 Título del gancho (escena 1): DESGRANA MAÍZ / CON UN TUBO
 Título 1 (escenas 2 a 7): HAZ TU DESGRANADOR / CON TUBO Y TORNILLOS
-Título 2 (desde la escena 8): SI SE TRABA / REVISA ESTO
+Título 2 (escena 8): SI SE TRABA / REVISA ESTO
+Título 3 (escena 9): ANTES DE USARLO / OJO CON ESTO
 
 ## Voz
 1. ¿Todavía desgranas el maíz con los dedos? Mira esto: metes la mazorca, la giras, y los granos caen solos. Y se hace con un pedazo de tubo.
@@ -24,7 +25,7 @@ Título 2 (desde la escena 8): SI SE TRABA / REVISA ESTO
 | 4 | Los puntos aparecen alrededor del tubo; entra la broca | 2 · A LA MISMA DISTANCIA | Manos del campesino |
 | 5 | Tubo visto de frente: entran los tornillos; el olote pasa, la mazorca no | 3 · QUE PASE EL OLOTE | — |
 | 6 | La mazorca entra girando; el balde se llena | 4 · GIRA Y EMPUJA | Niño con guantes |
-| 7 | Tubo transparente: los tornillos arrancan los granos y sale el olote limpio | DE 8 A 15 KILOS POR HORA | — |
+| 7 | Tubo transparente: los tornillos arrancan los granos y sale el olote limpio | HERRAMIENTAS DE MANO: 8 A 15 KILOS | — |
 | 8 | Dos tubos lado a lado: uno trabado, otro que deja granos | TRABADO ✗ / QUEDAN GRANOS ✗ | — |
 | 9 | Guantes; un puñado de semilla aparte; la familia con el balde lleno y la gallina picando un grano | USA GUANTES | Familia, gallina |
 
@@ -42,9 +43,3 @@ Sentido común, sin fuente: largo de una cuarta, guantes, lijar bordes, ajustar 
 - Usa guantes y gafas al cortar y taladrar. No metas los dedos en el tubo.
 - Los niños, solo con un adulto.
 - No lo uses para la semilla: quiebra algunos granos.
-
-## Pendiente para las tomas (visto en la prueba del tubo)
-- Subir el encuadre: el puño toca el título al comienzo.
-- Granos del monton que atraviesan la pared del balde: radio mas chico.
-- Al recostarse, el olote roza los dedos: que caiga hacia el otro lado.
-- El último segundo queda quieto: meter otra mazorca.
