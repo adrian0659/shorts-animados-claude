@@ -78,6 +78,12 @@ for i,(s,a,b,d,au) in enumerate(T):
 f+=f'[2:a]asplit={len(NA)}'+''.join(f'[q{j}]' for j in range(len(NA)))+';'
 for j,(k,dl,a,b,_,_) in enumerate(NA):
     ms=int((st[k]+dl)*1000); f+=f'[q{j}]atrim={a}:{b},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,volume={gn:.2f}dB,afade=t=in:d=0.02,afade=t=out:st={b-a-.06:.3f}:d=0.06,adelay={ms}|{ms},aresample=async=1:first_pts=0[n{j}];'; lab.append(f'[n{j}]')
-f+=''.join(lab)+f'amix={len(lab)}:normalize=0,apad,atrim=0:{TOT},asplit[x][k];[1:a]volume=-2dB[m];[m][k]sidechaincompress=threshold=0.03:ratio=4:attack=30:release=450[md];[x][md]amix=2:normalize=0,volume=1.5dB,alimiter=limit=0.84:level=false,atrim=0:{TOT}[ao];[0:v]ass=salida/sub2.ass[vo]'
-run(['ffmpeg','-v','error','-y']+inp+['-filter_complex',f,'-map','[vo]','-map','[ao]','-t',f'{TOT:.3f}','-c:v','libx264','-crf','19','-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart','salida/la_ninera_v2.mp4'])
+SIN='--sin-musica' in sp.sys.argv
+if SIN:  # solo voces y sonido de los clips; reusa la imagen de la_ninera_v2.mp4
+    f+=''.join(lab)+f'amix={len(lab)}:normalize=0,apad,atrim=0:{TOT},volume=1.5dB,alimiter=limit=0.84:level=false[ao]'
+    inp[:4]=['-i','salida/la_ninera_v2.mp4']
+    run(['ffmpeg','-v','error','-y']+inp+['-filter_complex',f,'-map','0:v','-map','[ao]','-t',f'{TOT:.3f}','-c:v','copy','-c:a','aac','-b:a','192k','-movflags','+faststart','salida/la_ninera_v2_sin_musica.mp4'])
+else:
+    f+=''.join(lab)+f'amix={len(lab)}:normalize=0,apad,atrim=0:{TOT},asplit[x][k];[1:a]volume=-2dB[m];[m][k]sidechaincompress=threshold=0.03:ratio=4:attack=30:release=450[md];[x][md]amix=2:normalize=0,volume=1.5dB,alimiter=limit=0.84:level=false,atrim=0:{TOT}[ao];[0:v]ass=salida/sub2.ass[vo]'
+    run(['ffmpeg','-v','error','-y']+inp+['-filter_complex',f,'-map','[vo]','-map','[ao]','-t',f'{TOT:.3f}','-c:v','libx264','-crf','19','-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart','salida/la_ninera_v2.mp4'])
 print('dur',TOT,[round(x,2) for x in st])

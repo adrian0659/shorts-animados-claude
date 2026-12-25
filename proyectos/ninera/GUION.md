@@ -37,3 +37,4 @@ La versión 1 no se entendía. En esta, Renata narra la historia, hay rótulos d
 Orden: los cacha a las 3 a. m. → esconde el monitor → oye el plan → pañales en el hotel → "un mes antes" contrató a Luz → él se queda solo → pregunta final.
 Imágenes nuevas: `imagenes/contrato.png` y `imagenes/derrotado.png`. Voz: Tamara (ElevenLabs), `narracion_renata.flac`.
 Para rearmarla: `python3 armar_v2.py` (con `--reusar` conserva las tomas ya hechas).
+Sin música: `la_ninera_v2_sin_musica.mp4` (`python3 armar_v2.py --reusar --sin-musica`, después de armar la versión normal).
