@@ -2,7 +2,7 @@
 
 ## Títulos (elige uno)
 1. ¿Sabías que Doctor Doom se convirtió en Dios? | Secret Wars #doctordoom #marvel #comics #shorts
-2. ¿Sabías que Doctor Doom creó su propio planeta… y convirtió a la Antorcha Humana en el sol? | Secret Wars #doctordoom #comics #shorts
+2. ¿Sabías que Doctor Doom convirtió a la Antorcha Humana en el sol? | Secret Wars #comics #shorts
 3. Así gobierna el Dios Doom en los cómics 😳 | Secret Wars #doctordoom #avengers #comics #shorts
 
 ## Descripción

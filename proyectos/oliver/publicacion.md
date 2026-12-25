@@ -1,8 +1,8 @@
 # Publicación — Oliver contra Conquest
 
 ## Títulos (elige uno)
-1. ¿Sabías que el medio hermano de Invincible enfrentó a Conquest siendo un niño? | Invincible #invincible #comics #shorts
-2. ¿Sabías que Oliver se le plantó a Conquest con solo 10 años? | Invincible #invincible #comics #shorts
+1. ¿Sabías que el medio hermano de Invincible enfrentó a Conquest siendo un niño? | Invincible #shorts
+2. ¿Sabías que Oliver se le plantó a Conquest con solo 10 años? | Invincible #invincible #shorts
 3. El niño que le dijo a Conquest «tu aliento apesta a pies» 😳 | Invincible #invincible #comics #shorts
 
 ## Descripción

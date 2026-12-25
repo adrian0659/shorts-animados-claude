@@ -1,8 +1,8 @@
 # Publicación — Allen el Alien, Omni-Man y el Space Racer (Invincible #66)
 
 ## Títulos (elige uno)
-1. ¿Sabías que Allen el Alien y Omni-Man desenterraron a un guerrero que seguía vivo tras 100 años? | Invincible #invincible #comics #shorts
-2. La novia de Allen el Alien le disparó a Omni-Man 😂 | Invincible #invincible #allenthealien #comics #shorts
+1. ¿Sabías que Allen y Omni-Man desenterraron a un guerrero vivo tras 100 años? | Invincible #shorts
+2. La novia de Allen el Alien le disparó a Omni-Man 😂 | Invincible #invincible #allenthealien #shorts
 3. Omni-Man lo enterró hace 100 años… y seguía vivo | Invincible #invincible #omniman #comics #shorts
 
 ## Descripción

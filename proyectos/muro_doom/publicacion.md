@@ -1,8 +1,8 @@
 # Publicación — El muro de Doom (Secret Wars 2015 #2)
 
 ## Títulos (elige uno)
-1. ¿Sabías que Doctor Doom construyó un muro gigante para encerrar zombis y Ultrons? | Secret Wars #doctordoom #marvel #comics #shorts
-2. El muro de 25.000 km que Doctor Doom hizo con sus propias manos 😳 | Secret Wars #doctordoom #comics #shorts
+1. ¿Sabías que Doctor Doom construyó un muro gigante para encerrar zombis y Ultrons? | Secret Wars
+2. El muro de 25.000 km que Doctor Doom hizo con sus propias manos 😳 | Secret Wars #doctordoom #shorts
 3. Lo condenaron a saltar del muro de Doom… | Secret Wars #marvelzombies #doctordoom #comics #shorts
 
 ## Descripción
