@@ -1,0 +1,460 @@
+{
+ "salida": "salida/sobrevivientes.mp4",
+ "voz": "voz.mp3",
+ "encuadre": "completo",
+ "tomas": [
+  {
+   "texto": "¿Sabías que solo un puñado de héroes sobrevivió al fin del universo Marvel?",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/sw3_019.jpg",
+     "caja_rel": [
+      0.08,
+      0.37,
+      0.92,
+      0.93
+     ],
+     "mov": "zoom_in",
+     "peso": 2.62
+    },
+    {
+     "img": "paginas/sw1_028.jpg",
+     "caja_rel": [
+      0,
+      0.47,
+      1,
+      0.98
+     ],
+     "mov": "pan_der",
+     "peso": 1.98
+    }
+   ]
+  },
+  {
+   "texto": "En Secret Wars, la Tierra estaba condenada. Reed Richards construyó un arca «con la esperanza de reiniciar la raza humana».",
+   "vinetas": [
+    {
+     "img": "paginas/sw1_011.jpg",
+     "caja_rel": [
+      0,
+      0.13,
+      1,
+      1
+     ],
+     "mov": "zoom_in",
+     "peso": 3.0
+    },
+    {
+     "img": "paginas/sw1_028.jpg",
+     "caja_rel": [
+      0.036,
+      0.029,
+      0.5,
+      0.449
+     ],
+     "mov": "zoom_in",
+     "peso": 1.72
+    },
+    {
+     "img": "paginas/sw1_012.jpg",
+     "caja_rel": [
+      0.3,
+      0.697,
+      0.838,
+      0.985
+     ],
+     "mov": "pan_der",
+     "peso": 2.8
+    }
+   ]
+  },
+  {
+   "texto": "Subieron a bordo mientras la superficie del planeta se fracturaba…",
+   "vinetas": [
+    {
+     "img": "paginas/sw1_029.jpg",
+     "caja_rel": [
+      0.036,
+      0.52,
+      0.965,
+      0.975
+     ],
+     "mov": "pan_der",
+     "peso": 1.28
+    },
+    {
+     "img": "paginas/sw1_030.jpg",
+     "caja_rel": [
+      0.1,
+      0,
+      0.98,
+      0.42
+     ],
+     "mov": "pan_der",
+     "peso": 2.36
+    }
+   ]
+  },
+  {
+   "texto": "…pero la nave fue golpeada: «¡Brecha en el casco!».",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/sw1_031.jpg",
+     "caja_rel": [
+      0,
+      0.12,
+      1,
+      0.62
+     ],
+     "mov": "zoom_in",
+     "peso": 1.74
+    },
+    {
+     "img": "paginas/sw1_031.jpg",
+     "caja_rel": [
+      0.04,
+      0.675,
+      0.62,
+      0.974
+     ],
+     "mov": "zoom_in",
+     "peso": 1.46
+    }
+   ]
+  },
+  {
+   "texto": "Perdieron la sección donde viajaban Sue, sus hijos y los demás. Reed confió: «Mi esposa es la persona más fuerte que conozco».",
+   "vinetas": [
+    {
+     "img": "paginas/sw1_032.jpg",
+     "caja_rel": [
+      0.12,
+      0,
+      0.82,
+      0.213
+     ],
+     "mov": "pan_der",
+     "peso": 1.54
+    },
+    {
+     "img": "paginas/sw1_032.jpg",
+     "caja_rel": [
+      0.46,
+      0.422,
+      1,
+      0.636
+     ],
+     "mov": "pan_der",
+     "peso": 2.22
+    },
+    {
+     "img": "paginas/sw1_032.jpg",
+     "caja_rel": [
+      0.19,
+      0.22,
+      0.6,
+      0.417
+     ],
+     "mov": "pan_der",
+     "peso": 3.76
+    }
+   ]
+  },
+  {
+   "texto": "Pero en el último segundo… la sección desapareció. «¡Nooo!».",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/sw1_033.jpg",
+     "caja_rel": [
+      0.2,
+      0.74,
+      0.75,
+      0.976
+     ],
+     "mov": "zoom_in",
+     "peso": 1.62
+    },
+    {
+     "img": "paginas/sw1_034.jpg",
+     "caja_rel": [
+      0.505,
+      0.03,
+      0.962,
+      0.312
+     ],
+     "mov": "zoom_in",
+     "peso": 1.4
+    },
+    {
+     "img": "paginas/sw1_034.jpg",
+     "caja_rel": [
+      0.26,
+      0.335,
+      0.95,
+      0.65
+     ],
+     "mov": "pan_der",
+     "peso": 1.6
+    }
+   ]
+  },
+  {
+   "texto": "Los sobrevivientes despertaron en la isla oculta de Doctor Strange.",
+   "vinetas": [
+    {
+     "img": "paginas/sw1_040.jpg",
+     "caja_rel": [
+      0,
+      0.05,
+      1,
+      0.86
+     ],
+     "mov": "zoom_in",
+     "peso": 1.52
+    },
+    {
+     "img": "paginas/sw3_018.jpg",
+     "caja_rel": [
+      0,
+      0,
+      0.595,
+      0.49
+     ],
+     "mov": "zoom_out",
+     "peso": 2.3
+    }
+   ]
+  },
+  {
+   "texto": "Star Lord, Thor, Capitana Marvel, Spider Man…",
+   "vinetas": [
+    {
+     "img": "paginas/sw3_019.jpg",
+     "caja_rel": [
+      0.15,
+      0.462,
+      0.92,
+      0.89
+     ],
+     "mov": "pan_der",
+     "peso": 2.38
+    },
+    {
+     "img": "paginas/sw3_019.jpg",
+     "caja_rel": [
+      0.26,
+      0.665,
+      0.72,
+      0.905
+     ],
+     "mov": "zoom_in",
+     "peso": 1.02
+    }
+   ]
+  },
+  {
+   "texto": "…que ahí se reencontró con Miles Morales, el Spider Man de otro universo: «Peter, ¿eres tú?»…",
+   "vinetas": [
+    {
+     "img": "paginas/sw3_011.jpg",
+     "caja_rel": [
+      0.2,
+      0.518,
+      0.695,
+      0.836
+     ],
+     "mov": "zoom_out",
+     "peso": 2.68
+    },
+    {
+     "img": "paginas/sw3_020.jpg",
+     "caja_rel": [
+      0.385,
+      0.03,
+      0.86,
+      0.279
+     ],
+     "mov": "pan_izq",
+     "peso": 2.72
+    }
+   ]
+  },
+  {
+   "texto": "…y Cíclope, convertido en el Fénix.",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/sw3_021.jpg",
+     "caja_rel": [
+      0.06,
+      0,
+      0.68,
+      0.38
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Reed, destrozado, confesó: «Un segundo más… y quizás habría podido salvarlos».",
+   "vinetas": [
+    {
+     "img": "paginas/sw3_021.jpg",
+     "caja_rel": [
+      0.04,
+      0.703,
+      0.67,
+      0.977
+     ],
+     "mov": "pan_der",
+     "peso": 2.36
+    },
+    {
+     "img": "paginas/sw3_021.jpg",
+     "caja_rel": [
+      0.683,
+      0.701,
+      0.967,
+      0.978
+     ],
+     "mov": "zoom_out",
+     "peso": 3.46
+    }
+   ]
+  },
+  {
+   "texto": "Strange les reveló la verdad: habían estado dormidos ocho años, y todo había muerto. Nadie recordaba el mundo anterior.",
+   "vinetas": [
+    {
+     "img": "paginas/sw3_022.jpg",
+     "caja_rel": [
+      0.04,
+      0.03,
+      0.965,
+      0.3
+     ],
+     "mov": "pan_der",
+     "peso": 1.86
+    },
+    {
+     "img": "paginas/sw3_022.jpg",
+     "caja_rel": [
+      0.04,
+      0.318,
+      0.628,
+      0.598
+     ],
+     "mov": "pan_der",
+     "peso": 1.91
+    },
+    {
+     "img": "paginas/sw1_035_contraste.jpg",
+     "caja_rel": [
+      0.17,
+      0.405,
+      0.8,
+      0.6
+     ],
+     "mov": "pan_der",
+     "peso": 1.57
+    },
+    {
+     "img": "paginas/sw3_022.jpg",
+     "caja_rel": [
+      0.635,
+      0.317,
+      0.967,
+      0.599
+     ],
+     "mov": "zoom_out",
+     "peso": 2.58
+    }
+   ]
+  },
+  {
+   "texto": "El nuevo mundo tenía un dios: «Es Doom, Reed. Víctor nos salvó a todos».",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/sw2_020.jpg",
+     "caja_rel": [
+      0.607,
+      0.45,
+      0.965,
+      0.765
+     ],
+     "mov": "zoom_in",
+     "peso": 2.14
+    },
+    {
+     "img": "paginas/sw3_023.jpg",
+     "caja_rel": [
+      0.042,
+      0.03,
+      0.348,
+      0.318
+     ],
+     "mov": "zoom_in",
+     "peso": 3.18
+    }
+   ]
+  },
+  {
+   "texto": "Y la familia que Reed perdió… ahora vive en el castillo de Doom.",
+   "vinetas": [
+    {
+     "img": "paginas/sw3_014.jpg",
+     "caja_rel": [
+      0.665,
+      0.703,
+      0.965,
+      0.977
+     ],
+     "mov": "zoom_out",
+     "peso": 1.8
+    },
+    {
+     "img": "paginas/sw3_013.jpg",
+     "caja_rel": [
+      0,
+      0,
+      0.7,
+      0.5
+     ],
+     "mov": "zoom_out",
+     "peso": 2.12
+    }
+   ]
+  },
+  {
+   "texto": "¿Qué harías si despertaras… y nadie recordara tu mundo?",
+   "vinetas": [
+    {
+     "img": "paginas/sw3_023.jpg",
+     "caja_rel": [
+      0.36,
+      0.03,
+      0.7,
+      0.318
+     ],
+     "mov": "zoom_in",
+     "peso": 1.88
+    },
+    {
+     "img": "paginas/sw3_023.jpg",
+     "caja_rel": [
+      0.62,
+      0.03,
+      0.963,
+      0.318
+     ],
+     "mov": "zoom_out",
+     "peso": 2.29
+    }
+   ]
+  }
+ ]
+}
