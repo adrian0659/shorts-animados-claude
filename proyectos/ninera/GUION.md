@@ -24,6 +24,9 @@ Regla del mundo: todos son velas. **Cuando alguien miente, se le escurre la cera
 
 Pistas que regresan: el monitor (1, 6 y 10), la llave (7) y «te estás derritiendo» (3 y 10).
 
-Modelo: Kling 4.0, reference-to-video, 720p, 10 s = 25 créditos por clip (Kling 3.0 Omni no entra en la prueba gratis). Quedan 129 créditos = 5 clips más.
+Modelo: Kling 4.0, reference-to-video, 720p, 10 s = 25 créditos por clip (Kling 3.0 Omni no entra en la prueba gratis). Créditos restantes: 4.
 
-Hecho: clip 2 (`clips/02_prueba.mp4`, job 7bf55e3b-6292-48a7-8c95-690482a22712).
+## Versión final (62.8 s)
+
+Se redujo a 6 clips (`clips/01` a `06`): escenas 1, 2, 5, 6, 8 (con 7) y 9 con 10. El resultado es `la_ninera_parte1.mp4`.
+Para rearmarlo: `python3 armar.py`. `tiempos.json` tiene los tiempos de cada palabra y `musica.py` hace la música.
