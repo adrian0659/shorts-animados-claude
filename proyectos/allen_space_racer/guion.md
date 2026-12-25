@@ -20,4 +20,4 @@ Ojo: las páginas de Telia (b087-b089) tienen lencería y un desnudo de espaldas
 | b098 | Omni-Man la tocó… y el arma salió disparada hacia las rocas. | «¡Rayos!» |
 | b099 | Bajo las piedras, el Space Racer seguía vivo, y le apuntó: «Nolan de Viltrum… dame una razón para no matarte ahora mismo». | Cita literal |
 | b099 | Y Allen solo pensó: «Vaya, este sujeto sí que puede pasar largo tiempo sin comer». | Cita literal |
-| b099 | ¿Qué crees que le hizo Omni-Man al Space Racer para enterrarlo vivo? | — |
+| b099 | ¿Por qué crees que Omni-Man enterró al Space Racer hace cien años? | — |
