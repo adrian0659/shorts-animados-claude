@@ -1,0 +1,250 @@
+{
+ "salida": "salida/allen_space_racer.mp4",
+ "voz": "voz.mp3",
+ "encuadre": "completo",
+ "tomas": [
+  {
+   "texto": "¿Sabías que Allen el Alien y Omni-Man desenterraron a un guerrero que llevaba casi cien años enterrado… y seguía vivo?",
+   "img": "paginas/b099.jpg",
+   "caja_rel": [
+    0.03,
+    0.05,
+    0.97,
+    0.68
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Allen escapó de una prisión viltrumita, donde conoció a Omni-Man… y lo llevó a su casa.",
+   "vinetas": [
+    {
+     "img": "paginas/b087.jpg",
+     "caja_rel": [
+      0.02,
+      0.03,
+      0.98,
+      0.3
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/b087.jpg",
+     "caja_rel": [
+      0.49,
+      0.3,
+      0.97,
+      0.55
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Su novia Telia lo vio, gritó «¡Viltrumita!»… y le disparó: «¡Muere, basura conquistadora de mundos!».",
+   "vinetas": [
+    {
+     "img": "paginas/b089.jpg",
+     "caja_rel": [
+      0.02,
+      0.04,
+      0.55,
+      0.22
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/b089.jpg",
+     "caja_rel": [
+      0.02,
+      0.23,
+      0.98,
+      0.45
+     ],
+     "mov": "zoom_in"
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "texto": "Pero a Omni-Man ni le dolió. Allen la calmó: «Él es de los buenos. Lo conocí en prisión».",
+   "vinetas": [
+    {
+     "img": "paginas/b089.jpg",
+     "caja_rel": [
+      0.03,
+      0.45,
+      0.58,
+      0.69
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/b089.jpg",
+     "caja_rel": [
+      0.6,
+      0.45,
+      0.97,
+      0.69
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Ni la Coalición confía del todo en Allen. Un científico confiesa: «Desde su transformación, encuentro a Allen inquietante. Me aterra».",
+   "img": "paginas/b090.jpg",
+   "caja_rel": [
+    0.03,
+    0.62,
+    0.52,
+    0.97
+   ],
+   "mov": "zoom_in"
+  },
+  {
+   "texto": "Aun así, se pusieron los trajes de la Coalición… y Allen se burló del de Omni-Man: «Linda capa, viejo».",
+   "img": "paginas/b093.jpg",
+   "caja_rel": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "En el camino, Allen sacó su snack favorito: «la cosa más deliciosa del universo». Omni-Man pensó: «Paso».",
+   "vinetas": [
+    {
+     "img": "paginas/b094.jpg",
+     "caja_rel": [
+      0.02,
+      0.53,
+      0.47,
+      0.77
+     ],
+     "mov": "zoom_in"
+    },
+    {
+     "img": "paginas/b094.jpg",
+     "caja_rel": [
+      0.47,
+      0.53,
+      0.98,
+      0.77
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "El destino: un cinturón de asteroides donde Omni-Man había estado hace casi cien años.",
+   "img": "paginas/b095.jpg",
+   "caja_rel": [
+    0.02,
+    0.04,
+    0.98,
+    0.63
+   ],
+   "mov": "zoom_out"
+  },
+  {
+   "texto": "Allí encontraron un arma legendaria: la del Space Racer, que dispara ráfagas indestructibles que atraviesan cualquier cosa.",
+   "vinetas": [
+    {
+     "img": "paginas/b097.jpg",
+     "caja_rel": [
+      0.02,
+      0.04,
+      0.98,
+      0.25
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/b097.jpg",
+     "caja_rel": [
+      0.02,
+      0.26,
+      0.98,
+      0.48
+     ],
+     "mov": "zoom_in"
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "texto": "Omni-Man explicó que, si alguien la tocaba mientras su dueño seguía vivo, volaría directo hacia él… a la pila de rocas donde él mismo lo enterró.",
+   "img": "paginas/b097.jpg",
+   "caja_rel": [
+    0.02,
+    0.62,
+    0.98,
+    0.97
+   ],
+   "mov": "pan_abajo"
+  },
+  {
+   "texto": "Omni-Man la tocó… y el arma salió disparada hacia las rocas.",
+   "vinetas": [
+    {
+     "img": "paginas/b098.jpg",
+     "caja_rel": [
+      0.02,
+      0.04,
+      0.98,
+      0.19
+     ],
+     "mov": "pan_der"
+    },
+    {
+     "img": "paginas/b098.jpg",
+     "caja_rel": [
+      0.02,
+      0.2,
+      0.98,
+      0.39
+     ],
+     "mov": "zoom_in"
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "texto": "Bajo las piedras, el Space Racer seguía vivo, y le apuntó: «Nolan de Viltrum… dame una razón para no matarte ahora mismo».",
+   "img": "paginas/b099.jpg",
+   "caja_rel": [
+    0.03,
+    0.05,
+    0.97,
+    0.68
+   ],
+   "mov": "zoom_in",
+   "impacto": true
+  },
+  {
+   "texto": "Y Allen solo pensó: «Vaya, este sujeto sí que puede pasar largo tiempo sin comer».",
+   "img": "paginas/b099.jpg",
+   "caja_rel": [
+    0.03,
+    0.68,
+    0.97,
+    0.98
+   ],
+   "mov": "pan_der"
+  },
+  {
+   "texto": "¿Por qué crees que Omni-Man enterró al Space Racer hace cien años?",
+   "img": "paginas/b099.jpg",
+   "caja_rel": [
+    0.03,
+    0.05,
+    0.97,
+    0.68
+   ],
+   "mov": "zoom_out"
+  }
+ ]
+}

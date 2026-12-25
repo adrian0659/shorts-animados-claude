@@ -2,7 +2,7 @@
 
 Cómic: Invincible #66 (2009), Robert Kirkman (guion), Cory Walker (lápices), Dave McCaig (color). Edición en español.
 Fuente: PDF «Invincible 63-66» (Drive id `1q1VWmZzga9-KTiEcuXxBDVUQtoyFtXI-`) → `paginas/bNNN.jpg` (NNN = imagen del PDF, `pdfimages -j`).
-Vertical 9:16, ~65 s. Voz: «Cómics» (ElevenLabs). BORRADOR — en revisión del usuario.
+Vertical 9:16, 93 s. Voz: «Cómics» (ElevenLabs, eleven_v4), flow_id `dKQEK9MrtWwIDFA7JrJu`, session_id `pux5dxcoBuo5Zp2l4WjC`, generation_id `sF8S5MMMbbI2Y8Bfq2AC` → `voz.mp3`. Aprobado.
 Ojo: las páginas de Telia (b087-b089) tienen lencería y un desnudo de espaldas; solo se usan encuadres sin eso.
 
 | Pág. | Narración | Apoyo en el cómic |
