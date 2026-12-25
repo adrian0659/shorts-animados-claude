@@ -30,3 +30,10 @@ Modelo: Kling 4.0, reference-to-video, 720p, 10 s = 25 créditos por clip (Kling
 
 Se redujo a 6 clips (`clips/01` a `06`): escenas 1, 2, 5, 6, 8 (con 7) y 9 con 10. El resultado es `la_ninera_parte1.mp4`.
 Para rearmarlo: `python3 armar.py`. `tiempos.json` tiene los tiempos de cada palabra y `musica.py` hace la música.
+
+## Versión 2 (61.9 s): `la_ninera_v2.mp4`
+
+La versión 1 no se entendía. En esta, Renata narra la historia, hay rótulos de personaje, lugar y tiempo, y se quitó el giro final de Luz.
+Orden: los cacha a las 3 a. m. → esconde el monitor → oye el plan → pañales en el hotel → "un mes antes" contrató a Luz → él se queda solo → pregunta final.
+Imágenes nuevas: `imagenes/contrato.png` y `imagenes/derrotado.png`. Voz: Tamara (ElevenLabs), `narracion_renata.flac`.
+Para rearmarla: `python3 armar_v2.py` (con `--reusar` conserva las tomas ya hechas).
