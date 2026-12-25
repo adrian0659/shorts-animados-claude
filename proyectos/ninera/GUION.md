@@ -38,3 +38,4 @@ Orden: los cacha a las 3 a. m. → esconde el monitor → oye el plan → pañal
 Imágenes nuevas: `imagenes/contrato.png` y `imagenes/derrotado.png`. Voz: Tamara (ElevenLabs), `narracion_renata.flac`.
 Para rearmarla: `python3 armar_v2.py` (con `--reusar` conserva las tomas ya hechas).
 Sin música: `la_ninera_v2_sin_musica.mp4` (`python3 armar_v2.py --reusar --sin-musica`, después de armar la versión normal).
+Para editar en CapCut: carpeta `capcut/` (video limpio con voces, música y subtítulos .srt).

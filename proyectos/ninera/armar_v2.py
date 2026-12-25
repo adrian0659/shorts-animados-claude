@@ -42,7 +42,9 @@ def seg(i):
         k=d/(b-a); slow=f'setpts={k:.5f}*(PTS-STARTPTS),minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:vsbmc=1:scd=none,' if k>1.08 else f'setpts={k:.5f}*(PTS-STARTPTS),fps=24,'
         run(['ffmpeg','-v','error','-y','-ss',str(a),'-t',f'{b-a}','-i',f'clips/{s}.mp4','-vf',slow+'tpad=stop_mode=clone:stop_duration=1,scale=1080:1920:flags=lanczos,setsar=1']+enc)
 with ThreadPoolExecutor(3) as ex: list(ex.map(seg,range(len(T))))
-open('salida/seg/l.txt','w').write(''.join(f"file '{i:02d}.mkv'\n" for i in range(len(T))))
+# Unir con el filtro concat: el demuxer concat alarga cada toma y atrasa la imagen respecto a la voz
+M='salida/seg/todo.mp4'
+run(['ffmpeg','-v','error','-y']+[y for i in range(len(T)) for y in('-i',f'salida/seg/{i:02d}.mkv')]+['-filter_complex',''.join(f'[{i}:v]setpts=N/24/TB[s{i}];' for i in range(len(T)))+''.join(f'[s{i}]' for i in range(len(T)))+f'concat=n={len(T)}:v=1:a=0,fps=24[v]','-map','[v]','-c:v','libx264','-crf','14','-preset','ultrafast','-pix_fmt','yuv420p',M]) if '--sin-musica' not in sp.sys.argv else None
 ts=lambda t:f'{int(t//3600)}:{int(t//60)%60:02d}:{t%60:05.2f}'
 ev=[]; pop='{\\fad(50,0)\\fscx88\\fscy88\\t(0,90,\\fscx100\\fscy100)}'
 line=lambda a,b,s,x,l=0:ev.append(f'Dialogue: {l},{ts(a)},{ts(b)},{s},,0,0,0,,{x}')
@@ -70,7 +72,7 @@ sty=lambda n,c,sz,al,mv,bs=1,o=8:f'Style: {n},Inter Display Black,{sz},{c},{c},&
 open('salida/sub2.ass','w').write('[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n[V4+ Styles]\nFormat: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding\n'
 +'\n'.join([sty(D,'&H00FFC27A',84,2,470),sty(R,'&H00FF9FD8',84,2,470),sty(L,'&H008C96FF',84,2,470),sty(N,'&H00FFFFFF',80,2,470),sty('TAG','&H00FFFFFF',68,5,0),sty('HORA','&H0000E1FF',58,8,210)])+'\n[Events]\nFormat: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text\n'+'\n'.join(ev)+'\n')
 run(['python3','musica.py','salida/musica2.wav',f'{TOT:.2f}']+[f'{x:.2f}' for x in(st[1],st[10],st[12],st[13])])
-f='';lab=[];inp=['-f','concat','-i','salida/seg/l.txt','-i','salida/musica2.wav','-i','narracion_renata.flac']; n=3
+f='';lab=[];inp=['-i','salida/seg/todo.mp4','-i','salida/musica2.wav','-i','narracion_renata.flac']; n=3
 for i,(s,a,b,d,au) in enumerate(T):
     if au:
         inp+=['-i',f'clips/{s}.mp4']; ms=int(st[i]*1000)
@@ -81,7 +83,7 @@ for j,(k,dl,a,b,_,_) in enumerate(NA):
 SIN='--sin-musica' in sp.sys.argv
 if SIN:  # solo voces y sonido de los clips; reusa la imagen de la_ninera_v2.mp4
     f+=''.join(lab)+f'amix={len(lab)}:normalize=0,apad,atrim=0:{TOT},volume=1.5dB,alimiter=limit=0.84:level=false[ao]'
-    inp[:4]=['-i','salida/la_ninera_v2.mp4']
+    inp[:2]=['-i','salida/la_ninera_v2.mp4']
     run(['ffmpeg','-v','error','-y']+inp+['-filter_complex',f,'-map','0:v','-map','[ao]','-t',f'{TOT:.3f}','-c:v','copy','-c:a','aac','-b:a','192k','-movflags','+faststart','salida/la_ninera_v2_sin_musica.mp4'])
 else:
     f+=''.join(lab)+f'amix={len(lab)}:normalize=0,apad,atrim=0:{TOT},asplit[x][k];[1:a]volume=-2dB[m];[m][k]sidechaincompress=threshold=0.03:ratio=4:attack=30:release=450[md];[x][md]amix=2:normalize=0,volume=1.5dB,alimiter=limit=0.84:level=false,atrim=0:{TOT}[ao];[0:v]ass=salida/sub2.ass[vo]'
