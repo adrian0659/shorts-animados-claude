@@ -26,6 +26,8 @@ def efectos(vistas, total, salida, vol):
 
     def poner(x, t):
         i = max(0, int(t * SR))
+        if i >= len(pista):
+            return
         x = x[:len(pista) - i]
         pista[i:i + len(x)] += x
 

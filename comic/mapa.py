@@ -6,7 +6,7 @@ En el plan, una viñeta de mapa lleva "mapa" en vez de "img":
   {"mapa": "paginas/mapa.jpg", "num": 1, "nombre": "GREENLAND"}                       # vuela del planeta al territorio 1
   {"mapa": "paginas/mapa.jpg", "num": 2, "nombre": "DYSTOPIA", "desde": 1}            # vuela del territorio 1 al 2
 Opcionales: "desde": "planeta" (por defecto), "centro" o un número; "enciende": segundo en que se ilumina (0.75);
-"color": [r, g, b]. La viñeta que sigue puede llevar "entrada": "destello" para salir del mapa con el destello verde.
+"color": [r, g, b]; "abre": false = el planeta completo entra sin el blanco inicial. La viñeta que sigue puede llevar "entrada": "destello" para salir del mapa con el destello verde.
 Los territorios vienen de battleworld_territorios.png (lo genera separar_mapa.py).
 """
 import functools
@@ -207,7 +207,7 @@ def cuadro_mapa(v, base, u, t, W, H):
             letrero(im, ((v["titulo"], (255, 221, 20)),), W / 2, H * 0.225, 150, (t - 0.25) / 0.35)
         if v.get("subtitulo"):
             letrero(im, ((v["subtitulo"], (255, 255, 255)),), W / 2, H * 0.665, 105, (t - v.get("enciende", 0.9)) / 0.35)
-        if t < 0.35:  # abre desde un blanco desenfocado
+        if t < 0.35 and v.get("abre", True):  # abre desde un blanco desenfocado
             e = suave(t / 0.35)
             im = Image.blend(Image.new("RGB", im.size, "white"), im.filter(ImageFilter.BoxBlur(14 * (1 - e))), 0.35 + 0.65 * e)
         return im
