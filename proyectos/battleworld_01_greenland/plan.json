@@ -5,33 +5,13 @@
  "efectos": 0.35,
  "tomas": [
   {
-   "texto": "Explicando los dominios que aparecen en Battleworld. ¡Parte uno! Este es Battleworld, el mundo que Doom armó con pedazos de universos muertos. Tiene cuarenta y un dominios... ¡y vamos a recorrerlos todos!",
+   "texto": "Explicando los dominios que aparecen en Battleworld. ¡Parte uno!",
    "vinetas": [
     {
      "mapa": "paginas/mapa.jpg",
      "titulo": "BATTLEWORLD",
      "subtitulo": "PARTE 1",
-     "enciende": 0.81,
-     "peso": 6.3
-    },
-    {
-     "img": "paginas/p015.jpg",
-     "caja_rel": [
-      0,
-      0.13,
-      1,
-      0.6
-     ],
-     "mov": "zoom_in",
-     "peso": 3.26
-    },
-    {
-     "mapa": "paginas/mapa.jpg",
-     "titulo": "BATTLEWORLD",
-     "subtitulo": "41 DOMINIOS",
-     "enciende": 0.3,
-     "abre": false,
-     "peso": 4.4
+     "enciende": 0.81
     }
    ]
   },
@@ -42,8 +22,8 @@
      "mapa": "paginas/mapa.jpg",
      "num": 1,
      "nombre": "GREENLAND",
-     "enciende": 1.11,
-     "peso": 1.94
+     "enciende": 1.07,
+     "peso": 1.84
     },
     {
      "img": "paginas/p005.jpg",
@@ -55,7 +35,7 @@
      ],
      "mov": "pan_der",
      "entrada": "destello",
-     "peso": 2.34
+     "peso": 2.44
     }
    ]
   },
@@ -71,7 +51,7 @@
       0.405
      ],
      "mov": "pan_der",
-     "peso": 1.94
+     "peso": 1.92
     },
     {
      "img": "paginas/p030.jpg",
@@ -82,7 +62,7 @@
       0.43
      ],
      "mov": "pan_der",
-     "peso": 2.02
+     "peso": 2.04
     },
     {
      "img": "paginas/p031.jpg",
@@ -93,7 +73,7 @@
       0.605
      ],
      "mov": "pan_der",
-     "peso": 1.16
+     "peso": 1.44
     },
     {
      "img": "paginas/p032.jpg",
@@ -104,7 +84,7 @@
       0.47
      ],
      "mov": "pan_izq",
-     "peso": 2.56
+     "peso": 2.42
     },
     {
      "img": "paginas/p032.jpg",
@@ -115,7 +95,7 @@
       0.65
      ],
      "mov": "pan_der",
-     "peso": 1.4
+     "peso": 1.24
     },
     {
      "img": "paginas/p034.jpg",
@@ -126,7 +106,7 @@
       0.8
      ],
      "mov": "zoom_in",
-     "peso": 1.24
+     "peso": 1.46
     }
    ]
   },
@@ -142,7 +122,7 @@
       1
      ],
      "mov": "pan_der",
-     "peso": 1.84
+     "peso": 1.64
     },
     {
      "img": "paginas/p071.jpg",
@@ -164,7 +144,7 @@
       0.99
      ],
      "mov": "zoom_in",
-     "peso": 2.8
+     "peso": 2.76
     },
     {
      "img": "paginas/p099.jpg",
@@ -175,7 +155,7 @@
       0.6
      ],
      "mov": "zoom_in",
-     "peso": 1.16
+     "peso": 1.3
     }
    ]
   },
@@ -191,7 +171,7 @@
       0.428
      ],
      "mov": "zoom_in",
-     "peso": 0.94
+     "peso": 1.14
     },
     {
      "img": "paginas/p011.jpg",
@@ -202,7 +182,7 @@
       0.42
      ],
      "mov": "pan_der",
-     "peso": 2.1
+     "peso": 1.44
     },
     {
      "img": "paginas/p011.jpg",
@@ -213,7 +193,7 @@
       1
      ],
      "mov": "zoom_in",
-     "peso": 0.98
+     "peso": 1.3
     },
     {
      "img": "paginas/p020.jpg",
@@ -240,7 +220,7 @@
       0.19
      ],
      "mov": "zoom_in",
-     "peso": 1.18
+     "peso": 1.16
     },
     {
      "img": "paginas/p018.jpg",
@@ -251,7 +231,7 @@
       0.8
      ],
      "mov": "pan_der",
-     "peso": 1.36
+     "peso": 1.4
     },
     {
      "img": "paginas/p019.jpg",
@@ -262,7 +242,7 @@
       0.72
      ],
      "mov": "zoom_in",
-     "peso": 1.86
+     "peso": 1.84
     },
     {
      "img": "paginas/p090.jpg",
@@ -273,7 +253,7 @@
       0.63
      ],
      "mov": "pan_der",
-     "peso": 1.02
+     "peso": 1.04
     }
    ]
   },
@@ -289,7 +269,7 @@
       0.25
      ],
      "mov": "pan_der",
-     "peso": 0.88
+     "peso": 0.9
     },
     {
      "img": "paginas/p025.jpg",
@@ -300,7 +280,7 @@
       0.6
      ],
      "mov": "zoom_in",
-     "peso": 2.64
+     "peso": 2.62
     }
    ]
   },
@@ -338,7 +318,7 @@
       1
      ],
      "mov": "zoom_in",
-     "peso": 2.14
+     "peso": 2.12
     }
    ]
   },
@@ -354,7 +334,7 @@
       0.283
      ],
      "mov": "zoom_in",
-     "peso": 1.52
+     "peso": 1.54
     },
     {
      "img": "paginas/p100.jpg",
@@ -365,7 +345,7 @@
       0.97
      ],
      "mov": "zoom_in",
-     "peso": 1.4
+     "peso": 1.72
     }
    ]
   },
@@ -397,7 +377,7 @@
       0.79
      ],
      "mov": "zoom_in",
-     "peso": 1.42
+     "peso": 1.36
     },
     {
      "img": "paginas/p107.jpg",
@@ -408,7 +388,7 @@
       0.595
      ],
      "mov": "zoom_in",
-     "peso": 1.96
+     "peso": 2.0
     }
    ]
   },
@@ -424,7 +404,7 @@
       0.155
      ],
      "mov": "pan_izq",
-     "peso": 1.14
+     "peso": 1.18
     },
     {
      "img": "paginas/p109.jpg",
@@ -435,7 +415,7 @@
       0.425
      ],
      "mov": "pan_der",
-     "peso": 1.84
+     "peso": 1.56
     }
    ]
   },
@@ -451,7 +431,7 @@
       0.275
      ],
      "mov": "zoom_in",
-     "peso": 1.76
+     "peso": 2.06
     },
     {
      "img": "paginas/p113.jpg",
@@ -462,7 +442,7 @@
       0.755
      ],
      "mov": "pan_der",
-     "peso": 0.8
+     "peso": 0.78
     },
     {
      "img": "paginas/p113.jpg",
@@ -473,7 +453,7 @@
       0.525
      ],
      "mov": "pan_der",
-     "peso": 2.06
+     "peso": 2.2
     }
    ]
   },
@@ -489,7 +469,7 @@
       1
      ],
      "mov": "pan_der",
-     "peso": 1.84
+     "peso": 2.1
     },
     {
      "img": "paginas/p115.jpg",
@@ -500,7 +480,7 @@
       0.5
      ],
      "mov": "pan_izq",
-     "peso": 2.24
+     "peso": 1.86
     }
    ]
   },
@@ -517,7 +497,7 @@
       1
      ],
      "mov": "zoom_in",
-     "peso": 2.08
+     "peso": 2.06
     },
     {
      "img": "paginas/p116.jpg",
@@ -528,7 +508,7 @@
       0.703
      ],
      "mov": "zoom_in",
-     "peso": 1.06
+     "peso": 1.08
     }
    ]
   },
@@ -566,7 +546,7 @@
       1
      ],
      "mov": "pan_der",
-     "peso": 1.54
+     "peso": 1.6
     }
    ]
   },
@@ -578,8 +558,8 @@
      "num": 2,
      "nombre": "DYSTOPIA",
      "desde": 1,
-     "enciende": 1.47,
-     "peso": 5.46
+     "enciende": 1.39,
+     "peso": 5.4
     },
     {
      "img": "paginas/p125.jpg",
@@ -591,7 +571,7 @@
      ],
      "mov": "zoom_in",
      "entrada": "destello",
-     "peso": 1.64
+     "peso": 1.63
     }
    ]
   }

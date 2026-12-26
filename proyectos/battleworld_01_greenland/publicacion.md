@@ -12,7 +12,7 @@ Battleworld Parte 1: Greenland. En Planet Hulk (2015), de Sam Humphries y Marc L
 #battleworld #secretwars #marvel #hulk #planethulk #steverogers #doctordoom #comics #shorts
 
 ## Portada
-Fotograma del segundo 15 (Greenland encendido en el mapa) con el texto «TODOS SON HULK».
+Fotograma del segundo 6 (Greenland encendido en el mapa) con el texto «TODOS SON HULK».
 
 ## Nota
-Dura 91 s. Episodio 1 de la serie Battleworld: crear una lista de reproducción «Battleworld: los 41 dominios».
+Dura 82 s. Episodio 1 de la serie Battleworld: crear una lista de reproducción «Battleworld: los 41 dominios».
