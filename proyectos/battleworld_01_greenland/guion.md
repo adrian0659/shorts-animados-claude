@@ -2,11 +2,11 @@
 
 Cómic: Planet Hulk (2015) #1-5, Sam Humphries (guion), Marc Laming (dibujo), Jordan Boyd (color); historia corta «Phoenix Burning» del #1, Greg Pak y Takeshi Miyazawa. Edición en inglés; las citas son traducción propia.
 Fuente: tomo «Planet Hulk: Warzones!» subido por el usuario a Drive → `paginas/pNNN.jpg` (NNN = orden en el CBZ desde 0). `mapa.jpg` = Secret Wars #2, pág. 47.
-Vertical 9:16, 87 s. Voz: «Cómics» (ElevenLabs, eleven_v4), flow_id `6AbwFHbnvUBxFWGzoEuJ`, session_id `o3uiFDxh0SBEsd4uq8jG`, generation_id `lxFCya3Mo61c40TDeJ0z` → `voz.mp3`. Aprobado.
+Vertical 9:16, 91 s. Voz: «Cómics» (ElevenLabs, eleven_v4), flow_id `6AbwFHbnvUBxFWGzoEuJ`, session_id `o3uiFDxh0SBEsd4uq8jG`, generation_id `lxFCya3Mo61c40TDeJ0z` → `voz_base.mp3`. Aprobado. La frase inicial («Explicando los dominios… ¡Parte uno!») se generó aparte: session_id `lxZNySwPmssrEPikcOG7`, generation_id `o8Fpfa3a1X4dl5MjsLa1` → `voz_intro.mp3`; unidas forman `voz.mp3`. En los siguientes episodios la voz abre solo con «Parte dos», «Parte tres»…
 
 | Pág. | Narración | Apoyo en el cómic |
 |---|---|---|
-| mapa, p015 | Este es Battleworld, el mundo que Doom armó con pedazos de universos muertos. Tiene cuarenta y un dominios... ¡y vamos a recorrerlos todos! | Mapa de Secret Wars #2 |
+| mapa, p015 | Explicando los dominios que aparecen en Battleworld. ¡Parte uno! Este es Battleworld, el mundo que Doom armó con pedazos de universos muertos. Tiene cuarenta y un dominios... ¡y vamos a recorrerlos todos! | Mapa de Secret Wars #2 |
 | mapa, p005 | Número uno: Greenland. La tierra donde todos son Hulk. | «The land where all is Hulk» (p020) |
 | p030-p034 | Todo empezó con una bomba gamma. Amadeus Cho logró modificarla en el aire para salvar a su ciudad. Y funcionó: nadie murió en la explosión... pero el gas los convirtió a todos en Hulks. | «He did it. Tweaked the bomb. Saved our lives» (p033) |
 | p085, p071, p008, p099 | Ahora hay tribus de Hulks, un muro hecho de cráneos y un tirano al que nadie se atreve a enfrentar: el Rey Rojo. | Muro de la guerra civil (p071) |
