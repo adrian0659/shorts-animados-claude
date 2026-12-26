@@ -1,0 +1,551 @@
+{
+ "salida": "salida/doom_una_palabra.mp4",
+ "voz": "voz.mp3",
+ "encuadre": "completo",
+ "tomas": [
+  {
+   "texto": "¿Sabías que Doctor Doom perdió su poder de dios por decir una sola palabra?",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/sw9_021.jpg",
+     "caja_rel": [
+      0.5,
+      0.165,
+      0.86,
+      0.33
+     ],
+     "mov": "zoom_in",
+     "peso": 2.0
+    },
+    {
+     "img": "paginas/sw9_019.jpg",
+     "caja_rel": [
+      0,
+      0.12,
+      1,
+      0.98
+     ],
+     "mov": "zoom_in",
+     "peso": 3.1
+    }
+   ]
+  },
+  {
+   "texto": "Cuando el multiverso murió, Doom salvó los pedazos que quedaban y armó un mundo donde él era dios.",
+   "vinetas": [
+    {
+     "img": "paginas/sw1_035_contraste.jpg",
+     "caja_rel": [
+      0.17,
+      0.405,
+      0.8,
+      0.6
+     ],
+     "mov": "pan_der",
+     "peso": 1.7
+    },
+    {
+     "img": "paginas/sw2_047.jpg",
+     "caja_rel": [
+      0.18,
+      0.1,
+      1,
+      1
+     ],
+     "mov": "zoom_out",
+     "peso": 1.7
+    },
+    {
+     "img": "paginas/sw2_020.jpg",
+     "caja_rel": [
+      0.42,
+      0.43,
+      0.99,
+      0.77
+     ],
+     "mov": "zoom_in",
+     "peso": 2.38
+    }
+   ]
+  },
+  {
+   "texto": "Pero también se quedó con la esposa y los hijos de su peor enemigo: Reed Richards.",
+   "vinetas": [
+    {
+     "img": "paginas/sw4_012.jpg",
+     "caja_rel": [
+      0.25,
+      0.62,
+      0.64,
+      0.98
+     ],
+     "mov": "zoom_in",
+     "peso": 2.22
+    },
+    {
+     "img": "paginas/sw9_008.jpg",
+     "caja_rel": [
+      0.28,
+      0.64,
+      0.85,
+      1
+     ],
+     "mov": "zoom_in",
+     "peso": 2.6
+    }
+   ]
+  },
+  {
+   "texto": "Mientras Black Panther lo distraía en plena batalla,",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/sw9_005.jpg",
+     "caja_rel": [
+      0,
+      0.385,
+      0.66,
+      0.635
+     ],
+     "mov": "zoom_in",
+     "peso": 1.4
+    },
+    {
+     "img": "paginas/sw9_013.jpg",
+     "caja_rel": [
+      0.36,
+      0,
+      1,
+      0.5
+     ],
+     "mov": "pan_der",
+     "peso": 1.3
+    }
+   ]
+  },
+  {
+   "texto": "Reed llegó hasta la fuente de su poder: Owen Reece, el Hombre Molécula.",
+   "vinetas": [
+    {
+     "img": "paginas/sw9_010.jpg",
+     "caja_rel": [
+      0.036,
+      0.51,
+      0.49,
+      0.73
+     ],
+     "mov": "zoom_in",
+     "peso": 2.02
+    },
+    {
+     "img": "paginas/sw9_010.jpg",
+     "caja_rel": [
+      0.036,
+      0.745,
+      0.49,
+      0.975
+     ],
+     "mov": "pan_der",
+     "peso": 0.98
+    },
+    {
+     "img": "paginas/sw9_010.jpg",
+     "caja_rel": [
+      0.505,
+      0.745,
+      0.96,
+      0.975
+     ],
+     "mov": "pan_der",
+     "peso": 1.28
+    }
+   ]
+  },
+  {
+   "texto": "Doom lo encontró ahí y se burló de él: «Ni siquiera pudiste salvar a tu familia».",
+   "vinetas": [
+    {
+     "img": "paginas/sw9_016.jpg",
+     "caja_rel": [
+      0.036,
+      0.025,
+      0.4,
+      0.33
+     ],
+     "mov": "zoom_in",
+     "peso": 1.22
+    },
+    {
+     "img": "paginas/sw9_016.jpg",
+     "caja_rel": [
+      0.13,
+      0.333,
+      0.72,
+      0.468
+     ],
+     "mov": "pan_der",
+     "peso": 1.12
+    },
+    {
+     "img": "paginas/sw9_016.jpg",
+     "caja_rel": [
+      0.036,
+      0.47,
+      0.49,
+      0.76
+     ],
+     "mov": "zoom_in",
+     "peso": 1.28
+    },
+    {
+     "img": "paginas/sw9_016.jpg",
+     "caja_rel": [
+      0.497,
+      0.47,
+      0.965,
+      0.76
+     ],
+     "mov": "zoom_in",
+     "peso": 0.88
+    }
+   ]
+  },
+  {
+   "texto": "Pero Owen decidió que la pelea fuera justa y los hizo iguales.",
+   "vinetas": [
+    {
+     "img": "paginas/sw9_017.jpg",
+     "caja_rel": [
+      0.635,
+      0.025,
+      0.965,
+      0.315
+     ],
+     "mov": "zoom_in",
+     "peso": 2.62
+    },
+    {
+     "img": "paginas/sw9_017.jpg",
+     "caja_rel": [
+      0,
+      0.32,
+      1,
+      0.505
+     ],
+     "mov": "pan_der",
+     "peso": 1.38
+    }
+   ]
+  },
+  {
+   "texto": "¡Por primera vez en años, Doom ya no era omnipotente!",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/sw9_017.jpg",
+     "caja_rel": [
+      0.036,
+      0.49,
+      0.965,
+      0.79
+     ],
+     "mov": "pan_der",
+     "peso": 1.62
+    },
+    {
+     "img": "paginas/sw9_017.jpg",
+     "caja_rel": [
+      0.3,
+      0.74,
+      1,
+      1
+     ],
+     "mov": "pan_der",
+     "peso": 1.76
+    }
+   ]
+  },
+  {
+   "texto": "Reed lo atrapó entre sus brazos y le gritó: «¡Me robaste mi familia!».",
+   "vinetas": [
+    {
+     "img": "paginas/sw9_018.jpg",
+     "caja_rel": [
+      0,
+      0.35,
+      0.62,
+      0.76
+     ],
+     "mov": "zoom_in",
+     "peso": 2.32
+    },
+    {
+     "img": "paginas/sw9_018.jpg",
+     "caja_rel": [
+      0.45,
+      0.725,
+      0.985,
+      0.975
+     ],
+     "mov": "pan_der",
+     "peso": 1.6
+    }
+   ]
+  },
+  {
+   "texto": "Entonces Doom, furioso, le reclamó: «Crees que si tuvieras este poder, podrías haberlo hecho mucho mejor... ¿cierto?».",
+   "vinetas": [
+    {
+     "img": "paginas/sw9_020.jpg",
+     "caja_rel": [
+      0.15,
+      0.28,
+      0.88,
+      0.6
+     ],
+     "mov": "zoom_in",
+     "peso": 2.5
+    },
+    {
+     "img": "paginas/sw9_020.jpg",
+     "caja_rel": [
+      0.1,
+      0.6,
+      0.965,
+      0.8
+     ],
+     "mov": "pan_der",
+     "peso": 3.46
+    },
+    {
+     "img": "paginas/sw9_020.jpg",
+     "caja_rel": [
+      0.25,
+      0.795,
+      1,
+      1
+     ],
+     "mov": "pan_der",
+     "peso": 0.76
+    }
+   ]
+  },
+  {
+   "texto": "Reed contestó: «Sí. Y ambos lo sabemos».",
+   "vinetas": [
+    {
+     "img": "paginas/sw9_021.jpg",
+     "caja_rel": [
+      0,
+      0,
+      0.7,
+      0.165
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Y a Doom se le escapó la verdad:",
+   "vinetas": [
+    {
+     "img": "paginas/sw9_021.jpg",
+     "caja_rel": [
+      0.35,
+      0.165,
+      0.9,
+      0.33
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "«Sí... ¡maldito seas!».",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/sw9_021.jpg",
+     "caja_rel": [
+      0,
+      0.312,
+      1,
+      0.605
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Owen lo escuchó todo: «Muy bien. Si ambos concuerdan...».",
+   "vinetas": [
+    {
+     "img": "paginas/sw9_021.jpg",
+     "caja_rel": [
+      0.24,
+      0.69,
+      0.76,
+      0.86
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Doom solo alcanzó a decir: «Espera... no».",
+   "vinetas": [
+    {
+     "img": "paginas/sw9_021.jpg",
+     "caja_rel": [
+      0.4,
+      0.83,
+      0.9,
+      1
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Y su mundo entero estalló.",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/sw9_022.jpg",
+     "caja_rel": [
+      0.036,
+      0.715,
+      0.965,
+      0.98
+     ],
+     "mov": "zoom_in",
+     "peso": 1.04
+    },
+    {
+     "img": "paginas/sw9_022_contraste.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.715
+     ],
+     "mov": "zoom_out",
+     "peso": 0.88
+    }
+   ]
+  },
+  {
+   "texto": "Con ese poder, Reed recuperó a su familia y empezó a crear universos nuevos.",
+   "vinetas": [
+    {
+     "img": "paginas/sw9_036.jpg",
+     "caja_rel": [
+      0.325,
+      0.02,
+      0.97,
+      0.315
+     ],
+     "mov": "pan_der",
+     "peso": 2.22
+    },
+    {
+     "img": "paginas/sw9_035.jpg",
+     "caja_rel": [
+      0,
+      0.29,
+      1,
+      0.86
+     ],
+     "mov": "zoom_out",
+     "peso": 2.24
+    }
+   ]
+  },
+  {
+   "texto": "¿Y Doom? Despertó en su castillo, se quitó la máscara...",
+   "vinetas": [
+    {
+     "img": "paginas/sw9_037.jpg",
+     "caja_rel": [
+      0.036,
+      0.235,
+      0.495,
+      0.8
+     ],
+     "mov": "zoom_in",
+     "peso": 2.06
+    },
+    {
+     "img": "paginas/sw9_037.jpg",
+     "caja_rel": [
+      0.25,
+      0.8,
+      0.8,
+      1
+     ],
+     "mov": "zoom_in",
+     "peso": 1.36
+    }
+   ]
+  },
+  {
+   "texto": "y su rostro estaba curado.",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/sw9_038.jpg",
+     "caja_rel": [
+      0.2,
+      0.02,
+      0.75,
+      0.29
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "El cómic no dice quién lo hizo, pero todo apunta a Reed.",
+   "vinetas": [
+    {
+     "img": "paginas/sw9_038.jpg",
+     "caja_rel": [
+      0.25,
+      0.308,
+      0.75,
+      0.556
+     ],
+     "mov": "zoom_in",
+     "peso": 1.76
+    },
+    {
+     "img": "paginas/sw9_036.jpg",
+     "caja_rel": [
+      0.02,
+      0.02,
+      0.32,
+      0.315
+     ],
+     "mov": "zoom_in",
+     "peso": 1.68
+    }
+   ]
+  },
+  {
+   "texto": "¿Tú habrías perdonado a Doom? Te leo en los comentarios.",
+   "vinetas": [
+    {
+     "img": "paginas/sw9_038.jpg",
+     "caja_rel": [
+      0.1,
+      0.56,
+      0.98,
+      1
+     ],
+     "mov": "zoom_out"
+    }
+   ]
+  }
+ ]
+}
