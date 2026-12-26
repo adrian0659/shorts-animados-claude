@@ -1,6 +1,6 @@
 # Bebedero automático para gallinas con una cubeta (tutorial)
 
-Estado: guion y voz aprobados. Estilo 3D igual a los videos anteriores (se probó y se descartó uno tipo película). Todo ocurre dentro de un gallinero, no en el campo. Borrador aprobado; en versión final.
+Estado: guion y voz aprobados. Estilo 3D igual a los videos anteriores (se probó y se descartó uno tipo película). Todo ocurre dentro de un gallinero, no en el campo. Borrador aprobado; versión final terminada.
 
 Título del gancho (escena 1): ESTÁ DE CABEZA / Y NO SE DERRAMA
 Título 1 (escenas 2 a 6): TUS GALLINAS / SE SIRVEN SOLAS
