@@ -1,0 +1,8 @@
+{"salida": "salida/muestra_transiciones.mp4", "encuadre": "completo", "efectos": 0.6, "tomas": [
+ {"dur": 3.4, "mapa": "paginas/mapa.jpg", "titulo": "BATTLEWORLD", "subtitulo": "41 DOMINIOS"},
+ {"dur": 3.0, "mapa": "paginas/mapa.jpg", "num": 1, "nombre": "GREENLAND"},
+ {"dur": 1.6, "img": "paginas/sw2_020.jpg", "caja_rel": [0.42, 0.44, 0.965, 0.765], "mov": "pan_der", "entrada": "destello"},
+ {"dur": 2.6, "mapa": "paginas/mapa.jpg", "num": 2, "nombre": "DYSTOPIA", "desde": 1},
+ {"dur": 1.6, "img": "paginas/sw2_020.jpg", "caja_rel": [0, 0, 1, 0.43], "mov": "pan_der", "entrada": "destello"},
+ {"dur": 3.0, "mapa": "paginas/mapa.jpg", "num": 3, "nombre": "DOMINIO DE APOCALYPSE", "desde": "centro"}
+]}

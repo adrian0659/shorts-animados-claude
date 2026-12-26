@@ -27,3 +27,9 @@ Además `ffmpeg`.
 - Primeros planos de caras para emociones; viñetas anchas para acción (el motor las recorre).
 - `"impacto": true` en el gancho, en los golpes y en el giro final.
 - Los cómics tienen derechos de autor: el uso en redes es responsabilidad de quien publica.
+
+## Tomas del planeta Battleworld
+- `mapa.py`: la cámara vuela por el mapa, el territorio se enciende en verde y sale su nombre. Opciones en su cabecera; ejemplo en `../proyectos/battleworld/muestra.json`.
+- `battleworld_territorios.png`: silueta de los 41 territorios (la genera `separar_mapa.py`, solo si cambia el mapa).
+- El mapa es la página 47 de Secret Wars #2 y no se sube al repo: guardarlo como `paginas/mapa.jpg` en el proyecto.
+- `render_rapido.py`: render en varios procesos; con `"efectos": 0.6` en el plan agrega sonidos sintetizados.

@@ -26,6 +26,8 @@ Plan (ver ejemplos/plan_ejemplo.json):
   ninguno de los dos se usa la página completa.
 - "mov": auto, zoom_in, zoom_out, pan_der, pan_izq, pan_abajo, pan_arriba, quieto.
 - "dur": segundos fijos (solo si no hay voz).
+- "mapa": en vez de "img", el planeta de Battleworld con sus territorios que se encienden (ver mapa.py).
+- "entrada": "destello" = la toma entra con un destello verde a pantalla completa.
 - "peso" en una viñeta: cuánto tiempo recibe dentro de su frase (por defecto 1).
 """
 import difflib
@@ -40,6 +42,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import mapa  # noqa: E402
 import paneles  # noqa: E402
 
 ANCHO, ALTO, FPS = 1080, 1920, 30
@@ -247,6 +250,14 @@ def cuadro_completo(img, caja, mov, u, t_local, impacto):
 
 
 def cuadro(v, base, u, t_local):
+    """Un cuadro de la toma, con su transición de entrada ("entrada": "destello" o [r, g, b]) si la pide."""
+    im = mapa.cuadro_mapa(v, base, u, t_local, ANCHO, ALTO) if "mapa" in v else cuadro_vineta(v, base, u, t_local)
+    if v.get("entrada"):
+        im = mapa.destello(im, v["entrada"], t_local)
+    return im
+
+
+def cuadro_vineta(v, base, u, t_local):
     ruta, caja = caja_de(v, base)
     img = pagina(ruta)
     if COMPLETO:
