@@ -1,0 +1,448 @@
+{
+ "salida": "salida/groot_palillo.mp4",
+ "voz": "voz.mp3",
+ "encuadre": "completo",
+ "tomas": [
+  {
+   "texto": "Star Lord está en el suelo, derrotado y a punto de morir. Lo único que le queda... es un palillo de dientes.",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/sw8_016.jpg",
+     "caja_rel": [
+      0.63,
+      0.025,
+      0.965,
+      0.345
+     ],
+     "mov": "zoom_in",
+     "peso": 3.76
+    },
+    {
+     "img": "paginas/sw8_017.jpg",
+     "caja_rel": [
+      0.035,
+      0.025,
+      0.35,
+      0.315
+     ],
+     "mov": "zoom_in",
+     "peso": 3.38
+    }
+   ]
+  },
+  {
+   "texto": "¡Y con eso va a destruir el castillo de un dios!",
+   "vinetas": [
+    {
+     "img": "paginas/sw2_020.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.43
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "En Secret Wars, Doctor Doom gobierna lo poco que quedó del multiverso, sentado en un trono hecho con un árbol gigantesco.",
+   "vinetas": [
+    {
+     "img": "paginas/sw2_020.jpg",
+     "caja_rel": [
+      0.4,
+      0.78,
+      0.85,
+      0.975
+     ],
+     "mov": "zoom_in",
+     "peso": 4.04
+    },
+    {
+     "img": "paginas/sw2_020.jpg",
+     "caja_rel": [
+      0.42,
+      0.44,
+      0.965,
+      0.765
+     ],
+     "mov": "zoom_out",
+     "peso": 2.9
+    }
+   ]
+  },
+  {
+   "texto": "Star Lord ayuda a los dos Reed Richards a entrar a escondidas en su castillo... y lo dejan solo, arreglando la nave.",
+   "vinetas": [
+    {
+     "img": "paginas/sw8_009.jpg",
+     "caja_rel": [
+      0.1,
+      0.2,
+      1,
+      0.525
+     ],
+     "mov": "pan_der",
+     "peso": 3.68
+    },
+    {
+     "img": "paginas/sw8_009.jpg",
+     "caja_rel": [
+      0.655,
+      0.555,
+      0.965,
+      0.85
+     ],
+     "mov": "zoom_in",
+     "peso": 2.5
+    }
+   ]
+  },
+  {
+   "texto": "Entonces lo encuentra Black Swan, una fanática de Doom: «Sirvo a mi dios, destruyendo a aquellos que se alzan en su contra».",
+   "vinetas": [
+    {
+     "img": "paginas/sw8_015.jpg",
+     "caja_rel": [
+      0.495,
+      0.025,
+      0.965,
+      0.26
+     ],
+     "mov": "pan_izq",
+     "peso": 3.16
+    },
+    {
+     "img": "paginas/sw8_015.jpg",
+     "caja_rel": [
+      0.4,
+      0.275,
+      1,
+      0.64
+     ],
+     "mov": "pan_der",
+     "peso": 4.34
+    }
+   ]
+  },
+  {
+   "texto": "¡De un solo golpe lo manda a volar, justo hasta el trono!",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/sw8_016.jpg",
+     "caja_rel": [
+      0,
+      0.02,
+      0.64,
+      0.35
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Él se arrastra, herido, buscando algo entre las raíces: «Una pequeña astilla sobrevive al fin de todo... y yo voy y la pierdo».",
+   "vinetas": [
+    {
+     "img": "paginas/sw8_016.jpg",
+     "caja_rel": [
+      0.63,
+      0.025,
+      0.965,
+      0.345
+     ],
+     "mov": "zoom_out",
+     "peso": 3.8
+    },
+    {
+     "img": "paginas/sw8_016.jpg",
+     "caja_rel": [
+      0.325,
+      0.355,
+      0.9,
+      0.655
+     ],
+     "mov": "zoom_in",
+     "peso": 4.62
+    }
+   ]
+  },
+  {
+   "texto": "Y le da una última oportunidad: «Si te detienes ahora mismo, te prometo no usar esto».",
+   "vinetas": [
+    {
+     "img": "paginas/sw8_016.jpg",
+     "caja_rel": [
+      0.04,
+      0.665,
+      0.665,
+      0.98
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Ella se burla: «¿Una última amenaza vacía? Hora de morir».",
+   "vinetas": [
+    {
+     "img": "paginas/sw8_016.jpg",
+     "caja_rel": [
+      0.04,
+      0.425,
+      0.322,
+      0.655
+     ],
+     "mov": "zoom_in",
+     "peso": 1.12
+    },
+    {
+     "img": "paginas/sw8_016.jpg",
+     "caja_rel": [
+      0.2,
+      0.665,
+      0.665,
+      0.98
+     ],
+     "mov": "zoom_in",
+     "peso": 2.84
+    }
+   ]
+  },
+  {
+   "texto": "Star Lord sonríe: «Saluda a mi amiguito».",
+   "vinetas": [
+    {
+     "img": "paginas/sw8_016.jpg",
+     "caja_rel": [
+      0.665,
+      0.665,
+      1,
+      1
+     ],
+     "mov": "zoom_in",
+     "peso": 1.24
+    },
+    {
+     "img": "paginas/sw8_017.jpg",
+     "caja_rel": [
+      0.035,
+      0.025,
+      0.35,
+      0.315
+     ],
+     "mov": "zoom_in",
+     "peso": 1.42
+    }
+   ]
+  },
+  {
+   "texto": "¡Y clava el palillo en el árbol!",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/sw8_017.jpg",
+     "caja_rel": [
+      0.36,
+      0.065,
+      0.607,
+      0.31
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Las raíces empiezan a moverse. «¿Qué es esto?», pregunta ella. Y él responde: «Espéralo...».",
+   "vinetas": [
+    {
+     "img": "paginas/sw8_017.jpg",
+     "caja_rel": [
+      0.615,
+      0.025,
+      0.965,
+      0.315
+     ],
+     "mov": "zoom_in",
+     "peso": 2.3
+    },
+    {
+     "img": "paginas/sw8_017.jpg",
+     "caja_rel": [
+      0.25,
+      0.33,
+      0.72,
+      0.495
+     ],
+     "mov": "pan_der",
+     "peso": 2.0
+    },
+    {
+     "img": "paginas/sw8_017.jpg",
+     "caja_rel": [
+      0.62,
+      0.33,
+      0.965,
+      0.495
+     ],
+     "mov": "pan_der",
+     "peso": 2.1
+    }
+   ]
+  },
+  {
+   "texto": "Una mano enorme sale del trono. «Yo... yo...».",
+   "vinetas": [
+    {
+     "img": "paginas/sw8_017.jpg",
+     "caja_rel": [
+      0,
+      0.48,
+      1,
+      1
+     ],
+     "mov": "pan_der",
+     "peso": 2.32
+    },
+    {
+     "img": "paginas/sw8_017.jpg",
+     "caja_rel": [
+      0.3,
+      0.5,
+      1,
+      0.9
+     ],
+     "mov": "pan_der",
+     "peso": 1.58
+    }
+   ]
+  },
+  {
+   "texto": "«¡YO SOY GROOT!».",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/sw8_018.jpg",
+     "caja_rel": [
+      0.1,
+      0,
+      0.95,
+      0.76
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "¡Y el castillo de Doom vuela en pedazos!",
+   "vinetas": [
+    {
+     "img": "paginas/sw8_018.jpg",
+     "caja_rel": [
+      0,
+      0.28,
+      1,
+      0.72
+     ],
+     "mov": "pan_der"
+    }
+   ]
+  },
+  {
+   "texto": "Lo mejor es que la pista estuvo ahí siempre: Star Lord traía ese palillo en la mano desde varios números antes.",
+   "vinetas": [
+    {
+     "img": "paginas/sw8_009.jpg",
+     "caja_rel": [
+      0.36,
+      0.585,
+      0.645,
+      0.86
+     ],
+     "mov": "zoom_in",
+     "peso": 2.46
+    },
+    {
+     "img": "paginas/sw8_003.jpg",
+     "caja_rel": [
+      0.42,
+      0.1,
+      0.78,
+      0.285
+     ],
+     "mov": "zoom_in",
+     "peso": 1.8
+    },
+    {
+     "img": "paginas/sw4_007.jpg",
+     "caja_rel": [
+      0.28,
+      0.645,
+      0.6,
+      0.86
+     ],
+     "mov": "zoom_in",
+     "peso": 1.92
+    }
+   ]
+  },
+  {
+   "texto": "No era una manía. Era lo último que le quedaba de su mejor amigo.",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/sw8_016.jpg",
+     "caja_rel": [
+      0.325,
+      0.355,
+      0.9,
+      0.655
+     ],
+     "mov": "zoom_out",
+     "peso": 1.12
+    },
+    {
+     "img": "paginas/sw8_018.jpg",
+     "caja_rel": [
+      0.25,
+      0.1,
+      0.75,
+      0.4
+     ],
+     "mov": "zoom_in",
+     "peso": 2.82
+    }
+   ]
+  },
+  {
+   "texto": "¿Qué otro personaje merecía volver así? Te leo en los comentarios.",
+   "vinetas": [
+    {
+     "img": "paginas/sw8_018.jpg",
+     "caja_rel": [
+      0.1,
+      0,
+      0.95,
+      0.76
+     ],
+     "mov": "zoom_out",
+     "peso": 2.14
+    },
+    {
+     "img": "paginas/sw8_018.jpg",
+     "caja_rel": [
+      0.68,
+      0.765,
+      0.96,
+      0.975
+     ],
+     "mov": "zoom_in",
+     "peso": 1.95
+    }
+   ]
+  }
+ ]
+}
