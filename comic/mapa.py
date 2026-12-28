@@ -6,7 +6,8 @@ En el plan, una viñeta de mapa lleva "mapa" en vez de "img":
   {"mapa": "paginas/mapa.jpg", "num": 1, "nombre": "GREENLAND"}                       # vuela del planeta al territorio 1
   {"mapa": "paginas/mapa.jpg", "num": 2, "nombre": "DYSTOPIA", "desde": 1}            # vuela del territorio 1 al 2
 Opcionales: "desde": "planeta" (por defecto), "centro" o un número; "enciende": segundo en que se ilumina (0.75);
-"color": [r, g, b]; "abre": false = el planeta completo entra sin el blanco inicial. La viñeta que sigue puede llevar "entrada": "destello" para salir del mapa con el destello verde.
+"color": [r, g, b]; "cerca": true = en los territorios que salen en las dos orillas (3, 37 y 38) la cámara se acerca al lado izquierdo;
+"abre": false = el planeta completo entra sin el blanco inicial. La viñeta que sigue puede llevar "entrada": "destello" para salir del mapa con el destello verde.
 Los territorios vienen de battleworld_territorios.png (lo genera separar_mapa.py).
 """
 import functools
@@ -72,14 +73,18 @@ def zona(n):
     return caja, (float(np.median(xs)), float(np.median(ys)))
 
 
-def encuadre(que):
+def encuadre(que, cerca=False):
     """(cx, cy, ancho) de la cámara en píxeles del mapa."""
     if que == "planeta":
         return 1286, 832, 1430
     if que == "centro":
         return 1280, 850, 620
     if que in (3, 37, 38):
-        return 1286, 832, 1840
+        if not cerca:
+            return 1286, 832, 1840
+        ys, xs = np.where(etiquetas()[:, :1286] == que)
+        ancho = max(430, (xs.max() - xs.min()) * 1.7, (ys.max() - ys.min()) * 1.05)
+        return float((xs.min() + xs.max()) / 2 + 0.12 * ancho), float((ys.min() + ys.max()) / 2), float(ancho)
     (x0, y0, x1, y1), _ = zona(que)
     return (x0 + x1) / 2, (y0 + y1) / 2 + 0.05 * (y1 - y0), min(900, max(430, (x1 - x0) * 1.3, (y1 - y0) * 1.05))
 
@@ -169,7 +174,7 @@ def cuadro_mapa(v, base, u, t, W, H):
         if n is None:
             cx, cy, w = encuadre("planeta")
             return cx, cy, w * (1.3 - 0.3 * suave(tt / max(dur, 0.1)))
-        a, b = encuadre(v.get("desde", "planeta")), encuadre(n)
+        a, b = encuadre(v.get("desde", "planeta"), v.get("cerca")), encuadre(n, v.get("cerca"))
         e = suave(tt / (tp + 0.1))
         w = a[2] * (b[2] / a[2]) ** e  # zoom parejo a la vista
         # el paneo sigue al zoom para que el destino no se salga de cuadro
@@ -214,7 +219,7 @@ def cuadro_mapa(v, base, u, t, W, H):
 
     edad = t - tp
     if edad > 0:
-        fin = encuadre(n)[2]
+        fin = encuadre(n, v.get("cerca"))[2]
         im = ImageEnhance.Brightness(im).enhance(1 - 0.58 * suave(edad / 0.4))
         latido = 0.93 + 0.07 * np.cos(edad * 5)
         encender(im, n, min(1.0, edad / 0.14) * latido, vista, W, H, color, fin)

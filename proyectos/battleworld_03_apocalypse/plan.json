@@ -1,0 +1,651 @@
+{
+ "salida": "salida/battleworld_03_apocalypse.mp4",
+ "voz": "voz.mp3",
+ "encuadre": "completo",
+ "efectos": 0.35,
+ "tomas": [
+  {
+   "texto": "Explicando los dominios de Battleworld. ¡Parte tres!",
+   "vinetas": [
+    {
+     "mapa": "paginas/mapa.jpg",
+     "titulo": "BATTLEWORLD",
+     "subtitulo": "PARTE 3",
+     "enciende": 0.73
+    }
+   ]
+  },
+  {
+   "texto": "Número tres: el Dominio de Apocalypse. Aquí mandan los mutantes, y los humanos viven encerrados en un gueto.",
+   "vinetas": [
+    {
+     "mapa": "paginas/mapa.jpg",
+     "num": 3,
+     "nombre": "DOMINIO DE APOCALYPSE",
+     "cerca": true,
+     "enciende": 1.41,
+     "peso": 3.06
+    },
+    {
+     "img": "paginas/1_05.jpg",
+     "caja_rel": [
+      0,
+      0.06,
+      1,
+      0.27
+     ],
+     "mov": "pan_der",
+     "entrada": "destello",
+     "peso": 1.26
+    },
+    {
+     "img": "paginas/1_22.jpg",
+     "caja_rel": [
+      0.04,
+      0.62,
+      0.6,
+      0.9
+     ],
+     "mov": "zoom_in",
+     "peso": 2.88
+    }
+   ]
+  },
+  {
+   "texto": "Su rey es Apocalypse, y su única ley es: que sobreviva el más fuerte.",
+   "vinetas": [
+    {
+     "img": "paginas/5_00.jpg",
+     "caja_rel": [
+      0,
+      0.14,
+      1,
+      0.86
+     ],
+     "mov": "zoom_in",
+     "peso": 1.12
+    },
+    {
+     "img": "paginas/1_05.jpg",
+     "caja_rel": [
+      0.4,
+      0.33,
+      0.97,
+      0.67
+     ],
+     "mov": "zoom_in",
+     "peso": 1.48
+    },
+    {
+     "img": "paginas/2_20.jpg",
+     "caja_rel": [
+      0,
+      0.17,
+      1,
+      0.83
+     ],
+     "mov": "zoom_in",
+     "peso": 2.0
+    }
+   ]
+  },
+  {
+   "texto": "Pero un chico puede arruinarlo todo. Se llama Doug Ramsey, y su poder es entender cualquier idioma... y la verdad detrás de cada palabra.",
+   "vinetas": [
+    {
+     "img": "paginas/1_06.jpg",
+     "caja_rel": [
+      0.06,
+      0.025,
+      0.6,
+      0.19
+     ],
+     "mov": "pan_der",
+     "peso": 2.02
+    },
+    {
+     "img": "paginas/5_09.jpg",
+     "caja_rel": [
+      0.69,
+      0.24,
+      0.975,
+      0.565
+     ],
+     "mov": "zoom_in",
+     "peso": 1.16
+    },
+    {
+     "img": "paginas/2_16.jpg",
+     "caja_rel": [
+      0.03,
+      0.55,
+      0.45,
+      0.96
+     ],
+     "mov": "zoom_in",
+     "peso": 2.18
+    },
+    {
+     "img": "paginas/1_24.jpg",
+     "caja_rel": [
+      0.235,
+      0.137,
+      0.388,
+      0.262
+     ],
+     "mov": "zoom_in",
+     "peso": 2.46
+    }
+   ]
+  },
+  {
+   "texto": "Por eso descubre el secreto de los humanos: esconden un virus capaz de matar a todos los mutantes.",
+   "vinetas": [
+    {
+     "img": "paginas/1_23.jpg",
+     "caja_rel": [
+      0.38,
+      0.62,
+      0.94,
+      0.88
+     ],
+     "mov": "pan_der",
+     "peso": 2.58
+    },
+    {
+     "img": "paginas/3_16.jpg",
+     "caja_rel": [
+      0.05,
+      0.32,
+      0.95,
+      0.73
+     ],
+     "mov": "zoom_in",
+     "peso": 0.84
+    },
+    {
+     "img": "paginas/1_26.jpg",
+     "caja_rel": [
+      0,
+      0.12,
+      1,
+      0.6
+     ],
+     "mov": "zoom_in",
+     "peso": 2.08
+    }
+   ]
+  },
+  {
+   "texto": "Los jinetes de Apocalypse atacan el gueto para quitárselo. Los X-Men llegan a detenerlos. Y entonces aparece él, toma el virus... y Doug entiende la verdad.",
+   "vinetas": [
+    {
+     "img": "paginas/3_15.jpg",
+     "caja_rel": [
+      0,
+      0.62,
+      1,
+      0.985
+     ],
+     "mov": "pan_der",
+     "peso": 1.52
+    },
+    {
+     "img": "paginas/3_16.jpg",
+     "caja_rel": [
+      0.055,
+      0.118,
+      0.305,
+      0.3
+     ],
+     "mov": "zoom_in",
+     "peso": 1.98
+    },
+    {
+     "img": "paginas/3_17.jpg",
+     "caja_rel": [
+      0.5,
+      0.05,
+      0.93,
+      0.33
+     ],
+     "mov": "zoom_in",
+     "peso": 1.58
+    },
+    {
+     "img": "paginas/3_18.jpg",
+     "caja_rel": [
+      0.05,
+      0.03,
+      0.49,
+      0.32
+     ],
+     "mov": "zoom_in",
+     "peso": 1.7
+    },
+    {
+     "img": "paginas/3_18.jpg",
+     "caja_rel": [
+      0.05,
+      0.34,
+      0.49,
+      0.635
+     ],
+     "mov": "zoom_in",
+     "peso": 0.7
+    },
+    {
+     "img": "paginas/3_18.jpg",
+     "caja_rel": [
+      0.05,
+      0.65,
+      0.49,
+      0.97
+     ],
+     "mov": "zoom_in",
+     "peso": 2.12
+    }
+   ]
+  },
+  {
+   "texto": "Apocalypse no quería destruirlo.",
+   "vinetas": [
+    {
+     "img": "paginas/3_18.jpg",
+     "caja_rel": [
+      0.51,
+      0.65,
+      0.95,
+      0.97
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "¡Quería usarlo!",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/3_19.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.6
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "«Veamos quién es apto para sobrevivir». Y lo libera contra su propia gente.",
+   "vinetas": [
+    {
+     "img": "paginas/3_19.jpg",
+     "caja_rel": [
+      0.3,
+      0.0,
+      0.8,
+      0.3
+     ],
+     "mov": "zoom_in",
+     "peso": 2.28
+    },
+    {
+     "img": "paginas/3_19.jpg",
+     "caja_rel": [
+      0,
+      0.3,
+      1,
+      0.85
+     ],
+     "mov": "zoom_in",
+     "peso": 0.86
+    },
+    {
+     "img": "paginas/4_02.jpg",
+     "caja_rel": [
+      0,
+      0.42,
+      1,
+      1
+     ],
+     "mov": "pan_der",
+     "peso": 1.56
+    }
+   ]
+  },
+  {
+   "texto": "¿El problema? Que él tampoco era apto. El virus vuelve sus poderes en su contra, y el rey se derrite frente a todos.",
+   "vinetas": [
+    {
+     "img": "paginas/4_14.jpg",
+     "caja_rel": [
+      0.6,
+      0.67,
+      0.95,
+      0.86
+     ],
+     "mov": "zoom_in",
+     "peso": 1.02
+    },
+    {
+     "img": "paginas/4_12.jpg",
+     "caja_rel": [
+      0,
+      0.02,
+      1,
+      0.34
+     ],
+     "mov": "pan_der",
+     "peso": 1.5
+    },
+    {
+     "img": "paginas/4_12.jpg",
+     "caja_rel": [
+      0.03,
+      0.36,
+      0.97,
+      0.58
+     ],
+     "mov": "pan_der",
+     "peso": 1.88
+    },
+    {
+     "img": "paginas/4_15.jpg",
+     "caja_rel": [
+      0.04,
+      0.02,
+      0.95,
+      0.7
+     ],
+     "mov": "zoom_in",
+     "peso": 1.34
+    },
+    {
+     "img": "paginas/4_12.jpg",
+     "caja_rel": [
+      0.03,
+      0.61,
+      0.97,
+      0.82
+     ],
+     "mov": "pan_der",
+     "peso": 1.1
+    }
+   ]
+  },
+  {
+   "texto": "Magneto también cae. Y el creador del virus, el doctor Nemesis, aparece con los poderes de decenas de mutantes. Es inmune, y ahora quiere destronar al mismísimo Doom.",
+   "vinetas": [
+    {
+     "img": "paginas/4_18.jpg",
+     "caja_rel": [
+      0.45,
+      0.03,
+      1,
+      0.45
+     ],
+     "mov": "zoom_in",
+     "peso": 1.32
+    },
+    {
+     "img": "paginas/4_19.jpg",
+     "caja_rel": [
+      0,
+      0.1,
+      1,
+      0.55
+     ],
+     "mov": "zoom_in",
+     "peso": 2.68
+    },
+    {
+     "img": "paginas/5_08.jpg",
+     "caja_rel": [
+      0.3,
+      0.016,
+      1,
+      0.212
+     ],
+     "mov": "pan_der",
+     "peso": 2.66
+    },
+    {
+     "img": "paginas/5_08.jpg",
+     "caja_rel": [
+      0.03,
+      0.22,
+      0.39,
+      0.535
+     ],
+     "mov": "zoom_in",
+     "peso": 0.6
+    },
+    {
+     "img": "paginas/5_08.jpg",
+     "caja_rel": [
+      0.37,
+      0.26,
+      1,
+      0.575
+     ],
+     "mov": "zoom_in",
+     "peso": 1.48
+    },
+    {
+     "img": "paginas/5_08.jpg",
+     "caja_rel": [
+      0,
+      0.56,
+      1,
+      0.99
+     ],
+     "mov": "zoom_in",
+     "peso": 1.42
+    }
+   ]
+  },
+  {
+   "texto": "Solo queda una esperanza: Jean Grey. Le habían quitado sus poderes operándole el cerebro. Emma Frost sacrifica los suyos para devolvérselos...",
+   "vinetas": [
+    {
+     "img": "paginas/5_10.jpg",
+     "caja_rel": [
+      0,
+      0.57,
+      1,
+      0.96
+     ],
+     "mov": "zoom_in",
+     "peso": 1.9
+    },
+    {
+     "img": "paginas/5_10.jpg",
+     "caja_rel": [
+      0.55,
+      0.6,
+      0.95,
+      0.95
+     ],
+     "mov": "zoom_in",
+     "peso": 0.68
+    },
+    {
+     "img": "paginas/5_11.jpg",
+     "caja_rel": [
+      0.03,
+      0.28,
+      0.98,
+      0.525
+     ],
+     "mov": "pan_der",
+     "peso": 1.36
+    },
+    {
+     "img": "paginas/5_11.jpg",
+     "caja_rel": [
+      0.52,
+      0.275,
+      0.83,
+      0.47
+     ],
+     "mov": "zoom_in",
+     "peso": 1.3
+    },
+    {
+     "img": "paginas/5_12.jpg",
+     "caja_rel": [
+      0.405,
+      0.16,
+      0.67,
+      0.283
+     ],
+     "mov": "zoom_in",
+     "peso": 1.54
+    },
+    {
+     "img": "paginas/5_13.jpg",
+     "caja_rel": [
+      0,
+      0.25,
+      1,
+      0.425
+     ],
+     "mov": "pan_izq",
+     "peso": 1.0
+    }
+   ]
+  },
+  {
+   "texto": "¡Y despierta el Fénix!",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/5_17.jpg",
+     "caja_rel": [
+      0.03,
+      0.455,
+      0.97,
+      0.685
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Jean destruye a Nemesis, y en su cuerpo estaba la cura. Pero ella va más lejos: borra el gen mutante de todos.",
+   "vinetas": [
+    {
+     "img": "paginas/5_18.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "mov": "zoom_in",
+     "peso": 1.42
+    },
+    {
+     "img": "paginas/5_19.jpg",
+     "caja_rel": [
+      0.045,
+      0.03,
+      0.6,
+      0.23
+     ],
+     "mov": "pan_izq",
+     "peso": 2.04
+    },
+    {
+     "img": "paginas/5_11.jpg",
+     "caja_rel": [
+      0.08,
+      0.53,
+      0.95,
+      0.77
+     ],
+     "mov": "zoom_in",
+     "peso": 1.62
+    },
+    {
+     "img": "paginas/5_20.jpg",
+     "caja_rel": [
+      0,
+      0.375,
+      1,
+      0.62
+     ],
+     "mov": "pan_der",
+     "peso": 1.1
+    },
+    {
+     "img": "paginas/5_19.jpg",
+     "caja_rel": [
+      0.36,
+      0.29,
+      0.96,
+      0.715
+     ],
+     "mov": "zoom_in",
+     "peso": 0.54
+    }
+   ]
+  },
+  {
+   "texto": "El reino donde solo sobrevivían los mutantes... se quedó sin un solo mutante.",
+   "vinetas": [
+    {
+     "img": "paginas/5_20.jpg",
+     "caja_rel": [
+      0.025,
+      0.045,
+      0.6,
+      0.345
+     ],
+     "mov": "zoom_in",
+     "peso": 3.14
+    },
+    {
+     "img": "paginas/5_20.jpg",
+     "caja_rel": [
+      0,
+      0.63,
+      1,
+      0.93
+     ],
+     "mov": "pan_der",
+     "peso": 2.14
+    }
+   ]
+  },
+  {
+   "texto": "Siguiente parada, el dominio cuatro: Egyptia. Donde los mutantes son esclavos de un dios. ¡Sígueme para no perdértelo!",
+   "vinetas": [
+    {
+     "mapa": "paginas/mapa.jpg",
+     "num": 4,
+     "nombre": "EGYPTIA",
+     "desde": 3,
+     "cerca": true,
+     "enciende": 2.63,
+     "peso": 5.66
+    },
+    {
+     "img": "paginas/2_20.jpg",
+     "caja_rel": [
+      0,
+      0.12,
+      1,
+      0.83
+     ],
+     "mov": "zoom_in",
+     "entrada": "destello",
+     "peso": 2.19
+    }
+   ]
+  }
+ ]
+}
