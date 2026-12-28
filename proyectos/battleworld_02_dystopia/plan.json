@@ -1,0 +1,656 @@
+{
+ "salida": "salida/battleworld_02_dystopia.mp4",
+ "voz": "voz.mp3",
+ "encuadre": "completo",
+ "efectos": 0.35,
+ "tomas": [
+  {
+   "texto": "Explicando los dominios de Battleworld. ¡Parte dos!",
+   "vinetas": [
+    {
+     "mapa": "paginas/mapa.jpg",
+     "titulo": "BATTLEWORLD",
+     "subtitulo": "PARTE 2",
+     "enciende": 0.89
+    }
+   ]
+  },
+  {
+   "texto": "Número dos: Dystopia. Aquí los héroes son solo una leyenda... y el que manda es Maestro: un Hulk viejo, cruel y con la inteligencia de un genio.",
+   "vinetas": [
+    {
+     "mapa": "paginas/mapa.jpg",
+     "num": 2,
+     "nombre": "DYSTOPIA",
+     "enciende": 1.35,
+     "peso": 2.16
+    },
+    {
+     "img": "paginas/1_08.jpg",
+     "caja_rel": [
+      0,
+      0.4,
+      1,
+      0.97
+     ],
+     "mov": "pan_der",
+     "entrada": "destello",
+     "peso": 2.62
+    },
+    {
+     "img": "paginas/3_02.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.55
+     ],
+     "mov": "zoom_in",
+     "peso": 1.9
+    },
+    {
+     "img": "paginas/3_17.jpg",
+     "caja_rel": [
+      0,
+      0.15,
+      0.48,
+      0.9
+     ],
+     "mov": "zoom_in",
+     "peso": 1.86
+    },
+    {
+     "img": "paginas/3_19.jpg",
+     "caja_rel": [
+      0.03,
+      0.205,
+      0.97,
+      0.371
+     ],
+     "mov": "pan_der",
+     "peso": 2.14
+    }
+   ]
+  },
+  {
+   "texto": "En el desierto, una rebelde llamada Ruby encuentra a un anciano moribundo que dice ser Odín. Le da agua... y lo lleva a su base secreta.",
+   "vinetas": [
+    {
+     "img": "paginas/1_02.jpg",
+     "caja_rel": [
+      0,
+      0.29,
+      1,
+      0.64
+     ],
+     "mov": "pan_der",
+     "peso": 1.22
+    },
+    {
+     "img": "paginas/1_03.jpg",
+     "caja_rel": [
+      0.17,
+      0.01,
+      0.53,
+      0.3
+     ],
+     "mov": "zoom_in",
+     "peso": 1.24
+    },
+    {
+     "img": "paginas/1_04.jpg",
+     "caja_rel": [
+      0.34,
+      0.27,
+      0.65,
+      0.56
+     ],
+     "mov": "zoom_in",
+     "peso": 1.56
+    },
+    {
+     "img": "paginas/1_04.jpg",
+     "caja_rel": [
+      0.03,
+      0.768,
+      0.965,
+      0.98
+     ],
+     "mov": "pan_der",
+     "peso": 1.08
+    },
+    {
+     "img": "paginas/1_05.jpg",
+     "caja_rel": [
+      0.03,
+      0.025,
+      0.963,
+      0.244
+     ],
+     "mov": "pan_izq",
+     "peso": 1.0
+    },
+    {
+     "img": "paginas/1_06.jpg",
+     "caja_rel": [
+      0,
+      0.015,
+      1,
+      0.215
+     ],
+     "mov": "pan_der",
+     "peso": 0.72
+    },
+    {
+     "img": "paginas/1_10.jpg",
+     "caja_rel": [
+      0.33,
+      0.53,
+      0.655,
+      0.79
+     ],
+     "mov": "zoom_in",
+     "peso": 1.16
+    }
+   ]
+  },
+  {
+   "texto": "Pero una telépata entra en su mente y grita: «¡Nos va a matar a todos!». No era Odín...",
+   "vinetas": [
+    {
+     "img": "paginas/1_11.jpg",
+     "caja_rel": [
+      0.045,
+      0.845,
+      0.955,
+      0.965
+     ],
+     "mov": "pan_der",
+     "peso": 1.86
+    },
+    {
+     "img": "paginas/1_12.jpg",
+     "caja_rel": [
+      0.04,
+      0.022,
+      0.965,
+      0.235
+     ],
+     "mov": "pan_der",
+     "peso": 2.38
+    },
+    {
+     "img": "paginas/1_12.jpg",
+     "caja_rel": [
+      0.307,
+      0.3,
+      0.672,
+      0.62
+     ],
+     "mov": "zoom_in",
+     "peso": 0.92
+    }
+   ]
+  },
+  {
+   "texto": "¡era Maestro!",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/1_13.jpg",
+     "caja_rel": [
+      0.25,
+      0,
+      1,
+      1
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "El líder de los rebeldes sale a pelear: la Mole. Pero no es Ben Grimm... es el general Ross, el viejo enemigo de Hulk.",
+   "vinetas": [
+    {
+     "img": "paginas/1_18.jpg",
+     "caja_rel": [
+      0.045,
+      0.025,
+      0.95,
+      0.34
+     ],
+     "mov": "pan_der",
+     "peso": 2.16
+    },
+    {
+     "img": "paginas/1_20.jpg",
+     "caja_rel": [
+      0,
+      0.03,
+      1,
+      0.6
+     ],
+     "mov": "zoom_in",
+     "peso": 1.02
+    },
+    {
+     "img": "paginas/1_20.jpg",
+     "caja_rel": [
+      0.4,
+      0.12,
+      0.72,
+      0.42
+     ],
+     "mov": "zoom_in",
+     "peso": 1.08
+    },
+    {
+     "img": "paginas/2_09.jpg",
+     "caja_rel": [
+      0.03,
+      0.025,
+      0.96,
+      0.31
+     ],
+     "mov": "zoom_in",
+     "peso": 1.56
+    },
+    {
+     "img": "paginas/2_09.jpg",
+     "caja_rel": [
+      0,
+      0.325,
+      1,
+      0.97
+     ],
+     "mov": "zoom_in",
+     "peso": 1.3
+    }
+   ]
+  },
+  {
+   "texto": "Maestro lo derrota, lo encierra... y le propone un trato: «Quiero matar a Doom y quedarme con su lugar. ¿Me ayudas?».",
+   "vinetas": [
+    {
+     "img": "paginas/2_18.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.5
+     ],
+     "mov": "zoom_in",
+     "peso": 1.72
+    },
+    {
+     "img": "paginas/2_22.jpg",
+     "caja_rel": [
+      0,
+      0.13,
+      1,
+      0.475
+     ],
+     "mov": "pan_der",
+     "peso": 0.64
+    },
+    {
+     "img": "paginas/2_22.jpg",
+     "caja_rel": [
+      0.25,
+      0.48,
+      0.97,
+      0.63
+     ],
+     "mov": "pan_izq",
+     "peso": 1.26
+    },
+    {
+     "img": "paginas/2_22.jpg",
+     "caja_rel": [
+      0.035,
+      0.645,
+      0.965,
+      0.8
+     ],
+     "mov": "zoom_in",
+     "peso": 1.14
+    },
+    {
+     "img": "paginas/3_19.jpg",
+     "caja_rel": [
+      0.03,
+      0.64,
+      0.32,
+      0.9
+     ],
+     "mov": "zoom_in",
+     "peso": 1.2
+    },
+    {
+     "img": "paginas/2_22.jpg",
+     "caja_rel": [
+      0.45,
+      0.82,
+      0.95,
+      0.955
+     ],
+     "mov": "zoom_in",
+     "peso": 1.24
+    }
+   ]
+  },
+  {
+   "texto": "Juntos buscan la única arma capaz de lograrlo: el Destructor. Y quien la cuida es Rick Jones, el viejo amigo de Hulk, que ya tiene más de cien años.",
+   "vinetas": [
+    {
+     "img": "paginas/4_09.jpg",
+     "caja_rel": [
+      0.03,
+      0,
+      0.965,
+      0.615
+     ],
+     "mov": "zoom_in",
+     "peso": 2.52
+    },
+    {
+     "img": "paginas/5_05.jpg",
+     "caja_rel": [
+      0.3,
+      0.02,
+      1,
+      0.75
+     ],
+     "mov": "zoom_in",
+     "peso": 0.94
+    },
+    {
+     "img": "paginas/4_21.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.85
+     ],
+     "mov": "zoom_in",
+     "peso": 1.78
+    },
+    {
+     "img": "paginas/5_03.jpg",
+     "caja_rel": [
+      0.1,
+      0.02,
+      1,
+      0.62
+     ],
+     "mov": "zoom_in",
+     "peso": 1.36
+    },
+    {
+     "img": "paginas/5_04.jpg",
+     "caja_rel": [
+      0.5,
+      0.4,
+      0.96,
+      0.6
+     ],
+     "mov": "zoom_in",
+     "peso": 1.66
+    }
+   ]
+  },
+  {
+   "texto": "Rick no se la niega. Solo le advierte: «Piénsalo bien... porque no hay vuelta atrás».",
+   "vinetas": [
+    {
+     "img": "paginas/5_03.jpg",
+     "caja_rel": [
+      0.35,
+      0.66,
+      1,
+      0.98
+     ],
+     "mov": "zoom_in",
+     "peso": 1.46
+    },
+    {
+     "img": "paginas/5_06.jpg",
+     "caja_rel": [
+      0.03,
+      0.325,
+      0.965,
+      0.49
+     ],
+     "mov": "pan_der",
+     "peso": 0.86
+    },
+    {
+     "img": "paginas/5_07.jpg",
+     "caja_rel": [
+      0.37,
+      0.16,
+      0.65,
+      0.36
+     ],
+     "mov": "zoom_in",
+     "peso": 1.2
+    },
+    {
+     "img": "paginas/5_07.jpg",
+     "caja_rel": [
+      0,
+      0.55,
+      1,
+      0.675
+     ],
+     "mov": "pan_der",
+     "peso": 1.42
+    }
+   ]
+  },
+  {
+   "texto": "Maestro se pone la armadura, aparece Doom...",
+   "vinetas": [
+    {
+     "img": "paginas/5_10.jpg",
+     "caja_rel": [
+      0,
+      0.03,
+      1,
+      0.6
+     ],
+     "mov": "zoom_in",
+     "peso": 1.62
+    },
+    {
+     "img": "paginas/5_08.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.55
+     ],
+     "mov": "zoom_in",
+     "peso": 1.02
+    }
+   ]
+  },
+  {
+   "texto": "¡y lo destruye!",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/5_18.jpg",
+     "caja_rel": [
+      0,
+      0.24,
+      1,
+      0.435
+     ],
+     "mov": "pan_izq"
+    }
+   ]
+  },
+  {
+   "texto": "El mundo entero se arrodilla ante su nuevo dios.",
+   "vinetas": [
+    {
+     "img": "paginas/5_20.jpg",
+     "caja_rel": [
+      0.035,
+      0.555,
+      0.965,
+      0.975
+     ],
+     "mov": "pan_der",
+     "peso": 1.7
+    },
+    {
+     "img": "paginas/5_20.jpg",
+     "caja_rel": [
+      0.035,
+      0.195,
+      0.965,
+      0.375
+     ],
+     "mov": "zoom_in",
+     "peso": 1.04
+    }
+   ]
+  },
+  {
+   "texto": "Pero los rebeldes solo ven a Maestro parado en una roca, gritándole a la nada. Ese lugar concede deseos... y le dio el suyo, pero solo dentro de su cabeza.",
+   "vinetas": [
+    {
+     "img": "paginas/5_21.jpg",
+     "caja_rel": [
+      0.03,
+      0.022,
+      0.965,
+      0.39
+     ],
+     "mov": "pan_der",
+     "peso": 1.96
+    },
+    {
+     "img": "paginas/5_21.jpg",
+     "caja_rel": [
+      0.035,
+      0.47,
+      0.25,
+      0.6
+     ],
+     "mov": "zoom_in",
+     "peso": 1.06
+    },
+    {
+     "img": "paginas/5_21.jpg",
+     "caja_rel": [
+      0.53,
+      0.47,
+      0.76,
+      0.68
+     ],
+     "mov": "zoom_in",
+     "peso": 1.52
+    },
+    {
+     "img": "paginas/5_06.jpg",
+     "caja_rel": [
+      0.035,
+      0.58,
+      0.35,
+      0.8
+     ],
+     "mov": "zoom_in",
+     "peso": 1.7
+    },
+    {
+     "img": "paginas/5_20.jpg",
+     "caja_rel": [
+      0.035,
+      0.385,
+      0.965,
+      0.54
+     ],
+     "mov": "zoom_in",
+     "peso": 1.16
+    },
+    {
+     "img": "paginas/5_22.jpg",
+     "caja_rel": [
+      0,
+      0.57,
+      1,
+      0.795
+     ],
+     "mov": "pan_der",
+     "peso": 1.62
+    }
+   ]
+  },
+  {
+   "texto": "«¿Cuánto tiempo se quedará así?», preguntan. Y Rick responde: «Hasta que muera».",
+   "vinetas": [
+    {
+     "img": "paginas/5_22.jpg",
+     "caja_rel": [
+      0.03,
+      0.2,
+      0.965,
+      0.4
+     ],
+     "mov": "pan_der",
+     "peso": 2.54
+    },
+    {
+     "img": "paginas/5_21.jpg",
+     "caja_rel": [
+      0.27,
+      0.5,
+      0.51,
+      0.72
+     ],
+     "mov": "zoom_in",
+     "peso": 1.36
+    },
+    {
+     "img": "paginas/5_21.jpg",
+     "caja_rel": [
+      0.4,
+      0.81,
+      1,
+      1
+     ],
+     "mov": "zoom_in",
+     "peso": 0.86
+    }
+   ]
+  },
+  {
+   "texto": "Y en el dominio tres, los mutantes tienen a su propio tirano: Apocalypse. ¿Vamos para allá?",
+   "vinetas": [
+    {
+     "mapa": "paginas/mapa.jpg",
+     "num": 3,
+     "nombre": "DOMINIO DE APOCALYPSE",
+     "desde": 2,
+     "enciende": 0.97,
+     "peso": 4.52
+    },
+    {
+     "img": "paginas/5_00.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "mov": "zoom_in",
+     "entrada": "destello",
+     "peso": 1.83
+    }
+   ]
+  }
+ ]
+}
