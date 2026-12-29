@@ -1,5 +1,5 @@
 {
- "salida": "salida/battleworld_03_apocalypse.mp4",
+ "salida": "salida/battleworld_03_apocalipsis.mp4",
  "voz": "voz.mp3",
  "encuadre": "completo",
  "efectos": 0.35,
@@ -11,20 +11,20 @@
      "mapa": "paginas/mapa.jpg",
      "titulo": "BATTLEWORLD",
      "subtitulo": "PARTE 3",
-     "enciende": 0.73
+     "enciende": 0.75
     }
    ]
   },
   {
-   "texto": "Número tres: el Dominio de Apocalypse. Aquí mandan los mutantes, y los humanos viven encerrados en un gueto.",
+   "texto": "Número tres: el Dominio de Apocalipsis. Aquí mandan los mutantes, y los humanos viven encerrados en un gueto.",
    "vinetas": [
     {
      "mapa": "paginas/mapa.jpg",
      "num": 3,
-     "nombre": "DOMINIO DE APOCALYPSE",
+     "nombre": "DOMINIO DE APOCALIPSIS",
      "cerca": true,
-     "enciende": 1.41,
-     "peso": 3.06
+     "enciende": 1.47,
+     "peso": 3.12
     },
     {
      "img": "paginas/1_05.jpg",
@@ -36,7 +36,7 @@
      ],
      "mov": "pan_der",
      "entrada": "destello",
-     "peso": 1.26
+     "peso": 1.28
     },
     {
      "img": "paginas/1_22.jpg",
@@ -47,12 +47,12 @@
       0.9
      ],
      "mov": "zoom_in",
-     "peso": 2.88
+     "peso": 2.76
     }
    ]
   },
   {
-   "texto": "Su rey es Apocalypse, y su única ley es: que sobreviva el más fuerte.",
+   "texto": "Su rey es Apocalipsis, y su única ley es: que sobreviva el más fuerte.",
    "vinetas": [
     {
      "img": "paginas/5_00.jpg",
@@ -63,7 +63,7 @@
       0.86
      ],
      "mov": "zoom_in",
-     "peso": 1.12
+     "peso": 1.54
     },
     {
      "img": "paginas/1_05.jpg",
@@ -74,7 +74,7 @@
       0.67
      ],
      "mov": "zoom_in",
-     "peso": 1.48
+     "peso": 1.26
     },
     {
      "img": "paginas/2_20.jpg",
@@ -85,12 +85,12 @@
       0.83
      ],
      "mov": "zoom_in",
-     "peso": 2.0
+     "peso": 1.94
     }
    ]
   },
   {
-   "texto": "Pero un chico puede arruinarlo todo. Se llama Doug Ramsey, y su poder es entender cualquier idioma... y la verdad detrás de cada palabra.",
+   "texto": "Pero hay un chico al que todos buscan. Se llama Doug Ramsey, y su poder es entender cualquier idioma... y la verdad detrás de cada palabra.",
    "vinetas": [
     {
      "img": "paginas/1_06.jpg",
@@ -101,7 +101,7 @@
       0.19
      ],
      "mov": "pan_der",
-     "peso": 2.02
+     "peso": 2.04
     },
     {
      "img": "paginas/5_09.jpg",
@@ -112,7 +112,7 @@
       0.565
      ],
      "mov": "zoom_in",
-     "peso": 1.16
+     "peso": 1.14
     },
     {
      "img": "paginas/2_16.jpg",
@@ -134,23 +134,132 @@
       0.262
      ],
      "mov": "zoom_in",
-     "peso": 2.46
+     "peso": 2.5
     }
    ]
   },
   {
-   "texto": "Por eso descubre el secreto de los humanos: esconden un virus capaz de matar a todos los mutantes.",
+   "texto": "Apocalipsis manda a su propio hijo a capturarlo. Los X-Men intentan salvarlo, pero el hijo del rey explota, y Nightcrawler muere para sacar a Doug de ahí.",
    "vinetas": [
     {
-     "img": "paginas/1_23.jpg",
+     "img": "paginas/1_04.jpg",
      "caja_rel": [
-      0.38,
-      0.62,
-      0.94,
-      0.88
+      0,
+      0.37,
+      1,
+      0.83
+     ],
+     "mov": "zoom_in",
+     "peso": 2.76
+    },
+    {
+     "img": "paginas/1_10.jpg",
+     "caja_rel": [
+      0.2,
+      0.1,
+      1,
+      0.62
+     ],
+     "mov": "zoom_in",
+     "peso": 1.54
+    },
+    {
+     "img": "paginas/1_12.jpg",
+     "caja_rel": [
+      0,
+      0.1,
+      1,
+      0.95
+     ],
+     "mov": "zoom_in",
+     "peso": 1.34
+    },
+    {
+     "img": "paginas/1_11.jpg",
+     "caja_rel": [
+      0.15,
+      0.65,
+      0.85,
+      0.99
+     ],
+     "mov": "zoom_in",
+     "peso": 1.3
+    },
+    {
+     "img": "paginas/1_11.jpg",
+     "caja_rel": [
+      0.28,
+      0.645,
+      0.65,
+      0.79
+     ],
+     "mov": "zoom_in",
+     "peso": 1.52
+    }
+   ]
+  },
+  {
+   "texto": "Lo atrapan de todos modos. Y lo llevan al gueto con una misión: descubrir qué esconden los humanos.",
+   "vinetas": [
+    {
+     "img": "paginas/1_15.jpg",
+     "caja_rel": [
+      0.24,
+      0.345,
+      0.965,
+      0.715
+     ],
+     "mov": "zoom_in",
+     "peso": 1.28
+    },
+    {
+     "img": "paginas/1_17.jpg",
+     "caja_rel": [
+      0.065,
+      0.12,
+      0.315,
+      0.338
+     ],
+     "mov": "zoom_in",
+     "peso": 2.22
+    },
+    {
+     "img": "paginas/1_21.jpg",
+     "caja_rel": [
+      0,
+      0.03,
+      1,
+      0.45
+     ],
+     "mov": "zoom_in",
+     "peso": 2.36
+    }
+   ]
+  },
+  {
+   "texto": "Doug los escucha hablar... y lo entiende todo. Tienen un virus capaz de matar a todos los mutantes.",
+   "vinetas": [
+    {
+     "img": "paginas/1_22.jpg",
+     "caja_rel": [
+      0.04,
+      0.4,
+      0.965,
+      0.605
      ],
      "mov": "pan_der",
-     "peso": 2.58
+     "peso": 1.04
+    },
+    {
+     "img": "paginas/1_17.jpg",
+     "caja_rel": [
+      0.71,
+      0.62,
+      0.97,
+      0.86
+     ],
+     "mov": "zoom_in",
+     "peso": 1.82
     },
     {
      "img": "paginas/3_16.jpg",
@@ -161,8 +270,24 @@
       0.73
      ],
      "mov": "zoom_in",
-     "peso": 0.84
+     "peso": 0.58
     },
+    {
+     "img": "paginas/3_14.jpg",
+     "caja_rel": [
+      0.45,
+      0.75,
+      1,
+      0.985
+     ],
+     "mov": "zoom_in",
+     "peso": 2.36
+    }
+   ]
+  },
+  {
+   "texto": "Entonces atacan los X-Men y se lo llevan a su refugio. Ahí, Magneto le confiesa su miedo: Apocalipsis está loco, y prepara una última locura.",
+   "vinetas": [
     {
      "img": "paginas/1_26.jpg",
      "caja_rel": [
@@ -172,12 +297,56 @@
       0.6
      ],
      "mov": "zoom_in",
-     "peso": 2.08
+     "peso": 1.36
+    },
+    {
+     "img": "paginas/2_11.jpg",
+     "caja_rel": [
+      0.33,
+      0.04,
+      0.95,
+      0.44
+     ],
+     "mov": "zoom_in",
+     "peso": 1.58
+    },
+    {
+     "img": "paginas/2_16.jpg",
+     "caja_rel": [
+      0,
+      0.03,
+      1,
+      0.42
+     ],
+     "mov": "pan_der",
+     "peso": 2.32
+    },
+    {
+     "img": "paginas/2_17.jpg",
+     "caja_rel": [
+      0.65,
+      0.34,
+      0.985,
+      0.71
+     ],
+     "mov": "zoom_in",
+     "peso": 1.22
+    },
+    {
+     "img": "paginas/2_20.jpg",
+     "caja_rel": [
+      0.1,
+      0.1,
+      1,
+      0.52
+     ],
+     "mov": "zoom_in",
+     "peso": 2.14
     }
    ]
   },
   {
-   "texto": "Los jinetes de Apocalypse atacan el gueto para quitárselo. Los X-Men llegan a detenerlos. Y entonces aparece él, toma el virus... y Doug entiende la verdad.",
+   "texto": "Poco después, los jinetes de Apocalipsis arrasan el gueto y encuentran el virus. Los X-Men llegan a detenerlos, pero aparece el rey en persona y lo toma en su mano.",
    "vinetas": [
     {
      "img": "paginas/3_15.jpg",
@@ -188,7 +357,7 @@
       0.985
      ],
      "mov": "pan_der",
-     "peso": 1.52
+     "peso": 2.02
     },
     {
      "img": "paginas/3_16.jpg",
@@ -199,7 +368,18 @@
       0.3
      ],
      "mov": "zoom_in",
-     "peso": 1.98
+     "peso": 0.82
+    },
+    {
+     "img": "paginas/3_16.jpg",
+     "caja_rel": [
+      0.05,
+      0.745,
+      0.95,
+      0.97
+     ],
+     "mov": "pan_der",
+     "peso": 1.0
     },
     {
      "img": "paginas/3_17.jpg",
@@ -210,7 +390,7 @@
       0.33
      ],
      "mov": "zoom_in",
-     "peso": 1.58
+     "peso": 2.04
     },
     {
      "img": "paginas/3_18.jpg",
@@ -221,7 +401,7 @@
       0.32
      ],
      "mov": "zoom_in",
-     "peso": 1.7
+     "peso": 1.34
     },
     {
      "img": "paginas/3_18.jpg",
@@ -232,8 +412,13 @@
       0.635
      ],
      "mov": "zoom_in",
-     "peso": 0.7
-    },
+     "peso": 1.46
+    }
+   ]
+  },
+  {
+   "texto": "Y Doug por fin ve la verdad: Apocalipsis no quería destruirlo.",
+   "vinetas": [
     {
      "img": "paginas/3_18.jpg",
      "caja_rel": [
@@ -243,13 +428,8 @@
       0.97
      ],
      "mov": "zoom_in",
-     "peso": 2.12
-    }
-   ]
-  },
-  {
-   "texto": "Apocalypse no quería destruirlo.",
-   "vinetas": [
+     "peso": 1.96
+    },
     {
      "img": "paginas/3_18.jpg",
      "caja_rel": [
@@ -258,7 +438,8 @@
       0.95,
       0.97
      ],
-     "mov": "zoom_in"
+     "mov": "zoom_in",
+     "peso": 1.94
     }
    ]
   },
@@ -290,7 +471,7 @@
       0.3
      ],
      "mov": "zoom_in",
-     "peso": 2.28
+     "peso": 2.12
     },
     {
      "img": "paginas/3_19.jpg",
@@ -301,7 +482,7 @@
       0.85
      ],
      "mov": "zoom_in",
-     "peso": 0.86
+     "peso": 0.8
     },
     {
      "img": "paginas/4_02.jpg",
@@ -312,34 +493,23 @@
       1
      ],
      "mov": "pan_der",
-     "peso": 1.56
+     "peso": 1.62
     }
    ]
   },
   {
-   "texto": "¿El problema? Que él tampoco era apto. El virus vuelve sus poderes en su contra, y el rey se derrite frente a todos.",
+   "texto": "El virus ataca a los mutantes con sus propios poderes. ¿Y el primer sorprendido? Él. Su cuerpo se deshace, y el rey que solo respetaba a los fuertes... se derrite frente a todos.",
    "vinetas": [
     {
-     "img": "paginas/4_14.jpg",
+     "img": "paginas/4_03.jpg",
      "caja_rel": [
-      0.6,
-      0.67,
-      0.95,
-      0.86
+      0.49,
+      0.02,
+      0.97,
+      0.39
      ],
      "mov": "zoom_in",
-     "peso": 1.02
-    },
-    {
-     "img": "paginas/4_12.jpg",
-     "caja_rel": [
-      0,
-      0.02,
-      1,
-      0.34
-     ],
-     "mov": "pan_der",
-     "peso": 1.5
+     "peso": 2.86
     },
     {
      "img": "paginas/4_12.jpg",
@@ -350,7 +520,40 @@
       0.58
      ],
      "mov": "pan_der",
-     "peso": 1.88
+     "peso": 1.36
+    },
+    {
+     "img": "paginas/4_14.jpg",
+     "caja_rel": [
+      0.6,
+      0.67,
+      0.95,
+      0.86
+     ],
+     "mov": "zoom_in",
+     "peso": 0.58
+    },
+    {
+     "img": "paginas/4_12.jpg",
+     "caja_rel": [
+      0,
+      0.02,
+      1,
+      0.34
+     ],
+     "mov": "pan_der",
+     "peso": 1.06
+    },
+    {
+     "img": "paginas/4_14.jpg",
+     "caja_rel": [
+      0,
+      0.21,
+      1,
+      0.65
+     ],
+     "mov": "zoom_in",
+     "peso": 2.48
     },
     {
      "img": "paginas/4_15.jpg",
@@ -361,24 +564,79 @@
       0.7
      ],
      "mov": "zoom_in",
-     "peso": 1.34
-    },
-    {
-     "img": "paginas/4_12.jpg",
-     "caja_rel": [
-      0.03,
-      0.61,
-      0.97,
-      0.82
-     ],
-     "mov": "pan_der",
-     "peso": 1.1
+     "peso": 1.68
     }
    ]
   },
   {
-   "texto": "Magneto también cae. Y el creador del virus, el doctor Nemesis, aparece con los poderes de decenas de mutantes. Es inmune, y ahora quiere destronar al mismísimo Doom.",
+   "texto": "Pero Magneto también está infectado. Si sus poderes explotan, destruirán el campo magnético de todo el planeta. Así que Emma Frost, su esposa, entra en su mente, cambia su peor recuerdo por uno de esperanza... y lo deja morir en paz.",
    "vinetas": [
+    {
+     "img": "paginas/4_15.jpg",
+     "caja_rel": [
+      0,
+      0.735,
+      1,
+      0.97
+     ],
+     "mov": "pan_der",
+     "peso": 1.94
+    },
+    {
+     "img": "paginas/4_14.jpg",
+     "caja_rel": [
+      0.04,
+      0.67,
+      0.57,
+      0.98
+     ],
+     "mov": "zoom_in",
+     "peso": 1.72
+    },
+    {
+     "img": "paginas/4_17.jpg",
+     "caja_rel": [
+      0.38,
+      0.025,
+      0.96,
+      0.225
+     ],
+     "mov": "pan_der",
+     "peso": 2.82
+    },
+    {
+     "img": "paginas/4_16.jpg",
+     "caja_rel": [
+      0.51,
+      0.753,
+      0.79,
+      0.862
+     ],
+     "mov": "zoom_in",
+     "peso": 2.04
+    },
+    {
+     "img": "paginas/4_17.jpg",
+     "caja_rel": [
+      0.5,
+      0.25,
+      0.99,
+      0.53
+     ],
+     "mov": "zoom_in",
+     "peso": 1.04
+    },
+    {
+     "img": "paginas/4_17.jpg",
+     "caja_rel": [
+      0.035,
+      0.805,
+      0.965,
+      0.975
+     ],
+     "mov": "pan_der",
+     "peso": 2.2
+    },
     {
      "img": "paginas/4_18.jpg",
      "caja_rel": [
@@ -388,7 +646,34 @@
       0.45
      ],
      "mov": "zoom_in",
-     "peso": 1.32
+     "peso": 1.78
+    }
+   ]
+  },
+  {
+   "texto": "Después, Emma descubre quién creó el virus: el doctor Nemesis. Se lo dio a los humanos, y ellos solo querían usarlo como amenaza para ser libres.",
+   "vinetas": [
+    {
+     "img": "paginas/4_18.jpg",
+     "caja_rel": [
+      0.23,
+      0.465,
+      0.75,
+      0.57
+     ],
+     "mov": "zoom_in",
+     "peso": 1.42
+    },
+    {
+     "img": "paginas/4_18.jpg",
+     "caja_rel": [
+      0.335,
+      0.665,
+      0.64,
+      0.838
+     ],
+     "mov": "zoom_in",
+     "peso": 1.44
     },
     {
      "img": "paginas/4_19.jpg",
@@ -399,8 +684,46 @@
       0.55
      ],
      "mov": "zoom_in",
-     "peso": 2.68
+     "peso": 1.34
     },
+    {
+     "img": "paginas/4_04.jpg",
+     "caja_rel": [
+      0.03,
+      0.48,
+      0.97,
+      0.64
+     ],
+     "mov": "pan_der",
+     "peso": 0.96
+    },
+    {
+     "img": "paginas/2_11.jpg",
+     "caja_rel": [
+      0.43,
+      0.48,
+      0.95,
+      0.83
+     ],
+     "mov": "zoom_in",
+     "peso": 2.28
+    },
+    {
+     "img": "paginas/5_19.jpg",
+     "caja_rel": [
+      0.36,
+      0.29,
+      0.96,
+      0.715
+     ],
+     "mov": "zoom_in",
+     "peso": 1.18
+    }
+   ]
+  },
+  {
+   "texto": "Ahora Nemesis tiene los poderes de cientos de mutantes, es inmune, y quiere destronar al mismísimo Doom.",
+   "vinetas": [
     {
      "img": "paginas/5_08.jpg",
      "caja_rel": [
@@ -410,7 +733,7 @@
       0.212
      ],
      "mov": "pan_der",
-     "peso": 2.66
+     "peso": 3.06
     },
     {
      "img": "paginas/5_08.jpg",
@@ -421,7 +744,7 @@
       0.535
      ],
      "mov": "zoom_in",
-     "peso": 0.6
+     "peso": 0.56
     },
     {
      "img": "paginas/5_08.jpg",
@@ -432,7 +755,7 @@
       0.575
      ],
      "mov": "zoom_in",
-     "peso": 1.48
+     "peso": 1.06
     },
     {
      "img": "paginas/5_08.jpg",
@@ -443,12 +766,12 @@
       0.99
      ],
      "mov": "zoom_in",
-     "peso": 1.42
+     "peso": 1.48
     }
    ]
   },
   {
-   "texto": "Solo queda una esperanza: Jean Grey. Le habían quitado sus poderes operándole el cerebro. Emma Frost sacrifica los suyos para devolvérselos...",
+   "texto": "Solo queda una esperanza: Jean Grey. Años atrás le quitaron sus poderes operándole el cerebro, porque les daba miedo. Emma sacrifica los suyos para devolvérselos...",
    "vinetas": [
     {
      "img": "paginas/5_10.jpg",
@@ -459,7 +782,7 @@
       0.96
      ],
      "mov": "zoom_in",
-     "peso": 1.9
+     "peso": 1.78
     },
     {
      "img": "paginas/5_10.jpg",
@@ -470,7 +793,7 @@
       0.95
      ],
      "mov": "zoom_in",
-     "peso": 0.68
+     "peso": 0.46
     },
     {
      "img": "paginas/5_11.jpg",
@@ -481,7 +804,7 @@
       0.525
      ],
      "mov": "pan_der",
-     "peso": 1.36
+     "peso": 3.22
     },
     {
      "img": "paginas/5_11.jpg",
@@ -492,7 +815,7 @@
       0.47
      ],
      "mov": "zoom_in",
-     "peso": 1.3
+     "peso": 1.28
     },
     {
      "img": "paginas/5_12.jpg",
@@ -503,7 +826,7 @@
       0.283
      ],
      "mov": "zoom_in",
-     "peso": 1.54
+     "peso": 1.2
     },
     {
      "img": "paginas/5_13.jpg",
@@ -514,7 +837,7 @@
       0.425
      ],
      "mov": "pan_izq",
-     "peso": 1.0
+     "peso": 1.28
     }
    ]
   },
@@ -546,7 +869,7 @@
       1
      ],
      "mov": "zoom_in",
-     "peso": 1.42
+     "peso": 1.26
     },
     {
      "img": "paginas/5_19.jpg",
@@ -557,7 +880,7 @@
       0.23
      ],
      "mov": "pan_izq",
-     "peso": 2.04
+     "peso": 1.94
     },
     {
      "img": "paginas/5_11.jpg",
@@ -568,7 +891,7 @@
       0.77
      ],
      "mov": "zoom_in",
-     "peso": 1.62
+     "peso": 1.46
     },
     {
      "img": "paginas/5_20.jpg",
@@ -579,23 +902,12 @@
       0.62
      ],
      "mov": "pan_der",
-     "peso": 1.1
-    },
-    {
-     "img": "paginas/5_19.jpg",
-     "caja_rel": [
-      0.36,
-      0.29,
-      0.96,
-      0.715
-     ],
-     "mov": "zoom_in",
-     "peso": 0.54
+     "peso": 2.12
     }
    ]
   },
   {
-   "texto": "El reino donde solo sobrevivían los mutantes... se quedó sin un solo mutante.",
+   "texto": "El reino donde solo importaba ser mutante... se quedó sin un solo mutante.",
    "vinetas": [
     {
      "img": "paginas/5_20.jpg",
@@ -606,7 +918,7 @@
       0.345
      ],
      "mov": "zoom_in",
-     "peso": 3.14
+     "peso": 2.46
     },
     {
      "img": "paginas/5_20.jpg",
@@ -617,7 +929,7 @@
       0.93
      ],
      "mov": "pan_der",
-     "peso": 2.14
+     "peso": 1.98
     }
    ]
   },
@@ -630,8 +942,8 @@
      "nombre": "EGYPTIA",
      "desde": 3,
      "cerca": true,
-     "enciende": 2.63,
-     "peso": 5.66
+     "enciende": 2.85,
+     "peso": 6.02
     },
     {
      "img": "paginas/2_20.jpg",
@@ -643,7 +955,7 @@
      ],
      "mov": "zoom_in",
      "entrada": "destello",
-     "peso": 2.19
+     "peso": 2.21
     }
    ]
   }
