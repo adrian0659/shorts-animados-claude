@@ -1,0 +1,793 @@
+{
+ "salida": "salida/battleworld_04_egyptia.mp4",
+ "voz": "voz.mp3",
+ "encuadre": "completo",
+ "efectos": 0.35,
+ "tomas": [
+  {
+   "texto": "Explicando los dominios de Battleworld. ¡Parte cuatro!",
+   "vinetas": [
+    {
+     "mapa": "paginas/mapa.jpg",
+     "titulo": "BATTLEWORLD",
+     "subtitulo": "PARTE 4",
+     "enciende": 0.73
+    }
+   ]
+  },
+  {
+   "texto": "Número cuatro: Egyptia. Aquí gobierna una diosa: Khonshu, la diosa de la luna. Y los mutantes son los esclavos que construyen sus templos.",
+   "vinetas": [
+    {
+     "mapa": "paginas/mapa.jpg",
+     "num": 4,
+     "nombre": "EGYPTIA",
+     "enciende": 0.95,
+     "peso": 2.48
+    },
+    {
+     "img": "paginas/1_14.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.115
+     ],
+     "mov": "pan_der",
+     "entrada": "destello",
+     "peso": 1.92
+    },
+    {
+     "img": "paginas/1_18s.jpg",
+     "caja_rel": [
+      0.62,
+      0.0,
+      1,
+      0.3
+     ],
+     "mov": "zoom_in",
+     "peso": 1.4
+    },
+    {
+     "img": "paginas/1_12.jpg",
+     "caja_rel": [
+      0.18,
+      0.08,
+      1,
+      0.395
+     ],
+     "mov": "pan_der",
+     "peso": 1.88
+    },
+    {
+     "img": "paginas/1_14.jpg",
+     "caja_rel": [
+      0.38,
+      0.0,
+      0.82,
+      0.115
+     ],
+     "mov": "zoom_in",
+     "peso": 1.52
+    }
+   ]
+  },
+  {
+   "texto": "Ella tiene una ley que nadie puede romper: al caer la noche, todos encerrados.",
+   "vinetas": [
+    {
+     "img": "paginas/1_13.jpg",
+     "caja_rel": [
+      0.045,
+      0.325,
+      0.485,
+      0.665
+     ],
+     "mov": "zoom_in",
+     "peso": 2.4
+    },
+    {
+     "img": "paginas/1_13.jpg",
+     "caja_rel": [
+      0.04,
+      0.14,
+      0.96,
+      0.305
+     ],
+     "mov": "pan_der",
+     "peso": 2.48
+    }
+   ]
+  },
+  {
+   "texto": "Pero un grupo de mutantes se cansó de obedecer. Shadowcat, Coloso y Nightcrawler salen en plena oscuridad, guiados por Wolverine... con un plan imposible: matar a una diosa.",
+   "vinetas": [
+    {
+     "img": "paginas/1_12.jpg",
+     "caja_rel": [
+      0,
+      0.03,
+      1,
+      0.395
+     ],
+     "mov": "zoom_in",
+     "peso": 2.66
+    },
+    {
+     "img": "paginas/1_12.jpg",
+     "caja_rel": [
+      0.245,
+      0.405,
+      0.52,
+      0.535
+     ],
+     "mov": "zoom_in",
+     "peso": 1.02
+    },
+    {
+     "img": "paginas/1_13.jpg",
+     "caja_rel": [
+      0.04,
+      0.14,
+      0.55,
+      0.305
+     ],
+     "mov": "pan_der",
+     "peso": 1.04
+    },
+    {
+     "img": "paginas/1_13.jpg",
+     "caja_rel": [
+      0,
+      0.0,
+      0.55,
+      0.13
+     ],
+     "mov": "pan_der",
+     "peso": 1.4
+    },
+    {
+     "img": "paginas/1_12.jpg",
+     "caja_rel": [
+      0.25,
+      0.79,
+      0.485,
+      0.965
+     ],
+     "mov": "zoom_in",
+     "peso": 1.44
+    },
+    {
+     "img": "paginas/1_12.jpg",
+     "caja_rel": [
+      0.745,
+      0.84,
+      0.96,
+      0.955
+     ],
+     "mov": "zoom_in",
+     "peso": 1.3
+    },
+    {
+     "img": "paginas/1_13.jpg",
+     "caja_rel": [
+      0.71,
+      0.52,
+      0.955,
+      0.665
+     ],
+     "mov": "zoom_in",
+     "peso": 1.42
+    }
+   ]
+  },
+  {
+   "texto": "Atacan a los guardias, cruzan el desierto, y se encuentran con el hombre que puede ayudarlos. Es Marc Spector, un Caballero de la Luna que abandonó a Khonshu.",
+   "vinetas": [
+    {
+     "img": "paginas/1_13.jpg",
+     "caja_rel": [
+      0.2,
+      0.67,
+      1,
+      0.86
+     ],
+     "mov": "zoom_in",
+     "peso": 1.72
+    },
+    {
+     "img": "paginas/1_14.jpg",
+     "caja_rel": [
+      0,
+      0.03,
+      0.45,
+      0.31
+     ],
+     "mov": "zoom_in",
+     "peso": 0.96
+    },
+    {
+     "img": "paginas/1_14.jpg",
+     "caja_rel": [
+      0.045,
+      0.76,
+      0.39,
+      0.965
+     ],
+     "mov": "zoom_in",
+     "peso": 2.32
+    },
+    {
+     "img": "paginas/1_14.jpg",
+     "caja_rel": [
+      0.4,
+      0.545,
+      1,
+      0.97
+     ],
+     "mov": "zoom_in",
+     "peso": 1.38
+    },
+    {
+     "img": "paginas/1_15.jpg",
+     "caja_rel": [
+      0.7,
+      0.215,
+      0.96,
+      0.34
+     ],
+     "mov": "zoom_in",
+     "peso": 2.46
+    }
+   ]
+  },
+  {
+   "texto": "Él les da el secreto: cada noche, la diosa camina sola. Sin guardias. Y va a pasar justo por ahí.",
+   "vinetas": [
+    {
+     "img": "paginas/1_15.jpg",
+     "caja_rel": [
+      0.04,
+      0.22,
+      0.71,
+      0.4
+     ],
+     "mov": "pan_der",
+     "peso": 1.36
+    },
+    {
+     "img": "paginas/1_14.jpg",
+     "caja_rel": [
+      0.46,
+      0.18,
+      0.96,
+      0.335
+     ],
+     "mov": "zoom_in",
+     "peso": 2.26
+    },
+    {
+     "img": "paginas/1_15.jpg",
+     "caja_rel": [
+      0.1,
+      0.03,
+      0.7,
+      0.205
+     ],
+     "mov": "zoom_in",
+     "peso": 1.04
+    },
+    {
+     "img": "paginas/1_14.jpg",
+     "caja_rel": [
+      0.07,
+      0.32,
+      0.93,
+      0.515
+     ],
+     "mov": "pan_der",
+     "peso": 1.82
+    }
+   ]
+  },
+  {
+   "texto": "Pero algo anda mal. Spector empieza a toser... cae al suelo... y les grita: «¡Es demasiado tarde! ¿Nunca pensaron que el encierro era por su propio bien?».",
+   "vinetas": [
+    {
+     "img": "paginas/1_15.jpg",
+     "caja_rel": [
+      0.76,
+      0.59,
+      0.955,
+      0.73
+     ],
+     "mov": "zoom_in",
+     "peso": 1.3
+    },
+    {
+     "img": "paginas/1_15.jpg",
+     "caja_rel": [
+      0.38,
+      0.59,
+      0.7,
+      0.73
+     ],
+     "mov": "zoom_in",
+     "peso": 1.46
+    },
+    {
+     "img": "paginas/1_15.jpg",
+     "caja_rel": [
+      0,
+      0.79,
+      0.5,
+      0.965
+     ],
+     "mov": "zoom_in",
+     "peso": 0.98
+    },
+    {
+     "img": "paginas/1_15.jpg",
+     "caja_rel": [
+      0.1,
+      0.42,
+      0.9,
+      0.535
+     ],
+     "mov": "pan_der",
+     "peso": 0.9
+    },
+    {
+     "img": "paginas/1_15.jpg",
+     "caja_rel": [
+      0.5,
+      0.735,
+      1,
+      0.99
+     ],
+     "mov": "zoom_in",
+     "peso": 1.54
+    },
+    {
+     "img": "paginas/1_16.jpg",
+     "caja_rel": [
+      0,
+      0.2,
+      1,
+      0.47
+     ],
+     "mov": "zoom_in",
+     "peso": 2.72
+    }
+   ]
+  },
+  {
+   "texto": "¡Y se convierte en hombre lobo!",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/1_16.jpg",
+     "caja_rel": [
+      0.12,
+      0.45,
+      0.85,
+      0.9
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "De las sombras salen decenas más. Los mutantes pelean con todo, pero son demasiados. Y cuando ya están perdidos... alguien detiene a las bestias con una sola palabra: «Basta».",
+   "vinetas": [
+    {
+     "img": "paginas/1_16.jpg",
+     "caja_rel": [
+      0,
+      0.17,
+      0.93,
+      0.42
+     ],
+     "mov": "pan_der",
+     "peso": 2.06
+    },
+    {
+     "img": "paginas/1_17s.jpg",
+     "caja_rel": [
+      0.19,
+      0.045,
+      0.37,
+      0.32
+     ],
+     "mov": "zoom_in",
+     "peso": 1.04
+    },
+    {
+     "img": "paginas/1_17s.jpg",
+     "caja_rel": [
+      0.845,
+      0.06,
+      0.975,
+      0.3
+     ],
+     "mov": "zoom_in",
+     "peso": 0.54
+    },
+    {
+     "img": "paginas/1_17s.jpg",
+     "caja_rel": [
+      0.345,
+      0.64,
+      0.51,
+      0.84
+     ],
+     "mov": "zoom_in",
+     "peso": 1.4
+    },
+    {
+     "img": "paginas/1_17s.jpg",
+     "caja_rel": [
+      0.868,
+      0.79,
+      0.975,
+      0.96
+     ],
+     "mov": "zoom_in",
+     "peso": 1.32
+    },
+    {
+     "img": "paginas/1_18s.jpg",
+     "caja_rel": [
+      0,
+      0,
+      0.62,
+      0.37
+     ],
+     "mov": "zoom_in",
+     "peso": 1.52
+    },
+    {
+     "img": "paginas/1_18s.jpg",
+     "caja_rel": [
+      0.045,
+      0.39,
+      0.47,
+      0.535
+     ],
+     "mov": "zoom_in",
+     "peso": 1.36
+    },
+    {
+     "img": "paginas/1_18s.jpg",
+     "caja_rel": [
+      0.68,
+      0.03,
+      0.93,
+      0.17
+     ],
+     "mov": "zoom_in",
+     "peso": 1.16
+    }
+   ]
+  },
+  {
+   "texto": "Es Khonshu. La diosa que venían a matar... acaba de salvarles la vida.",
+   "vinetas": [
+    {
+     "img": "paginas/1_18s.jpg",
+     "caja_rel": [
+      0.5,
+      0,
+      1,
+      0.56
+     ],
+     "mov": "zoom_in",
+     "peso": 0.78
+    },
+    {
+     "img": "paginas/1_18s.jpg",
+     "caja_rel": [
+      0.2,
+      0.69,
+      0.39,
+      0.812
+     ],
+     "mov": "zoom_in",
+     "peso": 1.58
+    },
+    {
+     "img": "paginas/1_18s.jpg",
+     "caja_rel": [
+      0.4,
+      0.3,
+      0.95,
+      0.565
+     ],
+     "mov": "zoom_in",
+     "peso": 1.72
+    }
+   ]
+  },
+  {
+   "texto": "Shadowcat, llorando, le dice que ya no quieren ser esclavos. Y Khonshu solo le pregunta: «Dime una cosa... ¿todos los esclavos me quieren muerta?».",
+   "vinetas": [
+    {
+     "img": "paginas/1_18s.jpg",
+     "caja_rel": [
+      0.72,
+      0.725,
+      0.955,
+      0.835
+     ],
+     "mov": "zoom_in",
+     "peso": 1.52
+    },
+    {
+     "img": "paginas/1_18s.jpg",
+     "caja_rel": [
+      0.43,
+      0.58,
+      0.955,
+      0.7
+     ],
+     "mov": "pan_der",
+     "peso": 2.12
+    },
+    {
+     "img": "paginas/1_18s.jpg",
+     "caja_rel": [
+      0.43,
+      0.585,
+      0.71,
+      0.7
+     ],
+     "mov": "zoom_in",
+     "peso": 1.46
+    },
+    {
+     "img": "paginas/1_18s.jpg",
+     "caja_rel": [
+      0.43,
+      0.86,
+      0.955,
+      0.98
+     ],
+     "mov": "pan_der",
+     "peso": 1.42
+    },
+    {
+     "img": "paginas/1_19.jpg",
+     "caja_rel": [
+      0,
+      0.02,
+      0.55,
+      0.2
+     ],
+     "mov": "zoom_in",
+     "peso": 2.08
+    }
+   ]
+  },
+  {
+   "texto": "Al volver con los suyos, Nightcrawler ya no está. Y los demás llegan cambiados: llevan la marca de la luna en la cara, y dicen que Khonshu es buena.",
+   "vinetas": [
+    {
+     "img": "paginas/1_19.jpg",
+     "caja_rel": [
+      0,
+      0.02,
+      1,
+      0.2
+     ],
+     "mov": "pan_der",
+     "peso": 1.2
+    },
+    {
+     "img": "paginas/1_17s.jpg",
+     "caja_rel": [
+      0.02,
+      0.66,
+      0.17,
+      0.86
+     ],
+     "mov": "zoom_in",
+     "peso": 1.38
+    },
+    {
+     "img": "paginas/1_19.jpg",
+     "caja_rel": [
+      0.08,
+      0.41,
+      0.92,
+      0.585
+     ],
+     "mov": "pan_der",
+     "peso": 1.74
+    },
+    {
+     "img": "paginas/1_19.jpg",
+     "caja_rel": [
+      0.44,
+      0.44,
+      0.62,
+      0.555
+     ],
+     "mov": "zoom_in",
+     "peso": 1.88
+    },
+    {
+     "img": "paginas/1_19.jpg",
+     "caja_rel": [
+      0.39,
+      0.61,
+      0.96,
+      0.8
+     ],
+     "mov": "pan_der",
+     "peso": 1.62
+    }
+   ]
+  },
+  {
+   "texto": "Archangel no les cree. Khonshu jamás salvaría a nadie.",
+   "vinetas": [
+    {
+     "img": "paginas/1_19.jpg",
+     "caja_rel": [
+      0.33,
+      0.21,
+      0.85,
+      0.4
+     ],
+     "mov": "zoom_in",
+     "peso": 1.78
+    },
+    {
+     "img": "paginas/1_19.jpg",
+     "caja_rel": [
+      0.15,
+      0.815,
+      0.85,
+      0.995
+     ],
+     "mov": "pan_der",
+     "peso": 1.62
+    }
+   ]
+  },
+  {
+   "texto": "Y tenía razón. Shadowcat empieza a toser... igual que Spector. Sus ojos se ponen rojos, y dice: «Ella sí nos salvó... pero no fue por piedad».",
+   "vinetas": [
+    {
+     "img": "paginas/1_19.jpg",
+     "caja_rel": [
+      0.45,
+      0.04,
+      0.8,
+      0.2
+     ],
+     "mov": "zoom_in",
+     "peso": 1.1
+    },
+    {
+     "img": "paginas/1_19.jpg",
+     "caja_rel": [
+      0.18,
+      0.86,
+      0.45,
+      0.995
+     ],
+     "mov": "zoom_in",
+     "peso": 1.74
+    },
+    {
+     "img": "paginas/1_15.jpg",
+     "caja_rel": [
+      0.38,
+      0.59,
+      0.6,
+      0.73
+     ],
+     "mov": "zoom_in",
+     "peso": 1.2
+    },
+    {
+     "img": "paginas/1_20.jpg",
+     "caja_rel": [
+      0.38,
+      0.11,
+      0.62,
+      0.25
+     ],
+     "mov": "zoom_in",
+     "peso": 1.6
+    },
+    {
+     "img": "paginas/1_20.jpg",
+     "caja_rel": [
+      0.05,
+      0.01,
+      0.95,
+      0.265
+     ],
+     "mov": "zoom_in",
+     "peso": 2.06
+    },
+    {
+     "img": "paginas/1_20s.jpg",
+     "caja_rel": [
+      0.62,
+      0.3,
+      1,
+      0.6
+     ],
+     "mov": "zoom_in",
+     "peso": 1.44
+    }
+   ]
+  },
+  {
+   "texto": "Los rebeldes ya eran sus hombres lobo. Y ella los mandó de vuelta... a acabar con su propia rebelión.",
+   "vinetas": [
+    {
+     "img": "paginas/1_20s.jpg",
+     "caja_rel": [
+      0,
+      0.29,
+      1,
+      0.76
+     ],
+     "mov": "zoom_in",
+     "peso": 2.3
+    },
+    {
+     "img": "paginas/1_18s.jpg",
+     "caja_rel": [
+      0.6,
+      0.0,
+      1,
+      0.36
+     ],
+     "mov": "zoom_in",
+     "peso": 1.42
+    },
+    {
+     "img": "paginas/1_20s.jpg",
+     "caja_rel": [
+      0.33,
+      0.62,
+      1,
+      0.97
+     ],
+     "mov": "zoom_in",
+     "peso": 2.24
+    }
+   ]
+  },
+  {
+   "texto": "Siguiente parada, el dominio cinco: Technopolis. Donde todos necesitan una armadura para sobrevivir. ¡Sígueme para no perdértelo!",
+   "vinetas": [
+    {
+     "mapa": "paginas/mapa.jpg",
+     "num": 5,
+     "nombre": "TECHNOPOLIS",
+     "desde": 4,
+     "enciende": 2.81,
+     "peso": 6.22
+    },
+    {
+     "img": "paginas/1_18s.jpg",
+     "caja_rel": [
+      0.5,
+      0,
+      1,
+      0.56
+     ],
+     "mov": "zoom_in",
+     "entrada": "destello",
+     "peso": 2.27
+    }
+   ]
+  }
+ ]
+}
