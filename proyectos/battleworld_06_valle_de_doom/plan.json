@@ -1,0 +1,834 @@
+{
+ "salida": "salida/battleworld_06_valle_de_doom.mp4",
+ "voz": "voz.mp3",
+ "encuadre": "completo",
+ "efectos": 0.35,
+ "tomas": [
+  {
+   "texto": "Explicando los dominios de Battleworld. ¡Parte seis!",
+   "vinetas": [
+    {
+     "mapa": "paginas/mapa.jpg",
+     "titulo": "BATTLEWORLD",
+     "subtitulo": "PARTE 6",
+     "enciende": 0.73
+    }
+   ]
+  },
+  {
+   "texto": "Número seis: el Valle de Doom. Aquí los héroes de Marvel viven en el Viejo Oeste. Y al Capitán América... lo van a traicionar por la espalda.",
+   "vinetas": [
+    {
+     "mapa": "paginas/mapa.jpg",
+     "num": 6,
+     "nombre": "VALLE DE DOOM",
+     "desde": 5,
+     "enciende": 1.59,
+     "peso": 2.9
+    },
+    {
+     "img": "paginas/005.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1.0,
+      0.496
+     ],
+     "mov": "pan_der",
+     "entrada": "destello",
+     "peso": 2.62
+    },
+    {
+     "img": "paginas/006.jpg",
+     "caja_rel": [
+      0.512,
+      0.061,
+      0.744,
+      0.512
+     ],
+     "mov": "zoom_in",
+     "peso": 1.38
+    },
+    {
+     "img": "paginas/036.jpg",
+     "caja_rel": [
+      0.481,
+      0.028,
+      0.97,
+      0.219
+     ],
+     "mov": "zoom_in",
+     "peso": 2.44
+    }
+   ]
+  },
+  {
+   "texto": "Es el año mil ochocientos setenta y dos, en un pueblo llamado Timely. El sheriff es Steve Rogers. Tony Stark es el borracho del pueblo. Y Bruce Banner, el boticario.",
+   "vinetas": [
+    {
+     "img": "paginas/004.jpg",
+     "caja_rel": [
+      0.024,
+      0.051,
+      0.331,
+      0.359
+     ],
+     "mov": "zoom_in",
+     "peso": 2.26
+    },
+    {
+     "img": "paginas/021.jpg",
+     "caja_rel": [
+      0,
+      0,
+      0.999,
+      0.236
+     ],
+     "mov": "pan_der",
+     "peso": 1.78
+    },
+    {
+     "img": "paginas/037.jpg",
+     "caja_rel": [
+      0.033,
+      0.291,
+      0.348,
+      0.588
+     ],
+     "mov": "zoom_in",
+     "peso": 1.84
+    },
+    {
+     "img": "paginas/006.jpg",
+     "caja_rel": [
+      0.848,
+      0.567,
+      0.985,
+      0.84
+     ],
+     "mov": "zoom_in",
+     "peso": 1.72
+    },
+    {
+     "img": "paginas/026.jpg",
+     "caja_rel": [
+      0.033,
+      0.508,
+      0.962,
+      0.74
+     ],
+     "mov": "pan_der",
+     "peso": 2.06
+    }
+   ]
+  },
+  {
+   "texto": "Pero el que manda es el alcalde: Wilson Fisk. Él protege una presa que le robó el río a los pueblos indígenas.",
+   "vinetas": [
+    {
+     "img": "paginas/020.jpg",
+     "caja_rel": [
+      0,
+      0.02,
+      0.501,
+      0.512
+     ],
+     "mov": "zoom_in",
+     "peso": 1.88
+    },
+    {
+     "img": "paginas/010.jpg",
+     "caja_rel": [
+      0.533,
+      0.415,
+      0.964,
+      0.607
+     ],
+     "mov": "zoom_in",
+     "peso": 1.12
+    },
+    {
+     "img": "paginas/004.jpg",
+     "caja_rel": [
+      0.788,
+      0.246,
+      0.938,
+      0.43
+     ],
+     "mov": "zoom_in",
+     "peso": 1.06
+    },
+    {
+     "img": "paginas/005.jpg",
+     "caja_rel": [
+      0.268,
+      0.547,
+      0.516,
+      0.998
+     ],
+     "mov": "zoom_in",
+     "peso": 2.14
+    }
+   ]
+  },
+  {
+   "texto": "Un guerrero llamado Red Wolf intenta destruirla. Los hombres de Fisk lo atrapan, y lo van a ahorcar. Pero Steve corta la cuerda de un disparo, y promete darle un juicio justo.",
+   "vinetas": [
+    {
+     "img": "paginas/005.jpg",
+     "caja_rel": [
+      0.014,
+      0.496,
+      0.262,
+      0.978
+     ],
+     "mov": "zoom_in",
+     "peso": 3.06
+    },
+    {
+     "img": "paginas/008.jpg",
+     "caja_rel": [
+      0.024,
+      0.279,
+      0.977,
+      0.483
+     ],
+     "mov": "pan_der",
+     "peso": 1.48
+    },
+    {
+     "img": "paginas/007.jpg",
+     "caja_rel": [
+      0.521,
+      0.061,
+      1,
+      0.326
+     ],
+     "mov": "zoom_in",
+     "peso": 1.42
+    },
+    {
+     "img": "paginas/007.jpg",
+     "caja_rel": [
+      0.114,
+      0.632,
+      0.426,
+      0.784
+     ],
+     "mov": "zoom_in",
+     "peso": 1.9
+    },
+    {
+     "img": "paginas/007.jpg",
+     "caja_rel": [
+      0.442,
+      0.579,
+      1,
+      0.984
+     ],
+     "mov": "zoom_in",
+     "peso": 1.96
+    }
+   ]
+  },
+  {
+   "texto": "Entonces llegan cuatro asesinos al pueblo: Bullseye, Elektra, Grizzly y el Doctor Octopus.",
+   "vinetas": [
+    {
+     "img": "paginas/022.jpg",
+     "caja_rel": [
+      0,
+      0.082,
+      1,
+      0.881
+     ],
+     "mov": "zoom_in",
+     "peso": 2.5
+    },
+    {
+     "img": "paginas/039.jpg",
+     "caja_rel": [
+      0.599,
+      0.512,
+      0.935,
+      0.728
+     ],
+     "mov": "zoom_in",
+     "peso": 0.72
+    },
+    {
+     "img": "paginas/032.jpg",
+     "caja_rel": [
+      0.024,
+      0.492,
+      0.974,
+      0.687
+     ],
+     "mov": "zoom_in",
+     "peso": 0.72
+    },
+    {
+     "img": "paginas/022.jpg",
+     "caja_rel": [
+      0.222,
+      0.548,
+      0.458,
+      0.758
+     ],
+     "mov": "zoom_in",
+     "peso": 0.4
+    },
+    {
+     "img": "paginas/034.jpg",
+     "caja_rel": [
+      0.584,
+      0.318,
+      1,
+      0.635
+     ],
+     "mov": "zoom_in",
+     "peso": 1.5
+    }
+   ]
+  },
+  {
+   "texto": "Steve los enfrenta casi solo. Derrota a Octopus, desarma a Bullseye, y le pide al pueblo que luche con él. Pero nadie sale a ayudarlo.",
+   "vinetas": [
+    {
+     "img": "paginas/032.jpg",
+     "caja_rel": [
+      0.024,
+      0.326,
+      0.977,
+      0.482
+     ],
+     "mov": "pan_der",
+     "peso": 1.92
+    },
+    {
+     "img": "paginas/034.jpg",
+     "caja_rel": [
+      0.003,
+      0.644,
+      0.332,
+      0.861
+     ],
+     "mov": "zoom_in",
+     "peso": 1.18
+    },
+    {
+     "img": "paginas/035.jpg",
+     "caja_rel": [
+      0.024,
+      0.016,
+      0.495,
+      0.289
+     ],
+     "mov": "zoom_in",
+     "peso": 0.96
+    },
+    {
+     "img": "paginas/036.jpg",
+     "caja_rel": [
+      0.418,
+      0.64,
+      0.985,
+      0.998
+     ],
+     "mov": "zoom_in",
+     "peso": 1.98
+    },
+    {
+     "img": "paginas/036.jpg",
+     "caja_rel": [
+      0.714,
+      0.235,
+      0.963,
+      0.481
+     ],
+     "mov": "zoom_in",
+     "peso": 1.74
+    }
+   ]
+  },
+  {
+   "texto": "Y Bullseye tenía otra pistola escondida.",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/037.jpg",
+     "caja_rel": [
+      0.332,
+      0.788,
+      1,
+      0.998
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Steve cae frente a todos. Y Fisk lo arroja a los cerdos, todavía vivo.",
+   "vinetas": [
+    {
+     "img": "paginas/038s.jpg",
+     "caja_rel": [
+      0.299,
+      0.002,
+      0.678,
+      0.348
+     ],
+     "mov": "zoom_in",
+     "peso": 0.72
+    },
+    {
+     "img": "paginas/038s.jpg",
+     "caja_rel": [
+      0,
+      0.656,
+      0.977,
+      0.979
+     ],
+     "mov": "pan_der",
+     "peso": 0.66
+    },
+    {
+     "img": "paginas/040.jpg",
+     "caja_rel": [
+      0.663,
+      0.015,
+      0.978,
+      0.246
+     ],
+     "mov": "zoom_in",
+     "peso": 0.82
+    },
+    {
+     "img": "paginas/042.jpg",
+     "caja_rel": [
+      0.245,
+      0.025,
+      0.623,
+      0.26
+     ],
+     "mov": "zoom_in",
+     "peso": 1.26
+    },
+    {
+     "img": "paginas/040.jpg",
+     "caja_rel": [
+      0.042,
+      0.697,
+      0.493,
+      0.969
+     ],
+     "mov": "zoom_in",
+     "peso": 1.4
+    }
+   ]
+  },
+  {
+   "texto": "Esa muerte lo cambia todo. Red Wolf se pone la estrella del sheriff. Natasha, la viuda de Bucky, busca venganza. Banner fabrica una bomba. Y Tony deja la botella... y vuelve a tomar el martillo.",
+   "vinetas": [
+    {
+     "img": "paginas/046.jpg",
+     "caja_rel": [
+      0.513,
+      0.687,
+      0.954,
+      0.922
+     ],
+     "mov": "zoom_in",
+     "peso": 1.96
+    },
+    {
+     "img": "paginas/048.jpg",
+     "caja_rel": [
+      0,
+      0.414,
+      0.586,
+      0.998
+     ],
+     "mov": "zoom_in",
+     "peso": 2.12
+    },
+    {
+     "img": "paginas/047.jpg",
+     "caja_rel": [
+      0.529,
+      0.343,
+      0.959,
+      0.639
+     ],
+     "mov": "zoom_in",
+     "peso": 1.3
+    },
+    {
+     "img": "paginas/050.jpg",
+     "caja_rel": [
+      0.039,
+      0.519,
+      0.397,
+      0.799
+     ],
+     "mov": "zoom_in",
+     "peso": 1.28
+    },
+    {
+     "img": "paginas/051.jpg",
+     "caja_rel": [
+      0.04,
+      0.297,
+      0.962,
+      0.49
+     ],
+     "mov": "pan_der",
+     "peso": 1.32
+    },
+    {
+     "img": "paginas/044.jpg",
+     "caja_rel": [
+      0.039,
+      0.254,
+      0.334,
+      0.533
+     ],
+     "mov": "zoom_in",
+     "peso": 1.34
+    },
+    {
+     "img": "paginas/044.jpg",
+     "caja_rel": [
+      0.607,
+      0.246,
+      0.958,
+      0.548
+     ],
+     "mov": "zoom_in",
+     "peso": 1.98
+    }
+   ]
+  },
+  {
+   "texto": "Red Wolf vence a Bullseye. Pero cuando Grizzly está a punto de matarlo, una pared explota.",
+   "vinetas": [
+    {
+     "img": "paginas/056.jpg",
+     "caja_rel": [
+      0.039,
+      0.269,
+      0.958,
+      0.49
+     ],
+     "mov": "zoom_in",
+     "peso": 0.5
+    },
+    {
+     "img": "paginas/060.jpg",
+     "caja_rel": [
+      0.04,
+      0.645,
+      0.999,
+      0.988
+     ],
+     "mov": "zoom_in",
+     "peso": 1.12
+    },
+    {
+     "img": "paginas/063.jpg",
+     "caja_rel": [
+      0.035,
+      0.439,
+      0.966,
+      0.61
+     ],
+     "mov": "pan_der",
+     "peso": 2.18
+    },
+    {
+     "img": "paginas/063.jpg",
+     "caja_rel": [
+      0,
+      0.612,
+      0.999,
+      0.953
+     ],
+     "mov": "zoom_in",
+     "peso": 1.28
+    }
+   ]
+  },
+  {
+   "texto": "¡Es Tony Stark, con una armadura de vapor!",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/064.jpg",
+     "caja_rel": [
+      0,
+      0,
+      1,
+      0.605
+     ],
+     "mov": "zoom_in",
+     "peso": 0.78
+    },
+    {
+     "img": "paginas/073.jpg",
+     "caja_rel": [
+      0.042,
+      0.329,
+      0.959,
+      0.517
+     ],
+     "mov": "zoom_in",
+     "peso": 1.78
+    }
+   ]
+  },
+  {
+   "texto": "Mientras tanto, a Banner lo obligan a beber su propio explosivo. Sabe que va a morir. Así que se queda junto a la presa, y la hace volar en pedazos. El río vuelve a ser libre.",
+   "vinetas": [
+    {
+     "img": "paginas/054.jpg",
+     "caja_rel": [
+      0.04,
+      0.028,
+      0.959,
+      0.199
+     ],
+     "mov": "pan_der",
+     "peso": 0.92
+    },
+    {
+     "img": "paginas/066.jpg",
+     "caja_rel": [
+      0.04,
+      0.028,
+      0.959,
+      0.189
+     ],
+     "mov": "pan_der",
+     "peso": 2.5
+    },
+    {
+     "img": "paginas/072.jpg",
+     "caja_rel": [
+      0.516,
+      0.388,
+      0.891,
+      0.537
+     ],
+     "mov": "zoom_in",
+     "peso": 1.38
+    },
+    {
+     "img": "paginas/076.jpg",
+     "caja_rel": [
+      0.482,
+      0.405,
+      0.962,
+      0.764
+     ],
+     "mov": "zoom_in",
+     "peso": 1.58
+    },
+    {
+     "img": "paginas/078.jpg",
+     "caja_rel": [
+      0,
+      0,
+      0.999,
+      0.491
+     ],
+     "mov": "zoom_in",
+     "entrada": "destello",
+     "peso": 1.62
+    },
+    {
+     "img": "paginas/079.jpg",
+     "caja_rel": [
+      0.037,
+      0.271,
+      0.962,
+      0.491
+     ],
+     "mov": "zoom_in",
+     "peso": 1.98
+    }
+   ]
+  },
+  {
+   "texto": "En el pueblo, Red Wolf derrota a Fisk. Podría matarlo, pero elige llevarlo a juicio, como quería Steve. Natasha no piensa igual... y le dispara.",
+   "vinetas": [
+    {
+     "img": "paginas/080.jpg",
+     "caja_rel": [
+      0,
+      0.031,
+      0.504,
+      0.436
+     ],
+     "mov": "zoom_in",
+     "peso": 0.9
+    },
+    {
+     "img": "paginas/081.jpg",
+     "caja_rel": [
+      0,
+      0,
+      0.999,
+      0.351
+     ],
+     "mov": "zoom_in",
+     "peso": 1.54
+    },
+    {
+     "img": "paginas/082.jpg",
+     "caja_rel": [
+      0.489,
+      0,
+      1,
+      0.41
+     ],
+     "mov": "zoom_in",
+     "peso": 1.02
+    },
+    {
+     "img": "paginas/083.jpg",
+     "caja_rel": [
+      0.047,
+      0.028,
+      0.958,
+      0.199
+     ],
+     "mov": "pan_der",
+     "peso": 1.44
+    },
+    {
+     "img": "paginas/010.jpg",
+     "caja_rel": [
+      0.514,
+      0.223,
+      0.958,
+      0.395
+     ],
+     "mov": "zoom_in",
+     "peso": 1.1
+    },
+    {
+     "img": "paginas/084.jpg",
+     "caja_rel": [
+      0.71,
+      0.242,
+      0.959,
+      0.429
+     ],
+     "mov": "zoom_in",
+     "peso": 1.22
+    },
+    {
+     "img": "paginas/084.jpg",
+     "caja_rel": [
+      0,
+      0,
+      0.591,
+      0.219
+     ],
+     "mov": "zoom_in",
+     "peso": 1.28
+    }
+   ]
+  },
+  {
+   "texto": "Red Wolf se queda como sheriff. Y así nacen los Vengadores del Oeste.",
+   "vinetas": [
+    {
+     "img": "paginas/086.jpg",
+     "caja_rel": [
+      0.614,
+      0.509,
+      0.961,
+      0.728
+     ],
+     "mov": "zoom_in",
+     "peso": 1.48
+    },
+    {
+     "img": "paginas/088.jpg",
+     "caja_rel": [
+      0,
+      0.266,
+      1,
+      0.881
+     ],
+     "mov": "zoom_in",
+     "peso": 2.52
+    }
+   ]
+  },
+  {
+   "texto": "Pero el explosivo verde de Banner quedó en el agua. Y de ahí sale una araña... muy cerca de la granja de los Parker.",
+   "vinetas": [
+    {
+     "img": "paginas/087.jpg",
+     "caja_rel": [
+      0.04,
+      0.533,
+      0.494,
+      0.758
+     ],
+     "mov": "zoom_in",
+     "peso": 2.48
+    },
+    {
+     "img": "paginas/087.jpg",
+     "caja_rel": [
+      0.04,
+      0.361,
+      0.959,
+      0.516
+     ],
+     "mov": "pan_der",
+     "peso": 1.54
+    },
+    {
+     "img": "paginas/087.jpg",
+     "caja_rel": [
+      0.516,
+      0.535,
+      0.959,
+      0.756
+     ],
+     "mov": "zoom_in",
+     "peso": 2.56
+    }
+   ]
+  },
+  {
+   "texto": "Siguiente parada, el dominio siete: Spider-Island. Donde casi todos se convirtieron en arañas. ¡Sígueme para no perdértelo!",
+   "vinetas": [
+    {
+     "mapa": "paginas/mapa.jpg",
+     "num": 7,
+     "nombre": "SPIDER-ISLAND",
+     "desde": 6,
+     "enciende": 2.87,
+     "peso": 6.06
+    },
+    {
+     "img": "paginas/065.jpg",
+     "caja_rel": [
+      0,
+      0,
+      0.999,
+      0.322
+     ],
+     "mov": "zoom_in",
+     "entrada": "destello",
+     "peso": 2.15
+    }
+   ]
+  }
+ ]
+}
