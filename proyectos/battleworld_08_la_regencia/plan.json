@@ -1,0 +1,808 @@
+{
+ "salida": "salida/battleworld_08_la_regencia.mp4",
+ "voz": "voz.mp3",
+ "encuadre": "completo",
+ "efectos": 0.35,
+ "tomas": [
+  {
+   "texto": "Explicando los dominios de Battleworld. ¡Parte ocho!",
+   "vinetas": [
+    {
+     "mapa": "paginas/mapa.jpg",
+     "titulo": "BATTLEWORLD",
+     "subtitulo": "PARTE 8",
+     "enciende": 0.77
+    }
+   ]
+  },
+  {
+   "texto": "Número ocho: la Regencia. Aquí Spider-Man cumplió su sueño: se casó con Mary Jane y tuvieron una hija, Annie. Pero para protegerla... tuvo que dejar de ser un héroe.",
+   "vinetas": [
+    {
+     "mapa": "paginas/mapa.jpg",
+     "num": 8,
+     "nombre": "LA REGENCIA",
+     "desde": 7,
+     "enciende": 0.55,
+     "peso": 1.74
+    },
+    {
+     "img": "paginas/1_02.jpg",
+     "caja_rel": [
+      0,
+      0.656,
+      0.999,
+      0.994
+     ],
+     "mov": "pan_der",
+     "entrada": "destello",
+     "peso": 2.4
+    },
+    {
+     "img": "paginas/1_02.jpg",
+     "caja_rel": [
+      0.307,
+      0.061,
+      0.607,
+      0.307
+     ],
+     "mov": "zoom_in",
+     "peso": 1.14
+    },
+    {
+     "img": "paginas/1_03.jpg",
+     "caja_rel": [
+      0.611,
+      0.615,
+      0.812,
+      0.922
+     ],
+     "mov": "zoom_in",
+     "peso": 1.98
+    },
+    {
+     "img": "paginas/1_10.jpg",
+     "caja_rel": [
+      0.036,
+      0.44,
+      0.489,
+      0.634
+     ],
+     "mov": "zoom_in",
+     "peso": 1.36
+    },
+    {
+     "img": "paginas/1_20.jpg",
+     "caja_rel": [
+      0.496,
+      0.252,
+      0.733,
+      0.481
+     ],
+     "mov": "zoom_in",
+     "peso": 1.8
+    }
+   ]
+  },
+  {
+   "texto": "Todo empieza cuando los héroes desaparecen uno por uno. El culpable es Regent, un villano que los mata y se queda con sus poderes.",
+   "vinetas": [
+    {
+     "img": "paginas/1_05.jpg",
+     "caja_rel": [
+      0.016,
+      0.378,
+      0.999,
+      0.999
+     ],
+     "mov": "zoom_in",
+     "peso": 3.08
+    },
+    {
+     "img": "paginas/1_11.jpg",
+     "caja_rel": [
+      0.449,
+      0.102,
+      0.961,
+      0.574
+     ],
+     "mov": "zoom_in",
+     "peso": 1.46
+    },
+    {
+     "img": "paginas/1_14.jpg",
+     "caja_rel": [
+      0.039,
+      0.47,
+      0.961,
+      0.968
+     ],
+     "mov": "zoom_in",
+     "peso": 1.06
+    },
+    {
+     "img": "paginas/1_14.jpg",
+     "caja_rel": [
+      0.071,
+      0.183,
+      0.923,
+      0.332
+     ],
+     "mov": "pan_der",
+     "peso": 1.74
+    }
+   ]
+  },
+  {
+   "texto": "Los Vengadores salen a detenerlo. Pero esa misma noche, Venom escapa de prisión y se mete a la casa de Peter.",
+   "vinetas": [
+    {
+     "img": "paginas/1_07.jpg",
+     "caja_rel": [
+      0.036,
+      0.029,
+      0.962,
+      0.223
+     ],
+     "mov": "pan_der",
+     "peso": 1.92
+    },
+    {
+     "img": "paginas/1_12.jpg",
+     "caja_rel": [
+      0.032,
+      0.548,
+      0.965,
+      0.974
+     ],
+     "mov": "zoom_in",
+     "peso": 2.46
+    },
+    {
+     "img": "paginas/1_08.jpg",
+     "caja_rel": [
+      0,
+      0,
+      0.999,
+      0.732
+     ],
+     "mov": "zoom_in",
+     "entrada": "destello",
+     "peso": 1.78
+    }
+   ]
+  },
+  {
+   "texto": "Peter tiene que elegir: los Vengadores o su familia. Y elige a su familia.",
+   "vinetas": [
+    {
+     "img": "paginas/1_13.jpg",
+     "caja_rel": [
+      0.359,
+      0.033,
+      0.647,
+      0.256
+     ],
+     "mov": "zoom_in",
+     "peso": 1.3
+    },
+    {
+     "img": "paginas/1_13.jpg",
+     "caja_rel": [
+      0.045,
+      0.512,
+      0.956,
+      0.728
+     ],
+     "mov": "pan_der",
+     "peso": 0.84
+    },
+    {
+     "img": "paginas/1_18.jpg",
+     "caja_rel": [
+      0.04,
+      0.026,
+      0.965,
+      0.212
+     ],
+     "mov": "pan_der",
+     "peso": 1.42
+    },
+    {
+     "img": "paginas/1_13.jpg",
+     "caja_rel": [
+      0.04,
+      0.266,
+      0.956,
+      0.49
+     ],
+     "mov": "pan_der",
+     "peso": 1.42
+    }
+   ]
+  },
+  {
+   "texto": "Pelea con Venom en un edificio en llamas. Y cuando Venom jura que nunca dejará en paz a su hija, Peter hace lo que Spider-Man jamás haría: derriba el edificio con él adentro.",
+   "vinetas": [
+    {
+     "img": "paginas/1_17.jpg",
+     "caja_rel": [
+      0.355,
+      0.338,
+      0.955,
+      0.789
+     ],
+     "mov": "zoom_in",
+     "peso": 2.34
+    },
+    {
+     "img": "paginas/1_09.jpg",
+     "caja_rel": [
+      0.494,
+      0.002,
+      0.899,
+      0.214
+     ],
+     "mov": "zoom_in",
+     "peso": 2.96
+    },
+    {
+     "img": "paginas/1_18.jpg",
+     "caja_rel": [
+      0.04,
+      0.43,
+      0.336,
+      0.717
+     ],
+     "mov": "zoom_in",
+     "peso": 2.58
+    },
+    {
+     "img": "paginas/1_18.jpg",
+     "caja_rel": [
+      0.352,
+      0.574,
+      0.965,
+      0.958
+     ],
+     "mov": "zoom_in",
+     "peso": 2.26
+    }
+   ]
+  },
+  {
+   "texto": "Esa noche caen los Vengadores. Y Spider-Man desaparece.",
+   "vinetas": [
+    {
+     "img": "paginas/1_19.jpg",
+     "caja_rel": [
+      0.044,
+      0.502,
+      0.956,
+      0.963
+     ],
+     "mov": "zoom_in",
+     "peso": 2.02
+    },
+    {
+     "img": "paginas/1_19.jpg",
+     "caja_rel": [
+      0.548,
+      0.195,
+      0.768,
+      0.41
+     ],
+     "mov": "zoom_in",
+     "peso": 1.92
+    }
+   ]
+  },
+  {
+   "texto": "Pasan ocho años. Regent gobierna el mundo, y tener poderes está prohibido. Annie heredó los de su papá, y debe ocultarlos con un brazalete.",
+   "vinetas": [
+    {
+     "img": "paginas/1_20.jpg",
+     "caja_rel": [
+      0.039,
+      0.501,
+      0.493,
+      0.906
+     ],
+     "mov": "zoom_in",
+     "peso": 1.48
+    },
+    {
+     "img": "paginas/2_08.jpg",
+     "caja_rel": [
+      0.036,
+      0.154,
+      0.962,
+      0.574
+     ],
+     "mov": "zoom_in",
+     "peso": 1.4
+    },
+    {
+     "img": "paginas/2_09.jpg",
+     "caja_rel": [
+      0.181,
+      0.025,
+      0.979,
+      0.629
+     ],
+     "mov": "pan_der",
+     "peso": 1.94
+    },
+    {
+     "img": "paginas/2_03.jpg",
+     "caja_rel": [
+      0.217,
+      0.041,
+      0.402,
+      0.246
+     ],
+     "mov": "zoom_in",
+     "peso": 1.5
+    },
+    {
+     "img": "paginas/2_03.jpg",
+     "caja_rel": [
+      0.217,
+      0.574,
+      0.402,
+      0.81
+     ],
+     "mov": "zoom_in",
+     "peso": 2.06
+    }
+   ]
+  },
+  {
+   "texto": "Hasta que los hombres de Regent atacan su escuela. Peter corre a salvarla, y todos lo ven:",
+   "vinetas": [
+    {
+     "img": "paginas/2_12.jpg",
+     "caja_rel": [
+      0.033,
+      0.502,
+      0.97,
+      0.733
+     ],
+     "mov": "pan_der",
+     "peso": 2.28
+    },
+    {
+     "img": "paginas/2_11.jpg",
+     "caja_rel": [
+      0.02,
+      0.02,
+      0.737,
+      0.251
+     ],
+     "mov": "pan_der",
+     "peso": 1.68
+    },
+    {
+     "img": "paginas/2_13.jpg",
+     "caja_rel": [
+      0.039,
+      0.742,
+      0.678,
+      0.973
+     ],
+     "mov": "zoom_in",
+     "peso": 1.4
+    }
+   ]
+  },
+  {
+   "texto": "¡Spider-Man ha vuelto!",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/2_13.jpg",
+     "caja_rel": [
+      0.039,
+      0.501,
+      0.967,
+      0.732
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Ahora se pone el traje negro y pelea contra los Seis Siniestros. Pero llega Regent, lo vence en segundos, y lo encierra en una cápsula para robarle sus poderes.",
+   "vinetas": [
+    {
+     "img": "paginas/3_18.jpg",
+     "caja_rel": [
+      0.067,
+      0.205,
+      0.679,
+      0.779
+     ],
+     "mov": "zoom_in",
+     "peso": 1.34
+    },
+    {
+     "img": "paginas/2_16.jpg",
+     "caja_rel": [
+      0.035,
+      0.029,
+      0.961,
+      0.969
+     ],
+     "mov": "zoom_in",
+     "peso": 2.16
+    },
+    {
+     "img": "paginas/4_05.jpg",
+     "caja_rel": [
+      0.043,
+      0.025,
+      0.595,
+      0.691
+     ],
+     "mov": "zoom_in",
+     "entrada": "destello",
+     "peso": 1.06
+    },
+    {
+     "img": "paginas/4_05.jpg",
+     "caja_rel": [
+      0.548,
+      0.629,
+      0.815,
+      0.947
+     ],
+     "mov": "zoom_in",
+     "peso": 1.26
+    },
+    {
+     "img": "paginas/4_13.jpg",
+     "caja_rel": [
+      0.096,
+      0.384,
+      0.891,
+      0.569
+     ],
+     "mov": "pan_der",
+     "peso": 1.26
+    },
+    {
+     "img": "paginas/4_14.jpg",
+     "caja_rel": [
+      0.205,
+      0.122,
+      0.764,
+      0.286
+     ],
+     "mov": "zoom_in",
+     "peso": 1.68
+    }
+   ]
+  },
+  {
+   "texto": "¿Para qué quiere tanto poder? Para matar a un dios: Doctor Doom.",
+   "vinetas": [
+    {
+     "img": "paginas/3_02.jpg",
+     "caja_rel": [
+      0.028,
+      0.016,
+      0.418,
+      0.445
+     ],
+     "mov": "zoom_in",
+     "peso": 1.76
+    },
+    {
+     "img": "paginas/4_13.jpg",
+     "caja_rel": [
+      0.245,
+      0.73,
+      0.781,
+      0.876
+     ],
+     "mov": "zoom_in",
+     "peso": 1.62
+    },
+    {
+     "img": "paginas/doom_b.jpg",
+     "caja_rel": [
+      0.62,
+      0.455,
+      0.93,
+      0.64
+     ],
+     "mov": "zoom_in",
+     "peso": 0.8
+    }
+   ]
+  },
+  {
+   "texto": "Lo que Regent no esperaba... ¡es que la familia Parker iría por él!",
+   "vinetas": [
+    {
+     "img": "paginas/4_09.jpg",
+     "caja_rel": [
+      0.142,
+      0.293,
+      0.662,
+      0.455
+     ],
+     "mov": "zoom_in",
+     "peso": 1.7
+    },
+    {
+     "img": "paginas/4_18.jpg",
+     "caja_rel": [
+      0.198,
+      0.605,
+      0.776,
+      0.938
+     ],
+     "mov": "zoom_in",
+     "peso": 2.24
+    }
+   ]
+  },
+  {
+   "texto": "Annie pelea como su papá. Mary Jane se pone una armadura. Y Peter, al oírlas en peligro, rompe la cápsula y se lanza contra Regent.",
+   "vinetas": [
+    {
+     "img": "paginas/4_15.jpg",
+     "caja_rel": [
+      0.753,
+      0.588,
+      0.997,
+      0.845
+     ],
+     "mov": "zoom_in",
+     "peso": 1.6
+    },
+    {
+     "img": "paginas/5_07.jpg",
+     "caja_rel": [
+      0.039,
+      0.373,
+      0.961,
+      0.978
+     ],
+     "mov": "zoom_in",
+     "peso": 1.76
+    },
+    {
+     "img": "paginas/5_09.jpg",
+     "caja_rel": [
+      0.662,
+      0.061,
+      0.993,
+      0.487
+     ],
+     "mov": "zoom_in",
+     "peso": 1.9
+    },
+    {
+     "img": "paginas/5_09.jpg",
+     "caja_rel": [
+      0.008,
+      0.502,
+      0.334,
+      0.989
+     ],
+     "mov": "zoom_in",
+     "entrada": "destello",
+     "peso": 0.8
+    },
+    {
+     "img": "paginas/5_10.jpg",
+     "caja_rel": [
+      0.096,
+      0.102,
+      0.931,
+      0.779
+     ],
+     "mov": "zoom_in",
+     "peso": 1.28
+    }
+   ]
+  },
+  {
+   "texto": "Annie le clava una flecha especial, y Regent pierde todos sus poderes.",
+   "vinetas": [
+    {
+     "img": "paginas/5_13.jpg",
+     "caja_rel": [
+      0.08,
+      0.055,
+      0.962,
+      0.701
+     ],
+     "mov": "zoom_in",
+     "peso": 2.22
+    },
+    {
+     "img": "paginas/5_14.jpg",
+     "caja_rel": [
+      0.17,
+      0.21,
+      0.93,
+      0.436
+     ],
+     "mov": "zoom_in",
+     "peso": 0.84
+    },
+    {
+     "img": "paginas/5_13.jpg",
+     "caja_rel": [
+      0.508,
+      0.793,
+      0.939,
+      0.942
+     ],
+     "mov": "zoom_in",
+     "peso": 1.6
+    }
+   ]
+  },
+  {
+   "texto": "Desesperado, toma a la niña del cuello. ¿Y cómo lo vence Peter? ¡Con un chiste de papá! Regent se ríe, baja la guardia... y Peter lo noquea de un golpe.",
+   "vinetas": [
+    {
+     "img": "paginas/5_15.jpg",
+     "caja_rel": [
+      0.032,
+      0.656,
+      0.965,
+      0.979
+     ],
+     "mov": "zoom_in",
+     "peso": 2.14
+    },
+    {
+     "img": "paginas/5_16.jpg",
+     "caja_rel": [
+      0.634,
+      0.625,
+      0.954,
+      0.902
+     ],
+     "mov": "zoom_in",
+     "peso": 1.34
+    },
+    {
+     "img": "paginas/5_16.jpg",
+     "caja_rel": [
+      0.036,
+      0.656,
+      0.608,
+      0.969
+     ],
+     "mov": "zoom_in",
+     "peso": 1.62
+    },
+    {
+     "img": "paginas/5_17.jpg",
+     "caja_rel": [
+      0.079,
+      0.025,
+      0.93,
+      0.204
+     ],
+     "mov": "pan_der",
+     "peso": 1.14
+    },
+    {
+     "img": "paginas/5_17.jpg",
+     "caja_rel": [
+      0.622,
+      0.25,
+      0.906,
+      0.517
+     ],
+     "mov": "zoom_in",
+     "peso": 1.0
+    },
+    {
+     "img": "paginas/5_17.jpg",
+     "caja_rel": [
+      0.397,
+      0.491,
+      0.945,
+      0.742
+     ],
+     "mov": "zoom_in",
+     "entrada": "destello",
+     "peso": 1.86
+    }
+   ]
+  },
+  {
+   "texto": "Esta vez no tuvo que matar a nadie. Salvó a su hija, y volvió a ser Spider-Man.",
+   "vinetas": [
+    {
+     "img": "paginas/5_18.jpg",
+     "caja_rel": [
+      0.032,
+      0.681,
+      0.673,
+      0.968
+     ],
+     "mov": "zoom_in",
+     "peso": 2.02
+    },
+    {
+     "img": "paginas/5_17.jpg",
+     "caja_rel": [
+      0.323,
+      0.765,
+      0.685,
+      0.973
+     ],
+     "mov": "zoom_in",
+     "peso": 1.16
+    },
+    {
+     "img": "paginas/5_18.jpg",
+     "caja_rel": [
+      0.142,
+      0.107,
+      0.473,
+      0.424
+     ],
+     "mov": "zoom_in",
+     "peso": 1.64
+    }
+   ]
+  },
+  {
+   "texto": "Siguiente parada, el dominio nueve: la Inglaterra del Rey James. Donde Kate Bishop es Robin Hood... y Punisher es el sheriff. ¡Sígueme para no perdértelo!",
+   "vinetas": [
+    {
+     "mapa": "paginas/mapa.jpg",
+     "num": 9,
+     "nombre": "INGLATERRA",
+     "desde": 8,
+     "enciende": 2.03,
+     "peso": 4.1
+    },
+    {
+     "img": "paginas/kj_10.jpg",
+     "caja_rel": [
+      0.09,
+      0.497,
+      0.42,
+      0.665
+     ],
+     "mov": "zoom_in",
+     "peso": 1.82
+    },
+    {
+     "img": "paginas/kj_11.jpg",
+     "caja_rel": [
+      0.04,
+      0.575,
+      0.335,
+      0.8
+     ],
+     "mov": "zoom_in",
+     "peso": 1.72
+    },
+    {
+     "img": "paginas/5_19.jpg",
+     "caja_rel": [
+      0.033,
+      0.025,
+      0.962,
+      0.322
+     ],
+     "mov": "zoom_in",
+     "entrada": "destello",
+     "peso": 2.17
+    }
+   ]
+  }
+ ]
+}
