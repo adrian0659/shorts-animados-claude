@@ -1,0 +1,664 @@
+{
+ "salida": "salida/battleworld_09_la_inglaterra_del_rey_james.mp4",
+ "voz": "voz.mp3",
+ "encuadre": "completo",
+ "efectos": 0.35,
+ "tomas": [
+  {
+   "texto": "Explicando los dominios de Battleworld. ¡Parte nueve!",
+   "vinetas": [
+    {
+     "mapa": "paginas/mapa.jpg",
+     "titulo": "BATTLEWORLD",
+     "subtitulo": "PARTE 9",
+     "enciende": 0.77
+    }
+   ]
+  },
+  {
+   "texto": "Número nueve: la Inglaterra del Rey James. Un reino de castillos y caballeros... donde Robin Hood es una mujer.",
+   "vinetas": [
+    {
+     "mapa": "paginas/mapa.jpg",
+     "num": 9,
+     "nombre": "INGLATERRA",
+     "desde": 8,
+     "enciende": 1.73,
+     "peso": 3.16
+    },
+    {
+     "img": "paginas/1_03.jpg",
+     "caja_rel": [
+      0.005,
+      0.181,
+      0.968,
+      0.74
+     ],
+     "mov": "zoom_in",
+     "entrada": "destello",
+     "peso": 2.0
+    },
+    {
+     "img": "paginas/1_08.jpg",
+     "caja_rel": [
+      0.082,
+      0.62,
+      0.999,
+      0.993
+     ],
+     "mov": "zoom_in",
+     "peso": 1.98
+    }
+   ]
+  },
+  {
+   "texto": "Aquí todos hablan de un ladrón misterioso: Arrowhead, Punta de Flecha. Les roba las joyas a los nobles, y los campesinos son los que disfrutan el botín.",
+   "vinetas": [
+    {
+     "img": "paginas/1_02.jpg",
+     "caja_rel": [
+      0.036,
+      0.023,
+      0.961,
+      0.203
+     ],
+     "mov": "pan_der",
+     "peso": 3.4
+    },
+    {
+     "img": "paginas/1_09.jpg",
+     "caja_rel": [
+      0.036,
+      0.053,
+      0.425,
+      0.247
+     ],
+     "mov": "zoom_in",
+     "peso": 1.28
+    },
+    {
+     "img": "paginas/1_06.jpg",
+     "caja_rel": [
+      0.371,
+      0.06,
+      0.717,
+      0.4
+     ],
+     "mov": "zoom_in",
+     "peso": 1.74
+    },
+    {
+     "img": "paginas/1_04.jpg",
+     "caja_rel": [
+      0.512,
+      0.46,
+      0.984,
+      0.603
+     ],
+     "mov": "zoom_in",
+     "peso": 2.52
+    }
+   ]
+  },
+  {
+   "texto": "Lo que nadie sospecha es que ese ladrón... es Lady Kate Bishop. ¡La Hawkeye de este mundo! Y para que nadie dudara de ella, la primera casa que saqueó... ¡fue la suya!",
+   "vinetas": [
+    {
+     "img": "paginas/1_03.jpg",
+     "caja_rel": [
+      0.036,
+      0.747,
+      0.968,
+      0.977
+     ],
+     "mov": "pan_der",
+     "peso": 2.66
+    },
+    {
+     "img": "paginas/1_02.jpg",
+     "caja_rel": [
+      0.102,
+      0.467,
+      0.41,
+      0.667
+     ],
+     "mov": "zoom_in",
+     "peso": 1.6
+    },
+    {
+     "img": "paginas/1_09.jpg",
+     "caja_rel": [
+      0.405,
+      0.153,
+      0.968,
+      0.507
+     ],
+     "mov": "zoom_in",
+     "entrada": "destello",
+     "peso": 1.54
+    },
+    {
+     "img": "paginas/1_05.jpg",
+     "caja_rel": [
+      0.564,
+      0.433,
+      0.958,
+      0.73
+     ],
+     "mov": "zoom_in",
+     "peso": 1.92
+    },
+    {
+     "img": "paginas/1_06.jpg",
+     "caja_rel": [
+      0,
+      0.417,
+      0.999,
+      0.603
+     ],
+     "mov": "pan_der",
+     "peso": 1.54
+    },
+    {
+     "img": "paginas/1_06.jpg",
+     "caja_rel": [
+      0.036,
+      0.79,
+      0.282,
+      0.983
+     ],
+     "mov": "zoom_in",
+     "peso": 0.92
+    }
+   ]
+  },
+  {
+   "texto": "Pero hay alguien que quiere atraparla: el sheriff. Y el sheriff... es Punisher.",
+   "vinetas": [
+    {
+     "img": "paginas/1_07.jpg",
+     "caja_rel": [
+      0.036,
+      0.773,
+      0.968,
+      0.979
+     ],
+     "mov": "pan_der",
+     "peso": 2.54
+    },
+    {
+     "img": "paginas/1_07.jpg",
+     "caja_rel": [
+      0.717,
+      0.11,
+      0.963,
+      0.353
+     ],
+     "mov": "zoom_in",
+     "entrada": "destello",
+     "peso": 2.26
+    }
+   ]
+  },
+  {
+   "texto": "Dicen que él tiene una esfera mágica, capaz de revelar quién es Arrowhead. Y solo pasará un día en la catedral de Doom.",
+   "vinetas": [
+    {
+     "img": "paginas/1_06.jpg",
+     "caja_rel": [
+      0.523,
+      0.763,
+      0.693,
+      0.88
+     ],
+     "mov": "zoom_in",
+     "peso": 2.18
+    },
+    {
+     "img": "paginas/1_11.jpg",
+     "caja_rel": [
+      0.676,
+      0.567,
+      0.963,
+      0.827
+     ],
+     "mov": "zoom_in",
+     "peso": 2.08
+    },
+    {
+     "img": "paginas/1_03.jpg",
+     "caja_rel": [
+      0.128,
+      0.2,
+      0.958,
+      0.667
+     ],
+     "mov": "zoom_in",
+     "peso": 2.52
+    }
+   ]
+  },
+  {
+   "texto": "Así que Kate decide robarla. La acompañan Teddy y Billy, que esconde un secreto peligroso: sabe usar magia.",
+   "vinetas": [
+    {
+     "img": "paginas/1_02.jpg",
+     "caja_rel": [
+      0,
+      0.48,
+      0.999,
+      0.76
+     ],
+     "mov": "pan_der",
+     "peso": 1.86
+    },
+    {
+     "img": "paginas/1_05.jpg",
+     "caja_rel": [
+      0.405,
+      0.03,
+      0.958,
+      0.4
+     ],
+     "mov": "zoom_in",
+     "peso": 1.64
+    },
+    {
+     "img": "paginas/1_07.jpg",
+     "caja_rel": [
+      0.774,
+      0.587,
+      0.968,
+      0.76
+     ],
+     "mov": "zoom_in",
+     "peso": 1.88
+    },
+    {
+     "img": "paginas/1_05.jpg",
+     "caja_rel": [
+      0.067,
+      0.43,
+      0.343,
+      0.64
+     ],
+     "mov": "zoom_in",
+     "peso": 1.36
+    }
+   ]
+  },
+  {
+   "texto": "Billy distrae a todos con un destello verde. Trepan la catedral, rompen un vitral, y llegan al tesoro.",
+   "vinetas": [
+    {
+     "img": "paginas/1_04.jpg",
+     "caja_rel": [
+      0.566,
+      0.063,
+      0.96,
+      0.45
+     ],
+     "mov": "zoom_in",
+     "peso": 2.3
+    },
+    {
+     "img": "paginas/1_05.jpg",
+     "caja_rel": [
+      0.04,
+      0.127,
+      0.386,
+      0.38
+     ],
+     "mov": "zoom_in",
+     "peso": 1.14
+    },
+    {
+     "img": "paginas/1_04.jpg",
+     "caja_rel": [
+      0.077,
+      0.49,
+      0.389,
+      0.72
+     ],
+     "mov": "zoom_in",
+     "peso": 1.08
+    },
+    {
+     "img": "paginas/1_06.jpg",
+     "caja_rel": [
+      0.369,
+      0.013,
+      0.999,
+      0.4
+     ],
+     "mov": "zoom_in",
+     "peso": 1.16
+    }
+   ]
+  },
+  {
+   "texto": "Kate encuentra la esfera. Pero junto a ella hay una nota: «Mira por la ventana».",
+   "vinetas": [
+    {
+     "img": "paginas/1_06.jpg",
+     "caja_rel": [
+      0.297,
+      0.617,
+      0.5,
+      0.82
+     ],
+     "mov": "zoom_in",
+     "peso": 1.4
+    },
+    {
+     "img": "paginas/1_06.jpg",
+     "caja_rel": [
+      0.518,
+      0.673,
+      0.695,
+      0.85
+     ],
+     "mov": "zoom_in",
+     "peso": 1.76
+    },
+    {
+     "img": "paginas/1_06.jpg",
+     "caja_rel": [
+      0.707,
+      0.693,
+      0.963,
+      0.95
+     ],
+     "mov": "zoom_in",
+     "peso": 1.46
+    }
+   ]
+  },
+  {
+   "texto": "¡Era una trampa! Afuera la espera Punisher... con doscientos hombres.",
+   "vinetas": [
+    {
+     "img": "paginas/1_07.jpg",
+     "caja_rel": [
+      0.038,
+      0.087,
+      0.304,
+      0.32
+     ],
+     "mov": "zoom_in",
+     "peso": 1.02
+    },
+    {
+     "img": "paginas/1_07.jpg",
+     "caja_rel": [
+      0.2,
+      0.777,
+      0.507,
+      0.979
+     ],
+     "mov": "zoom_in",
+     "peso": 1.66
+    },
+    {
+     "img": "paginas/1_07.jpg",
+     "caja_rel": [
+      0.326,
+      0.023,
+      0.697,
+      0.393
+     ],
+     "mov": "zoom_in",
+     "peso": 1.48
+    }
+   ]
+  },
+  {
+   "texto": "No pueden ganar. Entonces Kate les dice a sus amigos: «Llévense el tesoro. Cuando estén a salvo, lancen una luz verde».",
+   "vinetas": [
+    {
+     "img": "paginas/1_08.jpg",
+     "caja_rel": [
+      0.451,
+      0.027,
+      0.961,
+      0.297
+     ],
+     "mov": "zoom_in",
+     "peso": 1.38
+    },
+    {
+     "img": "paginas/1_08.jpg",
+     "caja_rel": [
+      0.62,
+      0.31,
+      0.961,
+      0.607
+     ],
+     "mov": "zoom_in",
+     "peso": 1.86
+    },
+    {
+     "img": "paginas/1_08.jpg",
+     "caja_rel": [
+      0.036,
+      0.32,
+      0.6,
+      0.61
+     ],
+     "mov": "zoom_in",
+     "peso": 1.18
+    },
+    {
+     "img": "paginas/1_07.jpg",
+     "caja_rel": [
+      0.005,
+      0.477,
+      0.968,
+      0.76
+     ],
+     "mov": "pan_der",
+     "peso": 2.28
+    }
+   ]
+  },
+  {
+   "texto": "¡Y salta por la ventana!",
+   "impacto": true,
+   "vinetas": [
+    {
+     "img": "paginas/1_09.jpg",
+     "caja_rel": [
+      0.005,
+      0.04,
+      0.994,
+      0.933
+     ],
+     "mov": "zoom_in"
+    }
+   ]
+  },
+  {
+   "texto": "Usa la esfera como bomba, dispara flecha tras flecha, y se enfrenta sola a todo un ejército.",
+   "vinetas": [
+    {
+     "img": "paginas/1_10.jpg",
+     "caja_rel": [
+      0.487,
+      0.003,
+      0.999,
+      0.493
+     ],
+     "mov": "zoom_in",
+     "peso": 1.54
+    },
+    {
+     "img": "paginas/1_10.jpg",
+     "caja_rel": [
+      0.036,
+      0.5,
+      0.338,
+      0.667
+     ],
+     "mov": "zoom_in",
+     "peso": 1.56
+    },
+    {
+     "img": "paginas/1_10.jpg",
+     "caja_rel": [
+      0.307,
+      0.687,
+      0.963,
+      0.977
+     ],
+     "mov": "pan_der",
+     "peso": 2.18
+    }
+   ]
+  },
+  {
+   "texto": "Hasta que Punisher la atrapa. Por robarle a Doom, su castigo es ir al Escudo: el muro del que casi nadie regresa.",
+   "vinetas": [
+    {
+     "img": "paginas/1_11.jpg",
+     "caja_rel": [
+      0.466,
+      0.023,
+      0.789,
+      0.233
+     ],
+     "mov": "zoom_in",
+     "peso": 1.74
+    },
+    {
+     "img": "paginas/1_11.jpg",
+     "caja_rel": [
+      0.528,
+      0.273,
+      0.968,
+      0.523
+     ],
+     "mov": "zoom_in",
+     "peso": 0.92
+    },
+    {
+     "mapa": "paginas/mapa.jpg",
+     "num": 41,
+     "nombre": "EL ESCUDO",
+     "desde": 9,
+     "enciende": 1.21,
+     "peso": 4.0
+    }
+   ]
+  },
+  {
+   "texto": "Y justo entonces... una luz verde brilla en el cielo. Sus amigos escaparon.",
+   "vinetas": [
+    {
+     "img": "paginas/1_11.jpg",
+     "caja_rel": [
+      0.63,
+      0.28,
+      0.794,
+      0.413
+     ],
+     "mov": "zoom_in",
+     "entrada": "destello",
+     "peso": 1.04
+    },
+    {
+     "img": "paginas/1_11.jpg",
+     "caja_rel": [
+      0.507,
+      0.533,
+      0.641,
+      0.65
+     ],
+     "mov": "zoom_in",
+     "peso": 1.94
+    },
+    {
+     "img": "paginas/1_05.jpg",
+     "caja_rel": [
+      0.579,
+      0.743,
+      0.958,
+      0.977
+     ],
+     "mov": "pan_der",
+     "peso": 1.6
+    }
+   ]
+  },
+  {
+   "texto": "Punisher le dice: «Espero que haya valido la pena». Y Kate sonríe: «Claro que sí».",
+   "vinetas": [
+    {
+     "img": "paginas/1_11.jpg",
+     "caja_rel": [
+      0.046,
+      0.58,
+      0.282,
+      0.8
+     ],
+     "mov": "zoom_in",
+     "peso": 0.92
+    },
+    {
+     "img": "paginas/1_11.jpg",
+     "caja_rel": [
+      0.389,
+      0.667,
+      0.641,
+      0.887
+     ],
+     "mov": "zoom_in",
+     "peso": 1.8
+    },
+    {
+     "img": "paginas/1_11.jpg",
+     "caja_rel": [
+      0.661,
+      0.533,
+      0.968,
+      0.83
+     ],
+     "mov": "zoom_in",
+     "peso": 2.12
+    }
+   ]
+  },
+  {
+   "texto": "Siguiente parada, el dominio diez: Weirdworld. Un mundo salvaje donde un guerrero lleva años buscando su hogar. ¡Sígueme para no perdértelo!",
+   "vinetas": [
+    {
+     "mapa": "paginas/mapa.jpg",
+     "num": 10,
+     "nombre": "WEIRDWORLD",
+     "desde": 9,
+     "enciende": 2.55,
+     "peso": 3.1
+    },
+    {
+     "mapa": "paginas/mapa.jpg",
+     "titulo": "WEIRDWORLD",
+     "subtitulo": "PARTE 10",
+     "abre": false,
+     "enciende": 1.69,
+     "peso": 3.78
+    },
+    {
+     "img": "paginas/1_04.jpg",
+     "caja_rel": [
+      0.082,
+      0.46,
+      0.999,
+      0.993
+     ],
+     "mov": "zoom_in",
+     "entrada": "destello",
+     "peso": 2.27
+    }
+   ]
+  }
+ ]
+}
