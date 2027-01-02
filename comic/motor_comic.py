@@ -28,6 +28,7 @@ Plan (ver ejemplos/plan_ejemplo.json):
 - "dur": segundos fijos (solo si no hay voz).
 - "mapa": en vez de "img", el planeta de Battleworld con sus territorios que se encienden (ver mapa.py).
 - "entrada": "destello" = la toma entra con un destello verde a pantalla completa.
+- "formato": "horizontal" en el plan = 1920x1080.
 - "peso" en una viñeta: cuánto tiempo recibe dentro de su frase (por defecto 1).
 """
 import difflib
@@ -175,7 +176,7 @@ def vista(img, caja, mov, u):
     else:
         vw, vh = bw, bw / aspecto
     # nunca acercarse tanto que se vea borroso: la vista mide al menos MIN_ANCHO de la página
-    if vw < MIN_ANCHO * img.width:
+    if vw < MIN_ANCHO * img.width and ANCHO < ALTO:
         k = MIN_ANCHO * img.width / vw
         vw, vh = vw * k, vh * k
     if mov == "auto":
@@ -249,6 +250,35 @@ def cuadro_completo(img, caja, mov, u, t_local, impacto):
     return bg
 
 
+def cuadro_marco(img, caja, mov, u, t_local, impacto):
+    """Horizontal: viñeta alta o cuadrada, entera y centrada, sobre la misma viñeta desenfocada.
+    Si es muy alta, la cámara la recorre de arriba abajo."""
+    x0, y0, x1, y1 = caja
+    bw, bh = x1 - x0, y1 - y0
+    e, H = suave(u), int(ALTO * 0.94)
+    vh = min(bh, bw / 0.72)
+    y0v = y0 + (bh - vh) * ((1 - e) if mov == "pan_arriba" else e)
+    bgh = min(bh, bw * ALTO / ANCHO)
+    by = y0 + (bh - bgh) * 0.35
+    bg = img.resize((ANCHO // 8, ALTO // 8), Image.BILINEAR, box=(x0, by, x1, by + bgh))
+    bg = bg.filter(ImageFilter.GaussianBlur(6)).resize((ANCHO, ALTO), Image.BILINEAR)
+    bg = ImageEnhance.Brightness(bg).enhance(0.42)
+    z = 1 + 0.07 * ((1 - e) if mov == "zoom_out" else e)
+    dx = dy = 0.0
+    if impacto and t_local < 0.35:
+        k = 1 - t_local / 0.35
+        z += 0.07 * k
+        dx, dy = np.random.default_rng(int(t_local * 1000)).uniform(-1, 1, 2) * 0.02 * k * np.array([bw, vh])
+    w, h = bw / z, vh / z
+    fx = min(max(0, x0 + (bw - w) / 2 + dx), img.width - w)
+    fy = min(max(0, y0v + (vh - h) / 2 + dy), img.height - h)
+    fg = img.resize((int(round(H * bw / vh)), H), Image.BICUBIC, box=(fx, fy, fx + w, fy + h))
+    px, py = (ANCHO - fg.width) // 2, (ALTO - H) // 2
+    ImageDraw.Draw(bg).rectangle((px - 5, py - 5, px + fg.width + 4, py + H + 4), fill=(12, 12, 14))
+    bg.paste(fg, (px, py))
+    return bg
+
+
 def cuadro(v, base, u, t_local):
     """Un cuadro de la toma, con su transición de entrada ("entrada": "destello" o [r, g, b]) si la pide."""
     im = mapa.cuadro_mapa(v, base, u, t_local, ANCHO, ALTO) if "mapa" in v else cuadro_vineta(v, base, u, t_local)
@@ -264,6 +294,8 @@ def cuadro_vineta(v, base, u, t_local):
         bw, bh = caja[2] - caja[0], caja[3] - caja[1]
         if bw / bh > (ANCHO / ALTO) * 1.15:
             return cuadro_completo(img, caja, v.get("mov", "auto"), u, t_local, v.get("impacto"))
+        if ANCHO > ALTO and bw / bh < 1.5:
+            return cuadro_marco(img, caja, v.get("mov", "auto"), u, t_local, v.get("impacto"))
     x0, y0, x1, y1 = vista(img, caja, v.get("mov", "auto"), u)
     if v.get("impacto") and t_local < 0.35:  # golpe: entra más cerca y tiembla
         k = 1 - t_local / 0.35
