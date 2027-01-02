@@ -26,3 +26,6 @@ Vertical 9:16, 114 s. Voz: «Cómics» (ElevenLabs, eleven_v4), flow_id `oMAgrFh
 | mapa, kj_10, kj_11, 5_19 | Siguiente parada, el dominio nueve: la Inglaterra del Rey James. Donde Kate Bishop es Robin Hood... y Punisher es el sheriff. ¡Sígueme para no perdértelo! | Secret Wars Journal #1 (kj_10, kj_11): Lady Kate y el sheriff Punisher |
 
 No usar 4_08 (D-Man en el laboratorio) ni la mano de Venom en 1_19. En 5_17 recortar la boca de Regent (saliva y dientes).
+
+## Versión suavizada (TikTok)
+TikTok bloqueó la original por región. `plan_suave.json` + `voz_suave.mp3` → `salida/battleworld_08_suavizada.mp4` (1:54). Cambios: «toma a la niña del cuello» → «va por la niña» (generation_id `XkT7WfqFiQTSXyQ5p4Ho`, pegada en el segundo 90), 5_15 → 5_14, y 5_16 recortada sin el brazo de Regent.
